@@ -1,0 +1,3939 @@
+{
+  "standard": "HJ 941-2018",
+  "title": "企业突发环境事件风险分级方法",
+  "appendix": "附录A 突发环境事件风险物质及临界量清单",
+  "source_url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/W020180207362547489418.pdf",
+  "note": "依据2018-02-05发布稿整理；第一至六部分按纯物质质量计，第七部分按标注物质质量计。",
+  "parts": {
+    "1": "有毒气态物质",
+    "2": "易燃易爆气态物质",
+    "3": "有毒液态物质",
+    "4": "易燃液态物质",
+    "5": "其他有毒物质",
+    "6": "遇水生成有毒气体的物质",
+    "7": "重金属及其化合物",
+    "8": "其他类物质及污染物"
+  },
+  "rows": [
+    {
+      "seq": 1,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "光气",
+      "cas": "75-44-5",
+      "note": "a",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 2,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "乙烯酮",
+      "cas": "463-51-4",
+      "note": "a",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 3,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "硒化氢",
+      "cas": "7783-07-5",
+      "note": "b",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 4,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "二氟化氧",
+      "cas": "7783-41-7",
+      "note": "",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 5,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "砷化氢",
+      "cas": "7784-42-1",
+      "note": "a",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 6,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "甲醛",
+      "cas": "50-00-0",
+      "note": "a, c, d",
+      "threshold_t": 0.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 7,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "乙二腈",
+      "cas": "460-19-5",
+      "note": "",
+      "threshold_t": 0.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 8,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "氟",
+      "cas": "7782-41-4",
+      "note": "e",
+      "threshold_t": 0.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 9,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "二氧化氯",
+      "cas": "10049-04-4",
+      "note": "e",
+      "threshold_t": 0.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 10,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "一氧化氮",
+      "cas": "10102-43-9",
+      "note": "e",
+      "threshold_t": 0.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 11,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "氯气",
+      "cas": "7782-50-5",
+      "note": "a, b, c, d",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 12,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "四氟化硫",
+      "cas": "7783-60-0",
+      "note": "",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 13,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "磷化氢",
+      "cas": "7803-51-2",
+      "note": "e",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 14,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "二氧化氮",
+      "cas": "10102-44-0",
+      "note": "e",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 15,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "乙硼烷",
+      "cas": "19287-45-7",
+      "note": "",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 16,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "三甲胺",
+      "cas": "75-50-3",
+      "note": "a",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 17,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "羰基硫",
+      "cas": "463-58-1",
+      "note": "",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 18,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "二氧化硫",
+      "cas": "7446-09-5",
+      "note": "a, b, d",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 19,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "过氯酰氟",
+      "cas": "7616-94-6",
+      "note": "",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 20,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "三氟化硼",
+      "cas": "7637-07-2",
+      "note": "e",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 21,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "氯化氢",
+      "cas": "7647-01-0",
+      "note": "a, c",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 22,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "硫化氢",
+      "cas": "7783-06-4",
+      "note": "a",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 23,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "锑化氢",
+      "cas": "7803-52-3",
+      "note": "",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 24,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "硅烷",
+      "cas": "7803-62-5",
+      "note": "e",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 25,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "溴化氢",
+      "cas": "10035-10-6",
+      "note": "",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 26,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "三氯化硼",
+      "cas": "10294-34-5",
+      "note": "",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 27,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "甲硫醇",
+      "cas": "74-93-1",
+      "note": "b",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 28,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "氨气",
+      "cas": "7664-41-7",
+      "note": "a, c",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 29,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "溴甲烷",
+      "cas": "74-83-9",
+      "note": "b",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 30,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "环氧乙烷",
+      "cas": "75-21-8",
+      "note": "c",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 31,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "二氯丙烷",
+      "cas": "78-87-5",
+      "note": "b",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 32,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "氯化氰",
+      "cas": "506-77-4",
+      "note": "a",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 33,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "一氧化碳",
+      "cas": "630-08-0",
+      "note": "e",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 34,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "煤气",
+      "cas": "/",
+      "note": "a, c",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 35,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "氯甲烷",
+      "cas": "74-87-3",
+      "note": "a",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 36,
+      "part": 1,
+      "part_title": "有毒气态物质",
+      "name": "乙胺",
+      "cas": "75-04-7",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 37,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "甲胺",
+      "cas": "74-89-5",
+      "note": "c",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 38,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "氯乙烷",
+      "cas": "75-00-3",
+      "note": "e",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 39,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "氯乙烯",
+      "cas": "75-01-4",
+      "note": "e",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 40,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "氟乙烯",
+      "cas": "75-02-5",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 41,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "1,1-二氟乙烷",
+      "cas": "75-37-6",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 42,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "1,1-二氟乙烯",
+      "cas": "75-38-7",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 43,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "三氟氯乙烯",
+      "cas": "79-38-9",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 44,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "四氟乙烯",
+      "cas": "116-14-3",
+      "note": "e",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 45,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "二甲胺",
+      "cas": "124-40-3",
+      "note": "a",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 46,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "三氟溴乙烯",
+      "cas": "598-73-2",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 47,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "二氯硅烷",
+      "cas": "4109-96-0",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 48,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "一氧化二氯",
+      "cas": "7791-21-1",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 49,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "甲烷",
+      "cas": "74-82-8",
+      "note": "a",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 50,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "乙烷",
+      "cas": "74-84-0",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 51,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "乙烯",
+      "cas": "74-85-1",
+      "note": "a, b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 52,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "乙炔",
+      "cas": "74-86-2",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 53,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "丙烷",
+      "cas": "74-98-6",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 54,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "丙炔",
+      "cas": "74-99-7",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 55,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "环丙烷",
+      "cas": "75-19-4",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 56,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "异丁烷",
+      "cas": "75-28-5",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 57,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "丁烷",
+      "cas": "106-97-8",
+      "note": "a",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 58,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "1-丁烯",
+      "cas": "106-98-9",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 59,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "1,3-丁二烯",
+      "cas": "106-99-0",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 60,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "乙基乙炔",
+      "cas": "107-00-6",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 61,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "2-丁烯",
+      "cas": "107-01-7",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 62,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "乙烯基甲醚",
+      "cas": "107-25-5",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 63,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "丙烯",
+      "cas": "115-07-1",
+      "note": "c",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 64,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "二甲醚",
+      "cas": "115-10-6",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 65,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "异丁烯",
+      "cas": "115-11-7",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 66,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "丙二烯",
+      "cas": "463-49-0",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 67,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "2,2-二甲基丙烷",
+      "cas": "463-82-1",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 68,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "顺-2-丁烯",
+      "cas": "590-18-1",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 69,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "反式-2-丁烯",
+      "cas": "624-64-6",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 70,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "乙烯基乙炔",
+      "cas": "689-97-4",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 71,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "氢气",
+      "cas": "1333-74-0",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 72,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "丁烯",
+      "cas": "25167-67-3",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 73,
+      "part": 2,
+      "part_title": "易燃易爆气态物质",
+      "name": "石油气",
+      "cas": "68476-85-7",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 74,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "三氯硝基甲烷",
+      "cas": "76-06-2",
+      "note": "",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 75,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "硫酸二甲酯",
+      "cas": "77-78-1",
+      "note": "c",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 76,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "氟乙酸甲酯",
+      "cas": "453-18-9",
+      "note": "a",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 77,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "戊硼烷",
+      "cas": "19624-22-7",
+      "note": "",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 78,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "乙拌磷",
+      "cas": "298-04-4",
+      "note": "d",
+      "threshold_t": 0.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 79,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "二氯甲醚",
+      "cas": "542-88-1",
+      "note": "",
+      "threshold_t": 0.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 80,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "汞",
+      "cas": "7439-97-6",
+      "note": "d",
+      "threshold_t": 0.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 81,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "氯磺酸",
+      "cas": "7790-94-5",
+      "note": "b/氯化氢",
+      "threshold_t": 0.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 82,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "羰基镍",
+      "cas": "13463-39-3",
+      "note": "e",
+      "threshold_t": 0.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 83,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "氰化氢",
+      "cas": "74-90-8",
+      "note": "b",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 84,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "苯乙腈",
+      "cas": "140-29-4",
+      "note": "e",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 85,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "异氰酸甲酯",
+      "cas": "624-83-9",
+      "note": "a",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 86,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "丙烯酰氯",
+      "cas": "814-68-6",
+      "note": "",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 87,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "四氯化钛",
+      "cas": "7550-45-0",
+      "note": "c/氯化氢",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 88,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "氢氟酸",
+      "cas": "7664-39-3",
+      "note": "a, c",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 89,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "五羰基铁",
+      "cas": "13463-40-6",
+      "note": "",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 90,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "敌敌畏",
+      "cas": "62-73-7",
+      "note": "c",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 91,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "四甲基铅",
+      "cas": "75-74-1",
+      "note": "",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 92,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "二甲基二氯硅烷",
+      "cas": "75-78-5",
+      "note": "a/氯化氢",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 93,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "甲基三氯硅烷",
+      "cas": "75-79-6",
+      "note": "氯化氢",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 94,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "丙酮氰醇",
+      "cas": "75-86-5",
+      "note": "c/氰化氢",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 95,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "四乙基铅",
+      "cas": "78-00-2",
+      "note": "a",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 96,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "氯甲酸甲酯",
+      "cas": "79-22-1",
+      "note": "",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 97,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "丙烯醛",
+      "cas": "107-02-8",
+      "note": "b",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 98,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "氯甲基甲醚",
+      "cas": "107-30-2",
+      "note": "",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 99,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "呋喃",
+      "cas": "110-00-9",
+      "note": "",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 100,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "己二腈",
+      "cas": "111-69-3",
+      "note": "b",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 101,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "1,2,4-三氯代苯",
+      "cas": "120-82-1",
+      "note": "",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 102,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "甲基丙烯腈",
+      "cas": "126-98-7",
+      "note": "",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 103,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "氯甲酸三氯甲酯",
+      "cas": "503-38-8",
+      "note": "b",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 104,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "溴化氰",
+      "cas": "506-68-3",
+      "note": "",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 105,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "环氧溴丙烷",
+      "cas": "3132-64-7",
+      "note": "",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 106,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "溴",
+      "cas": "7726-95-6",
+      "note": "a",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 107,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "一氯化硫",
+      "cas": "10025-67-9",
+      "note": "氯化氢，硫化氢",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 108,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "氧氯化磷",
+      "cas": "10025-87-3",
+      "note": "e/氯化氢",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 109,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "硫氢化钠",
+      "cas": "16721-80-5",
+      "note": "a",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 110,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "甲苯二异氰酸酯",
+      "cas": "26471-62-5",
+      "note": "b",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 111,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "苯胺",
+      "cas": "62-53-3",
+      "note": "b, c",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 112,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "过氧乙酸",
+      "cas": "79-21-0",
+      "note": "e",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 113,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "1,2,3-三氯代苯",
+      "cas": "87-61-6",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 114,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "甲苯-2,6-二异氰酸酯",
+      "cas": "91-08-7",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 115,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "2-氯苯胺",
+      "cas": "95-51-2",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 116,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "2-氯乙醇",
+      "cas": "107-07-3",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 117,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "3-氨基丙烯",
+      "cas": "107-11-9",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 118,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "丙腈",
+      "cas": "107-12-0",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 119,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "氯苯",
+      "cas": "108-90-7",
+      "note": "e",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 120,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "氯甲酸正丙酯",
+      "cas": "109-61-5",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 121,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "丁酰氯",
+      "cas": "141-75-3",
+      "note": "e/氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 122,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "乙撑亚胺",
+      "cas": "151-56-4",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 123,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "四硝基甲烷",
+      "cas": "509-14-8",
+      "note": "e",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 124,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "八甲基环四硅氧烷",
+      "cas": "556-67-2",
+      "note": "e",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 125,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "甲苯-2,4-二异氰酸酯（TDI）",
+      "cas": "584-84-9",
+      "note": "e",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 126,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "过氯甲基硫醇",
+      "cas": "594-42-3",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 127,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "邻氟硝基苯",
+      "cas": "1493-27-2",
+      "note": "a",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 128,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "三氧化硫",
+      "cas": "7446-11-9",
+      "note": "b",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 129,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "发烟硫酸",
+      "cas": "8014-95-7",
+      "note": "a, b, c",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 130,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "四氯化硅",
+      "cas": "10026-04-7",
+      "note": "a/氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 131,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "十二烷基苯磺酸",
+      "cas": "27176-87-0",
+      "note": "d",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 132,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "四氯化碳",
+      "cas": "56-23-5",
+      "note": "c",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 133,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "1,1-甲基肼",
+      "cas": "57-14-7",
+      "note": "",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 134,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "甲基肼",
+      "cas": "60-34-4",
+      "note": "e",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 135,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "三甲基氯硅烷",
+      "cas": "75-77-4",
+      "note": "d/氯化氢",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 136,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "2-甲基苯胺",
+      "cas": "95-53-4",
+      "note": "",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 137,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "氯乙酸甲酯",
+      "cas": "96-34-4",
+      "note": "a",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 138,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "1,2-二氯乙烷",
+      "cas": "107-06-2",
+      "note": "e",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 139,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "2-丙烯-1-醇",
+      "cas": "107-18-6",
+      "note": "",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 140,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "醋酸乙烯",
+      "cas": "108-05-4",
+      "note": "a",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 141,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "异丙基氯甲酸酯",
+      "cas": "108-23-6",
+      "note": "",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 142,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "哌啶",
+      "cas": "110-89-4",
+      "note": "",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 143,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "肼",
+      "cas": "302-01-2",
+      "note": "",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 144,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "三氟化硼-二甲醚络合物",
+      "cas": "353-42-4",
+      "note": "",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 145,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "盐酸（浓度37%或更高）",
+      "cas": "7647-01-0",
+      "note": "b",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 146,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "硝酸",
+      "cas": "7697-37-2",
+      "note": "a, c",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 147,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "三氯化磷",
+      "cas": "7719-12-2",
+      "note": "a, c/氯化氢",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 148,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "三氯化砷",
+      "cas": "7784-34-1",
+      "note": "",
+      "threshold_t": 7.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 149,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "乙酸",
+      "cas": "64-19-7",
+      "note": "a",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 150,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "丙酮",
+      "cas": "67-64-1",
+      "note": "c",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 151,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "三氯甲烷",
+      "cas": "67-66-3",
+      "note": "c",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 152,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "苯",
+      "cas": "71-43-2",
+      "note": "a, b, c",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 153,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "碘甲烷",
+      "cas": "74-88-4",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 154,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "乙腈",
+      "cas": "75-05-8",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 155,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "乙硫醇",
+      "cas": "75-08-1",
+      "note": "c",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 156,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "二氯甲烷",
+      "cas": "75-09-2",
+      "note": "a",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 157,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "二硫化碳",
+      "cas": "75-15-0",
+      "note": "a, c",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 158,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "二甲基硫醚",
+      "cas": "75-18-3",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 159,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "丙烯亚胺",
+      "cas": "75-55-8",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 160,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "环氧丙烷",
+      "cas": "75-56-9",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 161,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "异丁腈",
+      "cas": "78-82-0",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 162,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "三氯乙烯",
+      "cas": "79-01-6",
+      "note": "a",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 163,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "邻苯二甲酸二丁酯",
+      "cas": "84-74-2",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 164,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "1,2-二氯苯",
+      "cas": "95-50-1",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 165,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "3,4-二氯甲苯",
+      "cas": "95-75-0",
+      "note": "a",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 166,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "丙烯酸甲酯",
+      "cas": "96-33-3",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 167,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "硝基苯",
+      "cas": "98-95-3",
+      "note": "a",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 168,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "乙苯",
+      "cas": "100-41-4",
+      "note": "a",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 169,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "苯乙烯",
+      "cas": "100-42-5",
+      "note": "a, c",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 170,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "环氧氯丙烷",
+      "cas": "106-89-8",
+      "note": "c",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 171,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "丙烯腈",
+      "cas": "107-13-1",
+      "note": "a, c",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 172,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "乙二胺",
+      "cas": "107-15-3",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 173,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "甲苯",
+      "cas": "108-88-3",
+      "note": "a, c",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 174,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "环己胺",
+      "cas": "108-91-8",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 175,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "环己烷",
+      "cas": "110-82-7",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 176,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "反式-丁烯醛",
+      "cas": "123-73-9",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 177,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "四氯乙烯",
+      "cas": "127-18-4",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 178,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "硫氰酸甲酯",
+      "cas": "556-64-9",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 179,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "二甲苯",
+      "cas": "1330-20-7",
+      "note": "a, b, c",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 180,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "氨水（浓度20%或更高）",
+      "cas": "1336-21-6",
+      "note": "a, c",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 181,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "丁烯醛",
+      "cas": "4170-30-3",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 182,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "磷酸",
+      "cas": "7664-38-2",
+      "note": "b, d",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 183,
+      "part": 3,
+      "part_title": "有毒液态物质",
+      "name": "硫酸",
+      "cas": "7664-93-9",
+      "note": "a, b, c",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 184,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "N,N-二甲基甲酰胺",
+      "cas": "68-12-2",
+      "note": "e",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 185,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "2-氯丙烷",
+      "cas": "75-29-6",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 186,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "异丙胺",
+      "cas": "75-31-0",
+      "note": "e",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 187,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "1,1-二氯乙烯",
+      "cas": "75-35-4",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 188,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "2-硝基甲苯",
+      "cas": "88-72-2",
+      "note": "b",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 189,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "三氯丙烷",
+      "cas": "96-18-4",
+      "note": "b",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 190,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "呋喃甲醛",
+      "cas": "98-01-1",
+      "note": "b",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 191,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "苯甲酰氯",
+      "cas": "98-88-4",
+      "note": "b",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 192,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "3-氯丙烯",
+      "cas": "107-05-1",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 193,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "2-氯-1,3-丁二烯",
+      "cas": "126-99-8",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 194,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "二烯丙基二硫",
+      "cas": "539-86-6",
+      "note": "e",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 195,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "2-氯丙烯",
+      "cas": "557-98-2",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 196,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "1-氯丙烯",
+      "cas": "590-21-6",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 197,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "亚硫酰氯",
+      "cas": "7719-09-7",
+      "note": "b",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 198,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "三氯硅烷",
+      "cas": "10025-78-2",
+      "note": "e/氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 199,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "乙醚",
+      "cas": "60-29-7",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 200,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "甲酸",
+      "cas": "64-18-6",
+      "note": "b/d",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 201,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "甲醇",
+      "cas": "67-56-1",
+      "note": "a, c",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 202,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "异丙醇",
+      "cas": "67-63-0",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 203,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "丁醇",
+      "cas": "71-36-3",
+      "note": "a",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 204,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "乙醛",
+      "cas": "75-07-0",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 205,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "2-氨基异丁烷",
+      "cas": "75-64-9",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 206,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "四甲基硅烷",
+      "cas": "75-76-3",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 207,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "2-甲基丁烷",
+      "cas": "78-78-4",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 208,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "2-甲基1,3-丁二烯",
+      "cas": "78-79-5",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 209,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "2-甲基丙醛",
+      "cas": "78-84-2",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 210,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "丁酮",
+      "cas": "78-93-3",
+      "note": "a",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 211,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "乙酸甲酯",
+      "cas": "79-20-9",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 212,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "甲基丙烯酸甲酯",
+      "cas": "80-62-6",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 213,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "苯甲酸乙酯",
+      "cas": "93-89-0",
+      "note": "c",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 214,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "1,2-二甲苯",
+      "cas": "95-47-6",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 215,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "苯甲醛",
+      "cas": "100-52-7",
+      "note": "a",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 216,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "甲基苯胺",
+      "cas": "100-61-8",
+      "note": "b, d",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 217,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "异辛醇",
+      "cas": "104-76-7",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 218,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "1,4-二甲苯",
+      "cas": "106-42-3",
+      "note": "b,e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 219,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "甲酸甲酯",
+      "cas": "107-31-3",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 220,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "醋酸酐",
+      "cas": "108-24-7",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 221,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "1,3-二甲苯",
+      "cas": "108-38-3",
+      "note": "a",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 222,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "环己酮",
+      "cas": "108-94-1",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 223,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "戊烷",
+      "cas": "109-66-0",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 224,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "1-戊烯",
+      "cas": "109-67-1",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 225,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "甲缩醛",
+      "cas": "109-87-5",
+      "note": "a",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 226,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "乙烯基乙醚",
+      "cas": "109-92-2",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 227,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "亚硝酸乙酯",
+      "cas": "109-95-5",
+      "note": "a",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 228,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "正己烷",
+      "cas": "110-54-3",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 229,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "2,2-二羟基二乙胺",
+      "cas": "111-42-2",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 230,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "正辛醇",
+      "cas": "111-87-5",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 231,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "邻苯二甲酸二辛酯",
+      "cas": "117-84-0",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 232,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "2,6-二氯甲苯",
+      "cas": "118-69-4",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 233,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "丙烯酸丁酯",
+      "cas": "141-32-2",
+      "note": "a, b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 234,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "乙酸乙酯",
+      "cas": "141-78-6",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 235,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "1,3-戊二烯",
+      "cas": "504-60-9",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 236,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "3-甲基-1-丁烯",
+      "cas": "563-45-1",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 237,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "2-甲基-1-丁烯",
+      "cas": "563-46-2",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 238,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "顺式-2-戊烯",
+      "cas": "627-20-3",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 239,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "反式-2-戊烯",
+      "cas": "646-04-8",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 240,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "二乙烯酮",
+      "cas": "674-82-8",
+      "note": "d",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 241,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "甲基萘",
+      "cas": "1321-94-4",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 242,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "甲基叔丁基醚",
+      "cas": "1634-04-4",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 243,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "石油醚",
+      "cas": "8032-32-4",
+      "note": "a",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 244,
+      "part": 4,
+      "part_title": "易燃液态物质",
+      "name": "乙醇",
+      "cas": "64-17-5",
+      "note": "a",
+      "threshold_t": 500.0,
+      "threshold_mark": "*"
+    },
+    {
+      "seq": 245,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "氰化钠",
+      "cas": "143-33-9",
+      "note": "氰化氢",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 246,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "氰化钾",
+      "cas": "151-50-8",
+      "note": "氰化氢",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 247,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "五氧化二砷",
+      "cas": "1303-28-2",
+      "note": "",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 248,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "氧化镉",
+      "cas": "1306-19-0",
+      "note": "b",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 249,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "三氧化二砷",
+      "cas": "1327-53-3",
+      "note": "b",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 250,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "碳酸镍",
+      "cas": "3333-67-3",
+      "note": "",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 251,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "砷",
+      "cas": "7440-38-2",
+      "note": "a, b, c, d",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 252,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "氯化镍",
+      "cas": "7718-54-9",
+      "note": "",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 253,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "铬酸",
+      "cas": "7738-94-5",
+      "note": "",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 254,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "铬酸钠",
+      "cas": "7775-11-3",
+      "note": "e",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 255,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "砷酸氢二钠",
+      "cas": "7778-43-0",
+      "note": "",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 256,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "硫酸镍",
+      "cas": "7786-81-4",
+      "note": "c",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 257,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "铬酸钾",
+      "cas": "7789-00-6",
+      "note": "",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 258,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "七水合砷酸氢二钠",
+      "cas": "10048-95-0",
+      "note": "",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 259,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "氯化镉",
+      "cas": "10108-64-2",
+      "note": "",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 260,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "硫酸镉",
+      "cas": "10124-36-4",
+      "note": "c",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 261,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "硫酸镍铵",
+      "cas": "15699-18-0",
+      "note": "",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 262,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "四氧化锇",
+      "cas": "20816-12-0",
+      "note": "",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 263,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "乙酰甲胺磷",
+      "cas": "30560-19-1",
+      "note": "d",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 264,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "五氯硝基苯",
+      "cas": "82-68-8",
+      "note": "",
+      "threshold_t": 0.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 265,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "联苯胺",
+      "cas": "92-87-5",
+      "note": "",
+      "threshold_t": 0.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 266,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "1,3-二硝基苯",
+      "cas": "99-65-0",
+      "note": "",
+      "threshold_t": 0.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 267,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "1,2-二硝基苯",
+      "cas": "528-29-0",
+      "note": "a",
+      "threshold_t": 0.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 268,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "二苯基亚甲基二异氰酸酯（MDI）",
+      "cas": "26447-40-5",
+      "note": "e",
+      "threshold_t": 0.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 269,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "乐果",
+      "cas": "60-51-5",
+      "note": "a",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 270,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "4-壬基苯酚",
+      "cas": "104-40-5",
+      "note": "",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 271,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "对苯醌",
+      "cas": "106-51-4",
+      "note": "a",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 272,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "六氯苯",
+      "cas": "118-74-1",
+      "note": "",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 273,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "壬基酚",
+      "cas": "25154-52-3",
+      "note": "",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 274,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "多聚甲醛",
+      "cas": "30525-89-4",
+      "note": "a",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 275,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "对壬基苯酚（混有异构体）",
+      "cas": "84852-15-3",
+      "note": "",
+      "threshold_t": 1.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 276,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "联苯",
+      "cas": "92-52-4",
+      "note": "b",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 277,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "氰酸钾",
+      "cas": "590-28-3",
+      "note": "e",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 278,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "多氯联苯",
+      "cas": "1336-36-3",
+      "note": "d",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 279,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "氯氰菊酯",
+      "cas": "52315-07-8",
+      "note": "a",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 280,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "氯乙酸",
+      "cas": "79-11-8",
+      "note": "d",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 281,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "5-叔丁基-2,4,6-三硝基间二甲苯",
+      "cas": "81-15-2",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 282,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "三氯异氰尿酸",
+      "cas": "87-90-1",
+      "note": "d",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 283,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "萘",
+      "cas": "91-20-3",
+      "note": "a",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 284,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "1,2,4,5-四氯代苯",
+      "cas": "95-94-3",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 285,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "1-氯-2,4-二硝基苯",
+      "cas": "97-00-7",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 286,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "2,6-二氯-4-硝基苯胺",
+      "cas": "99-30-9",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 287,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "对硝基氯苯",
+      "cas": "100-00-5",
+      "note": "b",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 288,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "4-硝基苯胺",
+      "cas": "100-01-6",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 289,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "己内酰胺",
+      "cas": "105-60-2",
+      "note": "e",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 290,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "苯酚",
+      "cas": "108-95-2",
+      "note": "a, b, c, d",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 291,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "2,4,6-三硝基甲苯",
+      "cas": "118-96-7",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 292,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "2,4-二氯苯酚",
+      "cas": "120-83-2",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 293,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "2,4-二硝基甲苯",
+      "cas": "121-14-2",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 294,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "2,4,6-三溴苯胺",
+      "cas": "147-82-0",
+      "note": "",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 295,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "二氯异腈尿酸钠",
+      "cas": "2893-78-9",
+      "note": "e",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 296,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "6-氯-2,4-二硝基苯胺",
+      "cas": "3531-19-9",
+      "note": "a",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 297,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "次氯酸钠",
+      "cas": "7681-52-9",
+      "note": "b",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 298,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "高氯酸铵",
+      "cas": "7790-98-9",
+      "note": "e",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 299,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "白磷",
+      "cas": "12185-10-3",
+      "note": "a",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 300,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "氟硅酸",
+      "cas": "16961-83-4",
+      "note": "b",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 301,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "1,4-二氯苯",
+      "cas": "106-46-7",
+      "note": "",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 302,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "三聚氯氰",
+      "cas": "108-77-0",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 303,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "蒽",
+      "cas": "120-12-7",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 304,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "五氧化二磷",
+      "cas": "1314-56-3",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 305,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "硫酸铵",
+      "cas": "7783-20-2",
+      "note": "e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 306,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "硝基氯苯",
+      "cas": "25167-93-5",
+      "note": "b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 307,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "硫",
+      "cas": "63705-05-5",
+      "note": "b, e",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 308,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "硝酸铵",
+      "cas": "6484-52-2",
+      "note": "a",
+      "threshold_t": 50.0,
+      "threshold_mark": "**"
+    },
+    {
+      "seq": 309,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "氯酸钾",
+      "cas": "3811-04-9",
+      "note": "e",
+      "threshold_t": 100.0,
+      "threshold_mark": "*"
+    },
+    {
+      "seq": 310,
+      "part": 5,
+      "part_title": "其他有毒物质",
+      "name": "氯酸钠",
+      "cas": "7775-09-9",
+      "note": "e",
+      "threshold_t": 100.0,
+      "threshold_mark": "*"
+    },
+    {
+      "seq": 311,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "磷化钙",
+      "cas": "1305-99-3",
+      "note": "磷化氢",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 312,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "五硫化二磷",
+      "cas": "1314-80-3",
+      "note": "d/硫化氢",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 313,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "亚硝基硫酸",
+      "cas": "7782-78-7",
+      "note": "二氧化氮",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 314,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "五氟化碘",
+      "cas": "7783-66-6",
+      "note": "氟化氢",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 315,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "五氟化锑",
+      "cas": "7783-70-2",
+      "note": "氟化氢",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 316,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "六氟化铀",
+      "cas": "7783-81-5",
+      "note": "氟化氢",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 317,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "三氟化溴",
+      "cas": "7787-71-5",
+      "note": "氟化氢，溴",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 318,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "氟磺酸",
+      "cas": "7789-21-1",
+      "note": "氟化氢",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 319,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "五氟化溴",
+      "cas": "7789-30-2",
+      "note": "氟化氢，溴",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 320,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "磷化镁",
+      "cas": "12057-74-8",
+      "note": "磷化氢",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 321,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "磷化钠",
+      "cas": "12058-85-4",
+      "note": "磷化氢",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 322,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "磷化锶",
+      "cas": "12504-16-4",
+      "note": "磷化氢",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 323,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "磷化钾",
+      "cas": "20770-41-6",
+      "note": "磷化氢",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 324,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "磷化铝",
+      "cas": "20859-73-8",
+      "note": "磷化氢",
+      "threshold_t": 2.5,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 325,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "乙酰氯",
+      "cas": "75-36-5",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 326,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "甲基二氯硅烷",
+      "cas": "75-54-7",
+      "note": "b/氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 327,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "乙烯基三氯硅烷",
+      "cas": "75-94-5",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 328,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "丙酰氯",
+      "cas": "79-03-8",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 329,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "氯乙酰氯",
+      "cas": "79-04-9",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 330,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "异丁酰氯",
+      "cas": "79-30-1",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 331,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "二氯乙酰氯",
+      "cas": "79-36-7",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 332,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "二苯二氯硅烷",
+      "cas": "80-10-4",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 333,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "环己基三氯硅烷",
+      "cas": "98-12-4",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 334,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "苯基三氯硅烷",
+      "cas": "98-13-5",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 335,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "烯丙基三氯硅烷",
+      "cas": "107-37-9",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 336,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "戊基三氯硅烷",
+      "cas": "107-72-2",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 337,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "十八烷基三氯硅烷",
+      "cas": "112-04-9",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 338,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "乙基三氯硅烷",
+      "cas": "115-21-9",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 339,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "丙基三氯硅烷",
+      "cas": "141-57-1",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 340,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "甲基苯基二氯硅烷",
+      "cas": "149-74-6",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 341,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "乙酰溴",
+      "cas": "506-96-7",
+      "note": "溴化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 342,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "乙酰碘",
+      "cas": "507-02-8",
+      "note": "碘化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 343,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "己基三氯硅烷",
+      "cas": "928-65-4",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 344,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "乙基苯基二氯硅烷",
+      "cas": "1125-27-5",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 345,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "二乙基二氯硅烷",
+      "cas": "1719-53-5",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 346,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "乙基二氯硅烷",
+      "cas": "1789-58-8",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 347,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "十二烷基三氯硅烷",
+      "cas": "4484-72-4",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 348,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "正辛基三氯硅烷",
+      "cas": "5283-66-9",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 349,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "壬基三氯硅烷",
+      "cas": "5283-67-0",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 350,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "十六烷基三氯硅烷",
+      "cas": "5894-60-0",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 351,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "三氯化铝",
+      "cas": "7446-70-0",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 352,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "亚硫酸锌",
+      "cas": "7488-52-0",
+      "note": "硫化氢，二氧化硫",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 353,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "正丁基三氯硅烷",
+      "cas": "7521-80-4",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 354,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "氯化亚砜",
+      "cas": "7719-09-7",
+      "note": "氯化氢，二氧化硫",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 355,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "三溴化铝",
+      "cas": "7727-15-3",
+      "note": "溴化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 356,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "亚硫酸氢钾",
+      "cas": "7773-03-7",
+      "note": "硫化氢，二氧化硫",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 357,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "连二亚硫酸钠",
+      "cas": "7775-14-6",
+      "note": "硫化氢，二氧化硫",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 358,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "连二亚硫酸锌",
+      "cas": "7779-86-4",
+      "note": "硫化氢，二氧化硫",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 359,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "三溴化磷",
+      "cas": "7789-60-8",
+      "note": "溴化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 360,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "五溴化磷",
+      "cas": "7789-69-7",
+      "note": "溴化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 361,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "硫酰氯",
+      "cas": "7791-25-5",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 362,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "五氯化磷",
+      "cas": "10026-13-8",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 363,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "三溴化硼",
+      "cas": "10294-33-4",
+      "note": "溴化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 364,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "二氯化硫",
+      "cas": "10545-99-0",
+      "note": "氯化氢，硫化氢，二氧化硫",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 365,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "四氯化硫",
+      "cas": "13451-08-6",
+      "note": "氯化氢，硫化氢，二氧化硫",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 366,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "亚硫酸氢钙",
+      "cas": "13780-03-5",
+      "note": "硫化氢，二氧化硫",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 367,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "连二亚硫酸钾",
+      "cas": "14293-73-3",
+      "note": "硫化氢，二氧化硫",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 368,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "铬酰氯",
+      "cas": "14977-61-8",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 369,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "连二亚硫酸钙",
+      "cas": "15512-36-4",
+      "note": "硫化氢，二氧化硫",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 370,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "二苄基二氯硅烷",
+      "cas": "18414-36-3",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 371,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "氯苯基三氯硅烷",
+      "cas": "26571-79-9",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 372,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "二氯苯基三氯硅烷",
+      "cas": "27137-85-5",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 373,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "金属卤代烷",
+      "cas": "/",
+      "note": "氯化氢",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 374,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "二氨基镁",
+      "cas": "7803-54-5",
+      "note": "氨气",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 375,
+      "part": 6,
+      "part_title": "遇水生成有毒气体的物质",
+      "name": "氮化锂",
+      "cas": "26134-62-3",
+      "note": "氨气",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 376,
+      "part": 7,
+      "part_title": "重金属及其化合物",
+      "name": "铜及其化合物（以铜离子计）",
+      "cas": "/",
+      "note": "b, d",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 377,
+      "part": 7,
+      "part_title": "重金属及其化合物",
+      "name": "锑及其化合物（以锑计）",
+      "cas": "/",
+      "note": "a",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 378,
+      "part": 7,
+      "part_title": "重金属及其化合物",
+      "name": "铊及其化合物（以铊计）",
+      "cas": "/",
+      "note": "b",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 379,
+      "part": 7,
+      "part_title": "重金属及其化合物",
+      "name": "钼及其化合物（以钼计）",
+      "cas": "/",
+      "note": "a",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 380,
+      "part": 7,
+      "part_title": "重金属及其化合物",
+      "name": "钒及其化合物（以钒计）",
+      "cas": "/",
+      "note": "a",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 381,
+      "part": 7,
+      "part_title": "重金属及其化合物",
+      "name": "镍及其化合物（以镍计）",
+      "cas": "/",
+      "note": "d",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 382,
+      "part": 7,
+      "part_title": "重金属及其化合物",
+      "name": "钴及其化合物（以钴计）",
+      "cas": "/",
+      "note": "",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 383,
+      "part": 7,
+      "part_title": "重金属及其化合物",
+      "name": "银及其化合物（以银计）",
+      "cas": "/",
+      "note": "",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 384,
+      "part": 7,
+      "part_title": "重金属及其化合物",
+      "name": "铬及其化合物（以铬计）",
+      "cas": "/",
+      "note": "",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 385,
+      "part": 7,
+      "part_title": "重金属及其化合物",
+      "name": "锰及其化合物（以锰计）",
+      "cas": "/",
+      "note": "a, d",
+      "threshold_t": 0.25,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 386,
+      "part": 8,
+      "part_title": "其他类物质及污染物",
+      "name": "健康危险急性毒性物质（类别1）",
+      "cas": "/",
+      "note": "a, b",
+      "threshold_t": 5.0,
+      "threshold_mark": "**"
+    },
+    {
+      "seq": 387,
+      "part": 8,
+      "part_title": "其他类物质及污染物",
+      "name": "NH3-N 浓度≥2000mg/L 的废液",
+      "cas": "/",
+      "note": "c",
+      "threshold_t": 5.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 388,
+      "part": 8,
+      "part_title": "其他类物质及污染物",
+      "name": "CODCr 浓度≥10000mg/L 的有机废液",
+      "cas": "/",
+      "note": "a, b",
+      "threshold_t": 10.0,
+      "threshold_mark": ""
+    },
+    {
+      "seq": 389,
+      "part": 8,
+      "part_title": "其他类物质及污染物",
+      "name": "健康危险急性毒性物质（类别2，类别3）",
+      "cas": "/",
+      "note": "a, b, c",
+      "threshold_t": 50.0,
+      "threshold_mark": "**"
+    },
+    {
+      "seq": 390,
+      "part": 8,
+      "part_title": "其他类物质及污染物",
+      "name": "危害水环境物质（急性毒性类别：急性1，慢性毒性类别：慢性1）",
+      "cas": "/",
+      "note": "",
+      "threshold_t": 100.0,
+      "threshold_mark": "**"
+    },
+    {
+      "seq": 391,
+      "part": 8,
+      "part_title": "其他类物质及污染物",
+      "name": "危害水环境物质（慢性毒性类别：慢性2）",
+      "cas": "/",
+      "note": "",
+      "threshold_t": 200.0,
+      "threshold_mark": "**"
+    },
+    {
+      "seq": 392,
+      "part": 8,
+      "part_title": "其他类物质及污染物",
+      "name": "油类物质（矿物油类，如石油、汽油、柴油等；生物柴油等）",
+      "cas": "/",
+      "note": "a, b",
+      "threshold_t": 2500.0,
+      "threshold_mark": "**"
+    }
+  ]
+}

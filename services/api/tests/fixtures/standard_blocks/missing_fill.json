@@ -1,0 +1,91 @@
+{
+  "scenario": "synthetic_missing_fill",
+  "q_by_medium": {
+    "air": 30,
+    "water": 2
+  },
+  "entries": {
+    "qa": {
+      "kind": "q_hj941",
+      "medium": "air",
+      "applicability": "applicable",
+      "result": {
+        "status": "computed",
+        "values": {
+          "q": 30,
+          "grade": "Q2"
+        }
+      },
+      "basis": "合成物质甲最大存在量150t，临界量5t，q/Q=30。",
+      "source": "synthetic_fixture",
+      "fact_ids": [
+        "synthetic-q_hj941-air"
+      ]
+    },
+    "ea": {
+      "kind": "e_air",
+      "medium": "air",
+      "applicability": "applicable",
+      "result": {
+        "status": "computed",
+        "values": {
+          "grade": "E2"
+        }
+      },
+      "basis": "合成受体调查：5公里人口20000人、500米人口800人；不涉及军事禁区等E1其他条件。",
+      "source": "synthetic_fixture",
+      "fact_ids": [
+        "synthetic-e_air-air"
+      ]
+    },
+    "qw": {
+      "kind": "q_hj941",
+      "medium": "water",
+      "applicability": "applicable",
+      "result": {
+        "status": "computed",
+        "values": {
+          "q": 2,
+          "grade": "Q1"
+        }
+      },
+      "basis": "合成物质乙最大存在量20t，临界量10t，q/Q=2。",
+      "source": "synthetic_fixture",
+      "fact_ids": [
+        "synthetic-q_hj941-water"
+      ]
+    },
+    "ew": {
+      "kind": "e_water",
+      "medium": "water",
+      "applicability": "applicable",
+      "result": {
+        "status": "computed",
+        "values": {
+          "grade": "E2"
+        }
+      },
+      "basis": "合成受体调查：下游10公里有水产养殖区；不涉及饮用水源保护区或24小时跨国界等E1条件。",
+      "source": "synthetic_fixture",
+      "fact_ids": [
+        "synthetic-e_water-water"
+      ]
+    }
+  },
+  "conclusion": {
+    "computed": null,
+    "m_blocked": {
+      "air": [
+        "leak_monitoring",
+        "protection_distance",
+        "recent_events"
+      ],
+      "water": [
+        "interception",
+        "accident_collection",
+        "wastewater_destination"
+      ]
+    }
+  },
+  "markdown": "〔章标题〕7 企业突发环境事件风险等级（合成示例）\n7.1 大气环境风险等级\n7.1.1 Q计算\n【标准表：B-G1】\n【标准表：B-G2】\n表X-Y 大气风险物质Q计算表〔表题〕\n| 风险物质 | 最大存在量（t） | 临界量（t） | 比值 |\n| --- | --- | --- | --- |\n| 合成物质甲 | 150 | 5 | 30 |\n按合成调查台账，Q=30，本次为Q2。\n7.1.2 M评分\n表X-Y 企业生产工艺过程评估〔表题〕\n【标准表：B-T1】\n表X-Y 企业大气环境风险防控措施及突发大气环境事件发生情况评估〔表题〕\n【标准表：B-T2】\n表X-Y 企业生产工艺过程与环境风险控制水平类型划分〔表题〕\n【标准表：B-T3】\nM缺少企业事实，待补充。企业情况和企业得分均为未评价，禁止形成M数值。\n7.1.3 环境受体敏感程度\n表X-Y 企业周边大气环境风险受体敏感程度类型划分〔表题〕\n【标准表：B-T4】\n合成受体调查记录：5公里范围人口20000人，500米范围人口800人，不涉及军事禁区等其他最高敏感条件，本次为E2。\n7.1.4 大气环境风险等级\n表X-Y 企业突发环境事件风险分级矩阵表〔表题〕\n【标准表：B-T5】\n大气M尚未形成，风险等级待补充。\n7.2 水环境风险等级\n7.2.1 Q计算\nQ公式见【标准表引用：B-G1】。\nQ分档见【标准表引用：B-G2】。\n表X-Y 水风险物质Q计算表〔表题〕\n| 风险物质 | 最大存在量（t） | 临界量（t） | 比值 |\n| --- | --- | --- | --- |\n| 合成物质乙 | 20 | 10 | 2 |\n按合成调查台账，Q=2，本次为Q1。\n7.2.2 M评分\n工艺评分依据见【标准表引用：B-T1】。\n表X-Y 企业水环境风险防控措施及突发水环境事件发生情况评估〔表题〕\n【标准表：B-T6】\nM类型判据见【标准表引用：B-T3】。\nM缺少企业事实，待补充。企业情况和企业得分均为未评价，禁止形成M数值。\n7.2.3 环境受体敏感程度\n表X-Y 企业周边水环境风险受体敏感程度类型划分〔表题〕\n【标准表：B-T7】\n合成受体调查记录：下游10公里范围有水产养殖区；饮用水源保护区、24小时跨国界等最高敏感条件调查均不涉及，本次为E2。\n7.2.4 水环境风险等级\n矩阵见【标准表引用：B-T5】。\n水环境M尚未形成，风险等级待补充。\n7.3 企业风险等级确定与调整\n7.3.1 等级确定\n矩阵依据见【标准表引用：B-T5】。应取两介质等级较高者，但M企业事实缺少，企业风险等级待补充，无法确定。\n7.3.2 等级调整\n处罚调查资料待补充，暂不能形成等级调整结果。\n7.3.3 等级表征\n企业风险等级待补充，最终表征无法形成。\n"
+}

@@ -1,0 +1,809 @@
+{
+  "version": 1,
+  "tables": [
+    {
+      "id": "compilation-notes-table3",
+      "document_type": "compilation_notes",
+      "token": "【固定表：编制说明表3】",
+      "title": "环境应急预案意见调查表",
+      "cols": 4,
+      "header_rows": 0,
+      "col_widths_cm": [
+        7.2,
+        2.9,
+        2.9,
+        2.87
+      ],
+      "table": {
+        "rows": [
+          {
+            "cells": [
+              {
+                "text": "姓名",
+                "grid_column": 0,
+                "colspan": 1
+              },
+              {
+                "text": "",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "电话",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "",
+                "grid_column": 3,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "工作单位",
+                "grid_column": 0,
+                "colspan": 1
+              },
+              {
+                "text": "",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "",
+                "grid_column": 2,
+                "colspan": 2
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "问卷内容",
+                "grid_column": 0,
+                "colspan": 1
+              },
+              {
+                "text": "",
+                "grid_column": 1,
+                "colspan": 3
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "是否了解本公司项目建设？",
+                "grid_column": 0,
+                "colspan": 1
+              },
+              {
+                "text": "了解",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "听说",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "不了解",
+                "grid_column": 3,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "本公司对本地经济发展的作用？",
+                "grid_column": 0,
+                "colspan": 1
+              },
+              {
+                "text": "积极作用",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "不清楚",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "消极作用",
+                "grid_column": 3,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "对本公司编制应急预案的必要性是否了解？",
+                "grid_column": 0,
+                "colspan": 1
+              },
+              {
+                "text": "了解",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "部分了解",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "不了解",
+                "grid_column": 3,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "了解本公司编制应急预案的主要内容后，预案是否合理可行？",
+                "grid_column": 0,
+                "colspan": 1
+              },
+              {
+                "text": "合理可行",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "部分合理",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "不合理",
+                "grid_column": 3,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "对本公司环境应急预案编制的意见和建议？",
+                "grid_column": 0,
+                "colspan": 1
+              },
+              {
+                "text": "",
+                "grid_column": 1,
+                "colspan": 3
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "备注",
+                "grid_column": 0,
+                "colspan": 1
+              },
+              {
+                "text": "请在选项后打√",
+                "grid_column": 1,
+                "colspan": 3
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "compilation-notes-table4",
+      "document_type": "compilation_notes",
+      "token": "【固定表：编制说明表4】",
+      "title": "环境应急预案编制意见汇总表",
+      "cols": 5,
+      "header_rows": 1,
+      "col_widths_cm": [
+        5.5,
+        2.6,
+        2.6,
+        3.0,
+        2.17
+      ],
+      "table": {
+        "rows": [
+          {
+            "cells": [
+              {
+                "text": "人数\n内容",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "restart",
+                "diagonal": true
+              },
+              {
+                "text": "总人数",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "本企业员工",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "周边企业员工",
+                "grid_column": 3,
+                "colspan": 1
+              },
+              {
+                "text": "周边村民",
+                "grid_column": 4,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "text": "10",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "6",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "1",
+                "grid_column": 3,
+                "colspan": 1
+              },
+              {
+                "text": "3",
+                "grid_column": 4,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "是否了解本厂项目建设？",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "text": "了解",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "6",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "1",
+                "grid_column": 3,
+                "colspan": 1
+              },
+              {
+                "text": "3",
+                "grid_column": 4,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "text": "听说",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 3,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 4,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "text": "不了解",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 3,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 4,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "本厂对本地经济发展的作用？",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "text": "积极作用",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "6",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "1",
+                "grid_column": 3,
+                "colspan": 1
+              },
+              {
+                "text": "3",
+                "grid_column": 4,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "text": "不清楚",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 3,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 4,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "text": "消极作用",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 3,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 4,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "对本厂编制应急预案的必要性是否了解？",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "text": "了解",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "6",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 3,
+                "colspan": 1
+              },
+              {
+                "text": "2",
+                "grid_column": 4,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "text": "部分了解",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "1",
+                "grid_column": 3,
+                "colspan": 1
+              },
+              {
+                "text": "1",
+                "grid_column": 4,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "text": "不了解",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 3,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 4,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "了解本厂编制应急预案的主要内容后，预案是否合理可行？",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "text": "合理可行",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "6",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "1",
+                "grid_column": 3,
+                "colspan": 1
+              },
+              {
+                "text": "1",
+                "grid_column": 4,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "text": "部分合理",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 3,
+                "colspan": 1
+              },
+              {
+                "text": "2",
+                "grid_column": 4,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "text": "不合理",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 3,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 4,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "了解本厂编制应急预案的主要内容后，是否支持、配合预案演练、执行？",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "text": "支持",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "6",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "1",
+                "grid_column": 3,
+                "colspan": 1
+              },
+              {
+                "text": "3",
+                "grid_column": 4,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "text": "不支持",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 3,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 4,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "text": "无所谓",
+                "grid_column": 1,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 2,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 3,
+                "colspan": 1
+              },
+              {
+                "text": "0",
+                "grid_column": 4,
+                "colspan": 1
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "对本厂环境应急预案编制的意见和建议？",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "text": "1、对潜在危害已了解需求，做好预防，加大投入",
+                "grid_column": 1,
+                "colspan": 4
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "text": "2、做好预防、加强演练",
+                "grid_column": 1,
+                "colspan": 4
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "text": "3、做好预防，预案需符合实际，定期组织学习和演练，应急物资要齐全完好",
+                "grid_column": 1,
+                "colspan": 4
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "text": "4、预案编制符合公司实际要求，加强应急物资储备，及时与有关周边单位做好沟通，做好预案的演练工作",
+                "grid_column": 1,
+                "colspan": 4
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "text": "",
+                "grid_column": 0,
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "text": "5、做好预防工作，避免环境事件发生；做好基础设施建设，应急预案切合实际；定期学习和演练",
+                "grid_column": 1,
+                "colspan": 4
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

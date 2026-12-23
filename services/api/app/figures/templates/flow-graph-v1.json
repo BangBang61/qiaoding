@@ -1,0 +1,78 @@
+{
+  "id": "flow-graph-v1",
+  "title": "内部报告流程图",
+  "kind": "graph",
+  "layout": "graph",
+  "canvas": {
+    "width": 1600,
+    "height": 1200
+  },
+  "font": {
+    "normal": 22,
+    "small": 18
+  },
+  "box": {
+    "w": 190,
+    "h": 68
+  },
+  "rules": {
+    "max_nodes": 40,
+    "max_edges": 60,
+    "max_text_chars": 60,
+    "max_span": 3
+  },
+  "default_nodes": [
+    {
+      "id": "discover",
+      "text": "事故发现人员",
+      "span": 1
+    },
+    {
+      "id": "small",
+      "text": "小规模火灾",
+      "span": 1
+    },
+    {
+      "id": "large",
+      "text": "大规模火灾",
+      "span": 1
+    },
+    {
+      "id": "notify",
+      "text": "立即通知值班人员并协助处理",
+      "span": 1
+    },
+    {
+      "id": "report",
+      "text": "迅速报告值班人员",
+      "span": 1
+    },
+    {
+      "id": "command",
+      "text": "值班人员根据现场状况，迅速、准确将现场状况汇报给公司领导、启动应急指挥中心",
+      "span": 3
+    }
+  ],
+  "default_edges": [
+    {
+      "from": "discover",
+      "to": "small"
+    },
+    {
+      "from": "discover",
+      "to": "large"
+    },
+    {
+      "from": "small",
+      "to": "notify"
+    },
+    {
+      "from": "large",
+      "to": "report"
+    },
+    {
+      "from": "report",
+      "to": "command"
+    }
+  ]
+}

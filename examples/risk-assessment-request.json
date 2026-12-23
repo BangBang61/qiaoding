@@ -1,0 +1,10 @@
+{
+  "title": "示例企业突发环境事件风险评估报告",
+  "company_name": "示例企业",
+  "document_type": "risk_assessment",
+  "facts_task_id": "00000000-0000-0000-0000-000000000000",
+  "generation_mode": "task",
+  "demand_driven": true,
+  "stages": [1, 2, 3, 4, 5, 6, 7],
+  "supplement_external_contacts": false
+}

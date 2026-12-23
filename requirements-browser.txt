@@ -1,0 +1,4 @@
+# Optional deterministic browser lookup for chapter 8.1 (no model/search API).
+playwright==1.58.0
+pyee==13.0.1
+greenlet==3.5.6

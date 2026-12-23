@@ -1,0 +1,2719 @@
+{
+  "version": "standard-blocks-v1",
+  "standard": "HJ 941-2018",
+  "sources": [
+    {
+      "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/W020180207362547489418.pdf",
+      "landing_url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/t20180207_431020.shtml",
+      "sha256": "f4690898b633160e5749a687a54b23e55f8339d3276fefb0a6decea033f89aa1",
+      "pdf_pages": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "printed_pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "retrieved_at": "2026-12-08",
+      "edition": "生态环境部官方发布稿；PDF首页声明以中国环境科学出版社正式出版文本为准"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "B-T1",
+      "title": "企业生产工艺过程评估",
+      "kind": "table",
+      "standard_ref": "HJ 941-2018 表1",
+      "slot": "shared.m.process",
+      "medium": "shared",
+      "applies_when": "q >= 1",
+      "version": "2026-12",
+      "status": "verified_official_release",
+      "source": {
+        "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/W020180207362547489418.pdf",
+        "landing_url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/t20180207_431020.shtml",
+        "sha256": "f4690898b633160e5749a687a54b23e55f8339d3276fefb0a6decea033f89aa1",
+        "pdf_pages": [
+          6
+        ],
+        "printed_pages": [
+          3
+        ],
+        "retrieved_at": "2026-12-08",
+        "edition": "生态环境部官方发布稿；PDF首页声明以中国环境科学出版社正式出版文本为准",
+        "normalization": "移除PDF折行空白；保留原文字词和注脚标识。评分表另加空白企业事实列；跨页续表去重表头。"
+      },
+      "cols": 5,
+      "header_rows": 1,
+      "table": {
+        "rows": [
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "评估指标",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 1,
+                "text": "评估依据",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "分值",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "企业情况",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "企业得分",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "生产工艺过程",
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "grid_column": 1,
+                "text": "涉及光气及光气化工艺、电解工艺（氯碱）、氯化工艺、硝化工艺、合成氨工艺、裂解（裂化）工艺、氟化工艺、加氢工艺、重氮化工艺、氧化工艺、过氧化工艺、胺基化工艺、磺化工艺、聚合工艺、烷基化工艺、新型煤化工工艺、电石生产工艺、偶氮化工艺",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "10/每套",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "其他高温或高压、涉及易燃易爆等物质的工艺过程a",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "5/每套",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "具有国家规定限期淘汰的工艺名录和设备b",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "5/每套",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "不涉及以上危险工艺过程或国家规定的禁用工艺/设备",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "0",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "注：a高温指工艺温度≥300℃，高压指压力容器的设计压力（p）≥10.0MPa，易燃易爆等物质是指按照GB30000.2至GB30000.13所确定的化学物质；b指《产业结构调整指导目录》中有淘汰期限的淘汰类落后生产工艺装备",
+                "colspan": 5,
+                "vertical_merge": null
+              }
+            ],
+            "role": "note"
+          }
+        ]
+      },
+      "scoring": {
+        "cap": 30,
+        "aggregation": "per_unit_sum_capped",
+        "unit_scores": {
+          "listed": 10,
+          "high_temp_pressure": 5,
+          "obsolete": 5
+        },
+        "score_column": 2
+      },
+      "col_widths_cm": [
+        3.0,
+        7.2,
+        1.3,
+        2.8,
+        1.5
+      ],
+      "presentation_adapter": {
+        "source_columns": [
+          "评估依据",
+          "分值"
+        ],
+        "added_columns": [
+          "评估指标",
+          "企业情况",
+          "企业得分"
+        ],
+        "indicator_label": "生产工艺过程",
+        "basis": "v0.7五列展示适配：新增中性指标归类列，不属于官方原表表头；官方依据、分值和表注逐字保留。"
+      },
+      "placement": {
+        "primary": "air.m.process",
+        "references": [
+          "water.m.process"
+        ],
+        "fallback": "first_applicable_medium"
+      },
+      "fill_columns": [
+        "企业情况",
+        "企业得分"
+      ],
+      "fill_column_indices": [
+        3,
+        4
+      ],
+      "fill_map": {
+        "企业情况": "risk_scores.basis",
+        "企业得分": "risk_scores.score"
+      },
+      "fill_policy": {
+        "missing_value": "未评价",
+        "blocked": true,
+        "forbid_m_value_if_missing": true,
+        "mode": "metadata_only"
+      },
+      "fill_rows": [
+        {
+          "key": "listed",
+          "rows": [
+            1
+          ],
+          "score": 10
+        },
+        {
+          "key": "high_temp_pressure",
+          "rows": [
+            2
+          ],
+          "score": 5
+        },
+        {
+          "key": "obsolete",
+          "rows": [
+            3
+          ],
+          "score": 5
+        },
+        {
+          "key": "none",
+          "rows": [
+            4
+          ],
+          "score": 0
+        }
+      ],
+      "source_text_sha256": "0bf25298e48a588820e9a0dba52c8c99ea13701565b74624cf34928961011e3b"
+    },
+    {
+      "id": "B-T2",
+      "title": "企业大气环境风险防控措施与突发大气环境事件发生情况评估",
+      "kind": "table",
+      "standard_ref": "HJ 941-2018 表2",
+      "slot": "air.m.control",
+      "medium": "air",
+      "applies_when": "q >= 1",
+      "version": "2026-12",
+      "status": "verified_official_release",
+      "source": {
+        "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/W020180207362547489418.pdf",
+        "landing_url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/t20180207_431020.shtml",
+        "sha256": "f4690898b633160e5749a687a54b23e55f8339d3276fefb0a6decea033f89aa1",
+        "pdf_pages": [
+          7
+        ],
+        "printed_pages": [
+          4
+        ],
+        "retrieved_at": "2026-12-08",
+        "edition": "生态环境部官方发布稿；PDF首页声明以中国环境科学出版社正式出版文本为准",
+        "normalization": "移除PDF折行空白；保留原文字词和注脚标识。评分表另加空白企业事实列；跨页续表去重表头。"
+      },
+      "cols": 5,
+      "header_rows": 1,
+      "table": {
+        "rows": [
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "评估指标",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 1,
+                "text": "评估依据",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "分值",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "企业情况",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "企业得分",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "毒性气体泄漏监控预警措施",
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "grid_column": 1,
+                "text": "（1）不涉及附录A中有毒有害气体的；或（2）根据实际情况，具备有毒有害气体（如硫化氢、氰化氢、氯化氢、光气、氯气、氨气、苯等）厂界泄漏监控预警系统的",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "0",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "不具备厂界有毒有害气体泄漏监控预警系统的",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "25",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "符合防护距离情况",
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "grid_column": 1,
+                "text": "符合环评及批复文件防护距离要求的",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "0",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "不符合环评及批复文件防护距离要求的",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "25",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "近3年内突发大气环境事件发生情况",
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "grid_column": 1,
+                "text": "发生过特别重大或重大等级突发大气环境事件的",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "20",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "发生过较大等级突发大气环境事件的",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "15",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "发生过一般等级突发大气环境事件的",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "10",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "未发生突发大气环境事件的",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "0",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          }
+        ]
+      },
+      "scoring": {
+        "cap": 70,
+        "aggregation": "sum_group_maxima",
+        "score_column": 2,
+        "group_maxima": {
+          "gas_monitoring": 25,
+          "protection_distance": 25,
+          "accident_history": 20
+        }
+      },
+      "col_widths_cm": [
+        3.0,
+        7.2,
+        1.3,
+        2.8,
+        1.5
+      ],
+      "placement": {
+        "primary": "air.m.control",
+        "references": [],
+        "fallback": "first_applicable_medium"
+      },
+      "fill_columns": [
+        "企业情况",
+        "企业得分"
+      ],
+      "fill_column_indices": [
+        3,
+        4
+      ],
+      "fill_map": {
+        "企业情况": "risk_scores.basis",
+        "企业得分": "risk_scores.score"
+      },
+      "fill_policy": {
+        "missing_value": "未评价",
+        "blocked": true,
+        "forbid_m_value_if_missing": true,
+        "mode": "metadata_only"
+      },
+      "fill_rows": [
+        {
+          "key": "gas_monitoring",
+          "rows": [
+            1,
+            2
+          ]
+        },
+        {
+          "key": "protection_distance",
+          "rows": [
+            3,
+            4
+          ]
+        },
+        {
+          "key": "accident_history",
+          "rows": [
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "source_text_sha256": "d400203f7235292e303909718d77d6b79fb4eef85a614555a7a059b343174c46"
+    },
+    {
+      "id": "B-T3",
+      "title": "企业生产工艺过程与环境风险控制水平类型划分",
+      "kind": "table",
+      "standard_ref": "HJ 941-2018 表3",
+      "slot": "shared.m.type",
+      "medium": "shared",
+      "applies_when": "q >= 1",
+      "version": "2026-12",
+      "status": "verified_official_release",
+      "source": {
+        "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/W020180207362547489418.pdf",
+        "landing_url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/t20180207_431020.shtml",
+        "sha256": "f4690898b633160e5749a687a54b23e55f8339d3276fefb0a6decea033f89aa1",
+        "pdf_pages": [
+          7
+        ],
+        "printed_pages": [
+          4
+        ],
+        "retrieved_at": "2026-12-08",
+        "edition": "生态环境部官方发布稿；PDF首页声明以中国环境科学出版社正式出版文本为准",
+        "normalization": "移除PDF折行空白；保留原文字词和注脚标识。评分表另加空白企业事实列；跨页续表去重表头。"
+      },
+      "cols": 2,
+      "header_rows": 1,
+      "table": {
+        "rows": [
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "生产工艺过程与环境风险控制水平值",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 1,
+                "text": "生产工艺过程与环境风险控制水平类型",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "$M<25$",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 1,
+                "text": "$M_1$",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "$25\\leq M<45$",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 1,
+                "text": "$M_2$",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "$45\\leq M<65$",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 1,
+                "text": "$M_3$",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "$M\\geq 65$",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 1,
+                "text": "$M_4$",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          }
+        ]
+      },
+      "col_widths_cm": [
+        7.9,
+        7.9
+      ],
+      "placement": {
+        "primary": "air.m.type",
+        "references": [
+          "water.m.type"
+        ],
+        "fallback": "first_applicable_medium"
+      },
+      "fill_columns": [],
+      "fill_map": {},
+      "source_text_sha256": "3fe24c1d3a407bdadbb9a975b87979b7e289bbc248eb1b36986620b8a88d50a3"
+    },
+    {
+      "id": "B-T4",
+      "title": "大气环境风险受体敏感程度类型划分",
+      "kind": "table",
+      "standard_ref": "HJ 941-2018 表4",
+      "slot": "air.e.receptor",
+      "medium": "air",
+      "applies_when": "q >= 1",
+      "version": "2026-12",
+      "status": "verified_official_release",
+      "source": {
+        "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/W020180207362547489418.pdf",
+        "landing_url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/t20180207_431020.shtml",
+        "sha256": "f4690898b633160e5749a687a54b23e55f8339d3276fefb0a6decea033f89aa1",
+        "pdf_pages": [
+          7,
+          8
+        ],
+        "printed_pages": [
+          4,
+          5
+        ],
+        "retrieved_at": "2026-12-08",
+        "edition": "生态环境部官方发布稿；PDF首页声明以中国环境科学出版社正式出版文本为准",
+        "normalization": "移除PDF折行空白；保留原文字词和注脚标识。评分表另加空白企业事实列；跨页续表去重表头。"
+      },
+      "cols": 2,
+      "header_rows": 1,
+      "table": {
+        "rows": [
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "敏感程度类型",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 1,
+                "text": "大气环境风险受体",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "类型1（E1）",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 1,
+                "text": "企业周边5公里范围内居住区、医疗卫生机构、文化教育机构、科研单位、行政机关、企事业单位、商场、公园等人口总数5万人以上，或企业周边500米范围内人口总数1000人以上，或企业周边5公里涉及军事禁区、军事管理区、国家相关保密区域",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "类型2（E2）",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 1,
+                "text": "企业周边5公里范围内居住区、医疗卫生机构、文化教育机构、科研单位、行政机关、企事业单位、商场、公园等人口总数1万人以上、5万人以下，或企业周边500米范围内人口总数500人以上、1000人以下",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "类型3（E3）",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 1,
+                "text": "企业周边5公里范围内居住区、医疗卫生机构、文化教育机构、科研单位、行政机关、企事业单位、商场、公园等人口总数1万人以下，且企业周边500米范围内人口总数500人以下",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          }
+        ]
+      },
+      "col_widths_cm": [
+        3.0,
+        12.8
+      ],
+      "placement": {
+        "primary": "air.e.receptor",
+        "references": [],
+        "fallback": "first_applicable_medium"
+      },
+      "fill_columns": [],
+      "fill_map": {},
+      "source_text_sha256": "fd19b5f7e69e583c8757f04cc4251c3bf28797ca230f971e665793da1c5d8698"
+    },
+    {
+      "id": "B-T5",
+      "title": "企业突发环境事件风险分级矩阵表",
+      "kind": "table",
+      "standard_ref": "HJ 941-2018 表5",
+      "slot": "shared.risk.matrix",
+      "medium": "shared",
+      "applies_when": "q >= 1",
+      "version": "2026-12",
+      "status": "verified_official_release",
+      "source": {
+        "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/W020180207362547489418.pdf",
+        "landing_url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/t20180207_431020.shtml",
+        "sha256": "f4690898b633160e5749a687a54b23e55f8339d3276fefb0a6decea033f89aa1",
+        "pdf_pages": [
+          8
+        ],
+        "printed_pages": [
+          5
+        ],
+        "retrieved_at": "2026-12-08",
+        "edition": "生态环境部官方发布稿；PDF首页声明以中国环境科学出版社正式出版文本为准",
+        "normalization": "移除PDF折行空白；保留原文字词和注脚标识。评分表另加空白企业事实列；跨页续表去重表头。"
+      },
+      "cols": 6,
+      "header_rows": 2,
+      "table": {
+        "rows": [
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "环境风险受体敏感程度（E）",
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "grid_column": 1,
+                "text": "风险物质数量与临界量比值（Q）",
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "grid_column": 2,
+                "text": "生产工艺过程与环境风险控制水平（M）",
+                "colspan": 4,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 2,
+                "text": "$M_1$类水平",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "$M_2$类水平",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "$M_3$类水平",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 5,
+                "text": "$M_4$类水平",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "类型1（E1）",
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "grid_column": 1,
+                "text": "$1\\leq Q<10$（$Q_1$）",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "较大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "较大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "重大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 5,
+                "text": "重大",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "$10\\leq Q<100$（$Q_2$）",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "较大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "重大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "重大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 5,
+                "text": "重大",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "$Q\\geq 100$（$Q_3$）",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "重大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "重大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "重大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 5,
+                "text": "重大",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "类型2（E2）",
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "grid_column": 1,
+                "text": "$1\\leq Q<10$（$Q_1$）",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "一般",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "较大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "较大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 5,
+                "text": "重大",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "$10\\leq Q<100$（$Q_2$）",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "较大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "较大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "重大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 5,
+                "text": "重大",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "$Q\\geq 100$（$Q_3$）",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "较大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "重大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "重大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 5,
+                "text": "重大",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "类型3（E3）",
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "grid_column": 1,
+                "text": "$1\\leq Q<10$（$Q_1$）",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "一般",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "一般",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "较大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 5,
+                "text": "较大",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "$10\\leq Q<100$（$Q_2$）",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "一般",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "较大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "较大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 5,
+                "text": "重大",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "$Q\\geq 100$（$Q_3$）",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "较大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "较大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "重大",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 5,
+                "text": "重大",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          }
+        ]
+      },
+      "matrix": {
+        "e_order": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "q_order": [
+          "Q1",
+          "Q2",
+          "Q3"
+        ],
+        "m_order": [
+          "M1",
+          "M2",
+          "M3",
+          "M4"
+        ],
+        "levels": [
+          "一般",
+          "较大",
+          "重大"
+        ]
+      },
+      "col_widths_cm": [
+        2.3,
+        3.1,
+        2.6,
+        2.6,
+        2.6,
+        2.6
+      ],
+      "placement": {
+        "primary": "air.risk.matrix",
+        "references": [
+          "water.risk.matrix"
+        ],
+        "fallback": "first_applicable_medium"
+      },
+      "fill_columns": [],
+      "fill_map": {},
+      "source_text_sha256": "8d14889bbb8cfef8e815aad0bb5dd4febfbf879bce2bd4b294bca9fbef1a31be"
+    },
+    {
+      "id": "B-T6",
+      "title": "企业水环境风险防控措施及突发水环境事件发生情况评估",
+      "kind": "table",
+      "standard_ref": "HJ 941-2018 表6",
+      "slot": "water.m.control",
+      "medium": "water",
+      "applies_when": "q >= 1",
+      "version": "2026-12",
+      "status": "verified_official_release",
+      "source": {
+        "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/W020180207362547489418.pdf",
+        "landing_url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/t20180207_431020.shtml",
+        "sha256": "f4690898b633160e5749a687a54b23e55f8339d3276fefb0a6decea033f89aa1",
+        "pdf_pages": [
+          9,
+          10
+        ],
+        "printed_pages": [
+          6,
+          7
+        ],
+        "retrieved_at": "2026-12-08",
+        "edition": "生态环境部官方发布稿；PDF首页声明以中国环境科学出版社正式出版文本为准",
+        "normalization": "移除PDF折行空白；保留原文字词和注脚标识。评分表另加空白企业事实列；跨页续表去重表头。"
+      },
+      "cols": 5,
+      "header_rows": 1,
+      "table": {
+        "rows": [
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "评估指标",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 1,
+                "text": "评估依据",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "分值",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "企业情况",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "企业得分",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "截流措施",
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "grid_column": 1,
+                "text": "（1）环境风险单元设防渗漏、防腐蚀、防淋溶、防流失措施；且（2）装置围堰与罐区防火堤（围堰）外设排水切换阀，正常情况下通向雨水系统的阀门关闭，通向事故存液池、应急事故水池、清净废水排放缓冲池或污水处理系统的阀门打开；且（3）前述措施日常管理及维护良好，有专人负责阀门切换或设置自动切换设施，保证初期雨水、泄漏物和受污染的消防水排入污水系统",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "0",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "有任意一个环境风险单元（包括可能发生液体泄漏或产生液体泄漏物的危险废物贮存场所）的截流措施不符合上述任意一条要求的",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "8",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "事故废水收集措施",
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "grid_column": 1,
+                "text": "（1）按相关设计规范设置应急事故水池、事故存液池或清净废水排放缓冲池等事故排水收集设施，并根据相关设计规范、下游环境风险受体敏感程度和易发生极端天气情况，设计事故排水收集设施的容量；且（2）确保事故排水收集设施在事故状态下能顺利收集泄漏物和消防水，日常保持足够的事故排水缓冲容量；且（3）通过协议单位或自建管线，能将所收集废水送至厂区内污水处理设施处理",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "0",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "有任意一个环境风险单元（包括可能发生液体泄漏或产生液体泄漏物的危险废物贮存场所）的事故排水收集措施不符合上述任意一条要求的",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "8",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "清净废水系统风险防控措施",
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "grid_column": 1,
+                "text": "（1）不涉及清净废水；或（2）厂区内清净废水均可排入废水处理系统；或清污分流，且清净废水系统具有下述所有措施：①具有收集受污染的清净废水的缓冲池（或收集池），池内日常保持足够的事故排水缓冲容量；池内设有提升设施或通过自流，能将所收集物送至厂区内污水处理设施处理；且②具有清净废水系统的总排口监视及关闭设施，有专人负责在紧急情况下关闭清净废水总排口，防止受污染的清净废水和泄漏物进入外环境",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "0",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "涉及清净废水，有任意一个环境风险单元的清净废水系统风险防控措施不符合上述（2）要求的",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "8",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "雨水排水系统风险防控措施",
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "grid_column": 1,
+                "text": "（1）厂区内雨水均进入废水处理系统；或雨污分流，且雨水排水系统具有下述所有措施：①具有收集初期雨水的收集池或雨水监控池；池出水管上设置切断阀，正常情况下阀门关闭，防止受污染的雨水外排；池内设有提升设施或通过自流，能将所收集物送至厂区内污水处理设施处理；②具有雨水系统总排口（含泄洪渠）监视及关闭设施，在紧急情况下有专人负责关闭雨水系统总排口（含与清净废水共用一套排水系统情况），防止雨水、消防水和泄漏物进入外环境（2）如果有排洪沟，排洪沟不得通过生产区和罐区，或具有防止泄漏物和受污染的消防水等流入区域排洪沟的措施",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "0",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "不符合上述要求的",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "8",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "生产废水处理系统风险防控措施",
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "grid_column": 1,
+                "text": "（1）无生产废水产生或外排；或（2）有废水外排时：①受污染的循环冷却水、雨水、消防水等排入生产废水系统或独立处理系统；②生产废水排放前设监控池，能够将不合格废水送废水处理设施处理；③如企业受污染的清净废水或雨水进入废水处理系统处理，则废水处理系统应设置事故水缓冲设施；④具有生产废水总排口监视及关闭设施，有专人负责启闭，确保泄漏物、受污染的消防水、不合格废水不排出厂外",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "0",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "涉及废水外排，且不符合上述（2）中任意一条要求的",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "8",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "废水排放去向",
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "grid_column": 1,
+                "text": "无生产废水产生或外排",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "0",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "（1）依法获取污水排入排水管网许可，进入城镇污水处理厂；或（2）进入工业废水集中处理厂；或（3）进入其他单位",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "6",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "（1）直接进入海域或进入江、河、湖、库等水环境；或（2）进入城市下水道再入江、河、湖、库或再进入海域；或（3）未依法取得污水排入排水管网许可，进入城镇污水处理厂；或（4）直接进入污灌农田或蒸发地",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "12",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "厂内危险废物环境管理",
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "grid_column": 1,
+                "text": "（1）不涉及危险废物的；或（2）针对危险废物分区贮存、运输、利用、处置具有完善的专业设施和风险防控措施",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "0",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "不具备完善的危险废物贮存、运输、利用、处置设施和风险防控措施",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "10",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "近3年内突发水环境事件发生情况",
+                "colspan": 1,
+                "vertical_merge": "restart"
+              },
+              {
+                "grid_column": 1,
+                "text": "发生过特别重大及重大等级突发水环境事件的",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "8",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "发生过较大等级突发水环境事件的",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "6",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "发生过一般等级突发水环境事件的",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "4",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": "continue"
+              },
+              {
+                "grid_column": 1,
+                "text": "未发生突发水环境事件的",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 2,
+                "text": "0",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 3,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 4,
+                "text": "",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "注：本表中相关规范具体指GB50483、GB50160、GB50351、GB50747、SH3015",
+                "colspan": 5,
+                "vertical_merge": null
+              }
+            ],
+            "role": "note"
+          }
+        ]
+      },
+      "scoring": {
+        "cap": 70,
+        "aggregation": "sum_group_maxima",
+        "score_column": 2,
+        "group_maxima": {
+          "interception": 8,
+          "accident_water_collection": 8,
+          "clean_wastewater": 8,
+          "rainwater_system": 8,
+          "production_wastewater_treatment": 8,
+          "wastewater_destination": 12,
+          "hazardous_waste_management": 10,
+          "accident_history": 8
+        }
+      },
+      "col_widths_cm": [
+        3.0,
+        7.2,
+        1.3,
+        2.8,
+        1.5
+      ],
+      "placement": {
+        "primary": "water.m.control",
+        "references": [],
+        "fallback": "first_applicable_medium"
+      },
+      "fill_columns": [
+        "企业情况",
+        "企业得分"
+      ],
+      "fill_column_indices": [
+        3,
+        4
+      ],
+      "fill_map": {
+        "企业情况": "risk_scores.basis",
+        "企业得分": "risk_scores.score"
+      },
+      "fill_policy": {
+        "missing_value": "未评价",
+        "blocked": true,
+        "forbid_m_value_if_missing": true,
+        "mode": "metadata_only"
+      },
+      "fill_rows": [
+        {
+          "key": "interception",
+          "rows": [
+            1,
+            2
+          ]
+        },
+        {
+          "key": "accident_water_collection",
+          "rows": [
+            3,
+            4
+          ]
+        },
+        {
+          "key": "clean_wastewater",
+          "rows": [
+            5,
+            6
+          ]
+        },
+        {
+          "key": "rainwater_system",
+          "rows": [
+            7,
+            8
+          ]
+        },
+        {
+          "key": "production_wastewater_treatment",
+          "rows": [
+            9,
+            10
+          ]
+        },
+        {
+          "key": "wastewater_destination",
+          "rows": [
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "key": "hazardous_waste_management",
+          "rows": [
+            14,
+            15
+          ]
+        },
+        {
+          "key": "accident_history",
+          "rows": [
+            16,
+            17,
+            18,
+            19
+          ]
+        }
+      ],
+      "source_text_sha256": "bc9cd255c64cced8545d6fa8ef33fc27119fd0ab0f254848ed4fc9b8edfc98fc"
+    },
+    {
+      "id": "B-T7",
+      "title": "水环境风险受体敏感程度类型划分",
+      "kind": "table",
+      "standard_ref": "HJ 941-2018 表7",
+      "slot": "water.e.receptor",
+      "medium": "water",
+      "applies_when": "q >= 1",
+      "version": "2026-12",
+      "status": "verified_official_release",
+      "source": {
+        "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/W020180207362547489418.pdf",
+        "landing_url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/t20180207_431020.shtml",
+        "sha256": "f4690898b633160e5749a687a54b23e55f8339d3276fefb0a6decea033f89aa1",
+        "pdf_pages": [
+          11
+        ],
+        "printed_pages": [
+          8
+        ],
+        "retrieved_at": "2026-12-08",
+        "edition": "生态环境部官方发布稿；PDF首页声明以中国环境科学出版社正式出版文本为准",
+        "normalization": "移除PDF折行空白；保留原文字词和注脚标识。评分表另加空白企业事实列；跨页续表去重表头。"
+      },
+      "cols": 2,
+      "header_rows": 1,
+      "table": {
+        "rows": [
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "敏感程度类型",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 1,
+                "text": "水环境风险受体",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "类型1（E1）",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 1,
+                "text": "（1）企业雨水排口、清净废水排口、污水排口下游10公里流经范围内有如下一类或多类环境风险受体：集中式地表水、地下水饮用水水源保护区（包括一级保护区、二级保护区及准保护区）；农村及分散式饮用水水源保护区；（2）废水排入受纳水体后24小时流经范围（按受纳河流最大日均流速计算）内涉及跨国界的",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "类型2（E2）",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 1,
+                "text": "（1）企业雨水排口、清净废水排口、污水排口下游10公里流经范围内有生态保护红线划定的或具有水生态服务功能的其他水生态环境敏感区和脆弱区，如国家公园，国家级和省级水产种质资源保护区，水产养殖区，天然渔场，海水浴场，盐场保护区，国家重要湿地，国家级和地方级海洋特别保护区，国家级和地方级海洋自然保护区，生物多样性保护优先区域，国家级和地方级自然保护区，国家级和省级风景名胜区，世界文化和自然遗产地，国家级和省级森林公园，世界、国家和省级地质公园，基本农田保护区，基本草原；（2）企业雨水排口、清净废水排口、污水排口下游10公里流经范围内涉及跨省界的；（3）企业位于溶岩地貌、泄洪区、泥石流多发等地区",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "类型3（E3）",
+                "colspan": 1,
+                "vertical_merge": null
+              },
+              {
+                "grid_column": 1,
+                "text": "不涉及类型1和类型2情况的",
+                "colspan": 1,
+                "vertical_merge": null
+              }
+            ]
+          },
+          {
+            "grid_before": 0,
+            "grid_after": 0,
+            "cells": [
+              {
+                "grid_column": 0,
+                "text": "注：本表中规定的距离范围以到各类水环境保护目标或保护区域的边界为准",
+                "colspan": 2,
+                "vertical_merge": null
+              }
+            ],
+            "role": "note"
+          }
+        ]
+      },
+      "col_widths_cm": [
+        3.0,
+        12.8
+      ],
+      "placement": {
+        "primary": "water.e.receptor",
+        "references": [],
+        "fallback": "first_applicable_medium"
+      },
+      "fill_columns": [],
+      "fill_map": {},
+      "source_text_sha256": "5697f3f6907e2bca309cea7aae8d715c0d2fa04d2bfcba3d8b7ed0dd62c74864",
+      "search_aliases": {
+        "岩溶": "溶岩地貌"
+      }
+    },
+    {
+      "id": "B-G1",
+      "title": "风险物质数量与临界量比值Q计算公式",
+      "kind": "formula",
+      "standard_ref": "HJ 941-2018 6.1；7.1",
+      "slot": "shared.q.formula",
+      "medium": "shared",
+      "applies_when": "always",
+      "version": "2026-12",
+      "status": "verified_official_release",
+      "source": {
+        "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/W020180207362547489418.pdf",
+        "landing_url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/t20180207_431020.shtml",
+        "sha256": "f4690898b633160e5749a687a54b23e55f8339d3276fefb0a6decea033f89aa1",
+        "pdf_pages": [
+          6
+        ],
+        "printed_pages": [
+          3
+        ],
+        "retrieved_at": "2026-12-08",
+        "edition": "生态环境部官方发布稿；PDF首页声明以中国环境科学出版社正式出版文本为准"
+      },
+      "placement": {
+        "primary": "air.q",
+        "references": [
+          "water.q"
+        ],
+        "fallback": "first_applicable_medium"
+      },
+      "content": {
+        "latex": "Q=\\frac{q_1}{Q_1}+\\frac{q_2}{Q_2}+\\cdots+\\frac{q_n}{Q_n}",
+        "plain": "Q = q1/Q1 + q2/Q2 + … + qn/Qn",
+        "variables": [
+          {
+            "symbol": "q1…qn",
+            "latex": "q_1\\ldots q_n",
+            "meaning": "每种风险物质的存在量（如存在量呈动态变化，则按年度内最大存在量计算）",
+            "unit": "t"
+          },
+          {
+            "symbol": "Q1…Qn",
+            "latex": "Q_1\\ldots Q_n",
+            "meaning": "每种风险物质的临界量",
+            "unit": "t"
+          }
+        ]
+      },
+      "source_content": {
+        "plain": "Q = w1/W1 + w2/W2 + … + wn/Wn",
+        "variables": [
+          {
+            "symbol": "w1, w2, ..., wn",
+            "meaning": "每种风险物质的存在量",
+            "unit": "t"
+          },
+          {
+            "symbol": "W1, W2, ..., Wn",
+            "meaning": "每种风险物质的临界量",
+            "unit": "t"
+          }
+        ]
+      },
+      "notation_mapping": {
+        "q_i": "w_i",
+        "Q_i": "W_i",
+        "basis": "按v0.7编写契约使用q/Q；与官方原式w/W为等价记号替换，不改变比值、单位或含义。"
+      },
+      "fill_columns": [],
+      "fill_map": {}
+    },
+    {
+      "id": "B-G2",
+      "title": "风险物质数量与临界量比值Q水平划分",
+      "kind": "rule",
+      "standard_ref": "HJ 941-2018 6.1；7.1",
+      "slot": "shared.q.tiers",
+      "medium": "shared",
+      "applies_when": "always",
+      "version": "2026-12",
+      "status": "verified_official_release",
+      "source": {
+        "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/W020180207362547489418.pdf",
+        "landing_url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201802/t20180207_431020.shtml",
+        "sha256": "f4690898b633160e5749a687a54b23e55f8339d3276fefb0a6decea033f89aa1",
+        "pdf_pages": [
+          6
+        ],
+        "printed_pages": [
+          3
+        ],
+        "retrieved_at": "2026-12-08",
+        "edition": "生态环境部官方发布稿；PDF首页声明以中国环境科学出版社正式出版文本为准"
+      },
+      "placement": {
+        "primary": "air.q",
+        "references": [
+          "water.q"
+        ],
+        "fallback": "first_applicable_medium"
+      },
+      "content": {
+        "plain": "按照数值大小，将Q划分为4个水平：\n（1）Q＜1，以Q0表示，企业直接评为一般环境风险等级；\n（2）1≤Q＜10，以Q1表示；\n（3）10≤Q＜100，以Q2表示；\n（4）Q≥100，以Q3表示。",
+        "inline": "按照数值大小，将$Q$划分为4个水平：\n（1）$Q<1$，以$Q_0$表示，企业直接评为一般环境风险等级；\n（2）$1\\leq Q<10$，以$Q_1$表示；\n（3）$10\\leq Q<100$，以$Q_2$表示；\n（4）$Q\\geq 100$，以$Q_3$表示。"
+      },
+      "fill_columns": [],
+      "fill_map": {}
+    },
+    {
+      "id": "B-G3",
+      "title": "事故废水最大收集量计算公式",
+      "kind": "formula",
+      "standard_ref": "按报告编制依据（GB/T 50483-2019 事故水池容量要求；公式写法按项目采用）",
+      "slot": "water.accident.formula",
+      "medium": "water",
+      "applies_when": "always",
+      "version": "2026-12",
+      "status": "verified_internal_reference",
+      "source": {
+        "kind": "internal_reference",
+        "reference": "完成4—标黄内容（4.3.1.1）",
+        "sha256": "a927a1c8b1f9ef5b7ce799870c98095bee4947e1aaf30321039a7a6fd6603a2f",
+        "retrieved_at": "2026-12-09"
+      },
+      "placement": {
+        "primary": "4.2.3",
+        "references": []
+      },
+      "content": {
+        "latex": "V_{\\mathrm{总}}=(V_1+V_2+V_3)_{\\mathrm{max}}-V_4-V_5",
+        "plain": "V总=(V1+V2+V3)max−V4−V5",
+        "sub_formulas": [
+          {
+            "latex": "V_2=\\sum Q_{\\mathrm{消}}t_{\\mathrm{消}}",
+            "plain": "V2=∑Q消t消"
+          }
+        ],
+        "variables": [
+          {
+            "symbol": "V1",
+            "latex": "V_1",
+            "meaning": "最大一个容量的设备或储罐的物料量",
+            "unit": "m³"
+          },
+          {
+            "symbol": "V2",
+            "latex": "V_2",
+            "meaning": "装置区火灾、爆炸事故消防用水量",
+            "unit": "m³"
+          },
+          {
+            "symbol": "Q消",
+            "latex": "Q_{\\mathrm{消}}",
+            "meaning": "消防设施给水流量",
+            "unit": "L/s"
+          },
+          {
+            "symbol": "t消",
+            "latex": "t_{\\mathrm{消}}",
+            "meaning": "消防设施对应的设计消防历时",
+            "unit": "h"
+          },
+          {
+            "symbol": "V3",
+            "latex": "V_3",
+            "meaning": "当地最大降雨量",
+            "unit": "m³"
+          },
+          {
+            "symbol": "V4",
+            "latex": "V_4",
+            "meaning": "装置围堤内净空容量",
+            "unit": "m³"
+          },
+          {
+            "symbol": "V5",
+            "latex": "V_5",
+            "meaning": "事故废水管道容量",
+            "unit": "m³"
+          }
+        ]
+      },
+      "fill_columns": [],
+      "fill_map": {}
+    }
+  ]
+}

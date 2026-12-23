@@ -1,0 +1,11 @@
+{
+  "title": "示例企业突发环境事件应急预案编制说明",
+  "company_name": "示例企业",
+  "document_type": "compilation_notes",
+  "facts_task_id": "00000000-0000-0000-0000-000000000000",
+  "generation_mode": "task",
+  "demand_driven": true,
+  "stages": [1, 2, 3, 4, 5, 6],
+  "supplement_external_contacts": false,
+  "supplement_external_receptors": false
+}

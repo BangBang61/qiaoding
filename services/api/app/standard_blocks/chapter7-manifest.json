@@ -1,0 +1,120 @@
+{
+  "version": "chapter7-manifest-v1",
+  "sections": [
+    {
+      "code": "7.1.1",
+      "medium": "air",
+      "path": "always",
+      "blocks": [
+        "B-G1",
+        "B-G2"
+      ],
+      "q0_conclusion_required": false
+    },
+    {
+      "code": "7.1.2",
+      "medium": "air",
+      "path": "q>=1",
+      "blocks": [
+        "B-T1",
+        "B-T2",
+        "B-T3"
+      ],
+      "q0_conclusion_required": false
+    },
+    {
+      "code": "7.1.3",
+      "medium": "air",
+      "path": "q>=1",
+      "blocks": [
+        "B-T4"
+      ],
+      "q0_conclusion_required": false
+    },
+    {
+      "code": "7.1.4",
+      "medium": "air",
+      "path": "q>=1",
+      "blocks": [
+        "B-T5"
+      ],
+      "q0_conclusion_required": true
+    },
+    {
+      "code": "7.2.1",
+      "medium": "water",
+      "path": "always",
+      "blocks": [
+        "B-G1",
+        "B-G2"
+      ],
+      "q0_conclusion_required": false
+    },
+    {
+      "code": "7.2.2",
+      "medium": "water",
+      "path": "q>=1",
+      "blocks": [
+        "B-T1",
+        "B-T6",
+        "B-T3"
+      ],
+      "q0_conclusion_required": false
+    },
+    {
+      "code": "7.2.3",
+      "medium": "water",
+      "path": "q>=1",
+      "blocks": [
+        "B-T7"
+      ],
+      "q0_conclusion_required": false
+    },
+    {
+      "code": "7.2.4",
+      "medium": "water",
+      "path": "q>=1",
+      "blocks": [
+        "B-T5"
+      ],
+      "q0_conclusion_required": true
+    },
+    {
+      "code": "7.3.1",
+      "medium": null,
+      "path": "always",
+      "blocks": []
+    },
+    {
+      "code": "7.3.2",
+      "medium": null,
+      "path": "always",
+      "blocks": []
+    },
+    {
+      "code": "7.3.3",
+      "medium": null,
+      "path": "always",
+      "blocks": []
+    }
+  ],
+  "shared_placement": {
+    "default_primary_medium": "air",
+    "fallback": "first_applicable_medium",
+    "references": "subsequent_applicable_sections"
+  },
+  "q0_policy": {
+    "omit": [
+      "M",
+      "E",
+      "matrix"
+    ],
+    "retain": [
+      "Q计算表",
+      "B-G1",
+      "B-G2"
+    ],
+    "conclusion": "一般-介质（Q0）"
+  },
+  "company_fill_mode": "metadata_only"
+}

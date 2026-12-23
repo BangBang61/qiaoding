@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "figures": [
+    {
+      "id": "compilation-notes-procedure",
+      "document_type": "compilation_notes",
+      "title": "环境应急预案编制程序图",
+      "caption": "图1 环境应急预案编制程序图",
+      "image": "fixed/compilation-notes-procedure.png",
+      "note": "固定图件：取自参考编制说明样稿 图1 环境应急预案编制程序图"
+    }
+  ]
+}

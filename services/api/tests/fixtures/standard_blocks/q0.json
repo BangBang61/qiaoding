@@ -1,0 +1,50 @@
+{
+  "scenario": "synthetic_q0",
+  "q_by_medium": {
+    "air": 0.2,
+    "water": 0.1
+  },
+  "entries": {
+    "qa": {
+      "kind": "q_hj941",
+      "medium": "air",
+      "applicability": "applicable",
+      "result": {
+        "status": "computed",
+        "values": {
+          "q": 0.2,
+          "grade": "Q0"
+        }
+      },
+      "basis": "合成物质甲最大存在量1t，临界量5t，q/Q=0.2。",
+      "source": "synthetic_fixture",
+      "fact_ids": [
+        "synthetic-q_hj941-air"
+      ]
+    },
+    "qw": {
+      "kind": "q_hj941",
+      "medium": "water",
+      "applicability": "applicable",
+      "result": {
+        "status": "computed",
+        "values": {
+          "q": 0.1,
+          "grade": "Q0"
+        }
+      },
+      "basis": "合成物质乙最大存在量1t，临界量10t，q/Q=0.1。",
+      "source": "synthetic_fixture",
+      "fact_ids": [
+        "synthetic-q_hj941-water"
+      ]
+    }
+  },
+  "conclusion": {
+    "computed": {
+      "grade": "一般",
+      "scope": "enterprise"
+    }
+  },
+  "markdown": "〔章标题〕7 企业突发环境事件风险等级（合成示例）\n7.1 大气环境风险等级\n7.1.1 Q计算\n【标准表：B-G1】\n【标准表：B-G2】\n表X-Y 大气风险物质Q计算表〔表题〕\n| 风险物质 | 最大存在量（t） | 临界量（t） | 比值 |\n| --- | --- | --- | --- |\n| 合成物质甲 | 1 | 5 | 0.2 |\n按合成调查台账，Q=0.2，本次为Q0。\n7.1.4 大气环境风险等级\nQ小于1，直接判定为一般-大气（Q0）。\n7.2 水环境风险等级\n7.2.1 Q计算\nQ公式见【标准表引用：B-G1】。\nQ分档见【标准表引用：B-G2】。\n表X-Y 水风险物质Q计算表〔表题〕\n| 风险物质 | 最大存在量（t） | 临界量（t） | 比值 |\n| --- | --- | --- | --- |\n| 合成物质乙 | 1 | 10 | 0.1 |\n按合成调查台账，Q=0.1，本次为Q0。\n7.2.4 水环境风险等级\nQ小于1，直接判定为一般-水（Q0）。\n7.3 企业风险等级确定与调整\n7.3.1 等级确定\n取大气、水两介质等级较高者，本次企业风险等级为一般。\n7.3.2 等级调整\n合成调查台账确认近三年无适用处罚，等级无需调整。\n7.3.3 等级表征\n本次企业风险等级为一般，表征为一般［一般-大气（Q0）+一般-水（Q0）］。\n"
+}

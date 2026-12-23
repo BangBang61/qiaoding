@@ -1,0 +1,58 @@
+{
+  "id": "response-flow-v1",
+  "title": "应急响应程序图",
+  "canvas": { "width": 1000, "height": 1400 },
+  "font": { "normal": 24, "small": 20, "line": 3 },
+  "nodes": [
+    { "slot": "start",    "text": "事故发生",           "shape": "ellipse", "xy": [520, 60],   "w": 180, "h": 56 },
+    { "slot": "alarm",    "text": "接警",               "shape": "rect",    "xy": [520, 165],  "w": 180, "h": 56 },
+    { "slot": "judge",    "text": "警情判别\n响应级别",  "shape": "diamond", "xy": [520, 300],  "w": 230, "h": 96 },
+    { "slot": "report",   "text": "报警",               "shape": "rect",    "xy": [230, 300],  "w": 150, "h": 56 },
+    { "slot": "feedback", "text": "信息反馈",           "shape": "rect",    "xy": [810, 300],  "w": 150, "h": 56 },
+    { "slot": "activate", "text": "应急启动",           "shape": "rect",    "xy": [520, 470],  "w": 180, "h": 56 },
+    { "slot": "rescue",   "text": "救援行动",           "shape": "rect",    "xy": [520, 650],  "w": 180, "h": 56 },
+    { "slot": "control",  "text": "事态控制",           "shape": "rect",    "xy": [520, 830],  "w": 180, "h": 56 },
+    { "slot": "end",      "text": "应急结束",           "shape": "rect",    "xy": [520, 1010], "w": 180, "h": 56 },
+    { "slot": "recover",  "text": "应急恢复",           "shape": "rect",    "xy": [520, 1180], "w": 180, "h": 56 },
+    { "slot": "summary",  "text": "总结评审",           "shape": "rect",    "xy": [810, 1010], "w": 150, "h": 56 },
+    { "slot": "expand",   "text": "扩大应急",           "shape": "rect",    "xy": [230, 650],  "w": 150, "h": 56 },
+    { "slot": "reinforce","text": "申请增援",           "shape": "rect",    "xy": [230, 830],  "w": 150, "h": 56 }
+  ],
+  "edges": [
+    { "from": "start",     "to": "alarm",     "route": "v" },
+    { "from": "alarm",     "to": "judge",     "route": "v" },
+    { "from": "judge",     "to": "report",    "route": "h", "label": "Y", "label_xy": [350, 278] },
+    { "from": "judge",     "to": "feedback",  "route": "h", "label": "N", "label_xy": [690, 278] },
+    { "from": "feedback",  "to": "alarm",     "route": "poly", "points": [[810, 272], [810, 165], [610, 165]] },
+    { "from": "judge",     "to": "activate",  "route": "v", "label": "Y", "label_xy": [548, 390] },
+    { "from": "activate",  "to": "rescue",    "route": "v" },
+    { "from": "rescue",    "to": "control",   "route": "v" },
+    { "from": "control",   "to": "end",       "route": "v", "label": "Y", "label_xy": [548, 922] },
+    { "from": "control",   "to": "reinforce", "route": "h", "label": "N", "label_xy": [350, 812] },
+    { "from": "reinforce", "to": "expand",    "route": "v" },
+    { "from": "expand",    "to": "rescue",    "route": "h" },
+    { "from": "end",       "to": "summary",   "route": "h" },
+    { "from": "end",       "to": "recover",   "route": "v" }
+  ],
+  "expansions": [
+    {
+      "anchor": "activate", "side": "left", "max": 4,
+      "box": { "w": 165, "h": 42 }, "x": 230, "y0": 395, "dy": 52,
+      "default_items": ["应急人员到位", "信息网络开通", "应急物资调配", "现场指挥到位"]
+    },
+    {
+      "anchor": "rescue", "side": "right", "max": 8,
+      "box": { "w": 180, "h": 42 }, "x": 810, "y0": 480, "dy": 48,
+      "default_items": ["人员救助", "工程抢险", "警戒与交通管制", "医疗救护", "人群疏散", "环境保护", "现场监测", "专家支持"]
+    },
+    {
+      "anchor": "recover", "side": "left", "max": 4,
+      "box": { "w": 165, "h": 42 }, "x": 230, "y0": 1100, "dy": 52,
+      "default_items": ["现场清理", "解除警戒", "善后处理", "事故调查"]
+    }
+  ],
+  "rules": {
+    "require_decision_labels": ["Y", "N"],
+    "max_text_chars": 30
+  }
+}

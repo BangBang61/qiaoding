@@ -1,0 +1,4 @@
+{
+  "version": "1.0",
+  "note": "Local deployment placeholder created because the packaged calculation provenance manifest was missing. Replace with the official provenance.json before final delivery; this file is only hashed into the calculation engine fingerprint."
+}

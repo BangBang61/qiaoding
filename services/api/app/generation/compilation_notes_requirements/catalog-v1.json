@@ -1,0 +1,512 @@
+{
+  "version": "compilation-notes-catalog-v1",
+  "note": "Authoring requirements for the compilation notes, not statutory mandatory fields. Manual audit required before release.",
+  "stages": {
+    "01": [
+      {
+        "key": "company-name",
+        "kind": "enterprise_fact",
+        "object_type": "company",
+        "property_key": "name",
+        "field_path": "company.name",
+        "source_document": "阶段01_企业基本情况与编制缘由_需求文档.md",
+        "source_item": "企业基本情况：企业名称、成立时间、注册地址（或厂址）、法定代表人、经营范围或主营业务、主要生产规模、主要原料、产品去向等以当前任务提取的企业事实和来源资料为准",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "company-registered_address",
+        "kind": "enterprise_fact",
+        "object_type": "company",
+        "property_key": "registered_address",
+        "field_path": "company.registered_address",
+        "source_document": "阶段01_企业基本情况与编制缘由_需求文档.md",
+        "source_item": "企业基本情况：企业名称、成立时间、注册地址（或厂址）、法定代表人、经营范围或主营业务、主要生产规模、主要原料、产品去向等以当前任务提取的企业事实和来源资料为准",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "company-legal_representative",
+        "kind": "enterprise_fact",
+        "object_type": "company",
+        "property_key": "legal_representative",
+        "field_path": "company.legal_representative",
+        "source_document": "阶段01_企业基本情况与编制缘由_需求文档.md",
+        "source_item": "企业基本情况：企业名称、成立时间、注册地址（或厂址）、法定代表人、经营范围或主营业务、主要生产规模、主要原料、产品去向等以当前任务提取的企业事实和来源资料为准",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "company-established_date",
+        "kind": "enterprise_fact",
+        "object_type": "company",
+        "property_key": "established_date",
+        "field_path": "company.established_date",
+        "source_document": "阶段01_企业基本情况与编制缘由_需求文档.md",
+        "source_item": "企业基本情况：企业名称、成立时间、注册地址（或厂址）、法定代表人、经营范围或主营业务、主要生产规模、主要原料、产品去向等以当前任务提取的企业事实和来源资料为准",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "company-industry_name",
+        "kind": "enterprise_fact",
+        "object_type": "company",
+        "property_key": "industry_name",
+        "field_path": "company.industry_name",
+        "source_document": "阶段01_企业基本情况与编制缘由_需求文档.md",
+        "source_item": "企业基本情况：企业名称、成立时间、注册地址（或厂址）、法定代表人、经营范围或主营业务、主要生产规模、主要原料、产品去向等以当前任务提取的企业事实和来源资料为准",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "company-production_scale_statement",
+        "kind": "enterprise_fact",
+        "object_type": "company",
+        "property_key": "production_scale_statement",
+        "field_path": "company.production_scale_statement",
+        "source_document": "阶段01_企业基本情况与编制缘由_需求文档.md",
+        "source_item": "企业基本情况：企业名称、成立时间、注册地址（或厂址）、法定代表人、经营范围或主营业务、主要生产规模、主要原料、产品去向等以当前任务提取的企业事实和来源资料为准",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "compilation-preface_lead",
+        "kind": "plan_measure",
+        "object_type": "compilation_notes",
+        "property_key": "preface_lead",
+        "field_path": null,
+        "source_document": "阶段01_企业基本情况与编制缘由_需求文档.md",
+        "source_item": "固定引导语：为了积极应对可能发生的突发环境事件，有序、高效地组织指挥事故抢险救援工作，依据国家相关法律法规，本公司首次编制《[企业全称]突发环境事件应急预案》，编制说明如下：",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      }
+    ],
+    "02": [
+      {
+        "key": "compilation-background",
+        "kind": "plan_measure",
+        "object_type": "compilation_notes",
+        "property_key": "background",
+        "field_path": null,
+        "source_document": "阶段02_环境应急预案编制过程概述_需求文档.md",
+        "source_item": "编制缘由：说明本次为首次编制或修订突发环境事件应急预案及其目的；企业基本情况在前言中表述，本节不重复展开。",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "compilation-procedure",
+        "kind": "plan_measure",
+        "object_type": "compilation_notes",
+        "property_key": "procedure",
+        "field_path": null,
+        "source_document": "阶段02_环境应急预案编制过程概述_需求文档.md",
+        "source_item": "编制程序：概述编制程序的主要步骤（成立编制机构、资料收集与调查、环境风险评估、应急资源调查、预案编制、征求意见、评审、发布与备案、培训演练、修订更新）。",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "compilation-organization_plan",
+        "kind": "plan_measure",
+        "object_type": "compilation_notes",
+        "property_key": "organization_plan",
+        "field_path": null,
+        "source_document": "阶段02_环境应急预案编制过程概述_需求文档.md",
+        "source_item": "编制组织与计划：编制机构成立时间、职务设置、人员及分工、各阶段进度和经费预算。",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "compilation-procedure_figure",
+        "kind": "plan_measure",
+        "object_type": "compilation_notes",
+        "property_key": "procedure_figure",
+        "field_path": null,
+        "source_document": "阶段02_环境应急预案编制过程概述_需求文档.md",
+        "source_item": "图1：按\"成立编制机构→资料收集与调查→环境风险评估→应急资源调查→预案编制→征求意见→评审→发布备案→培训演练→修订更新\"的顺序示意编制程序",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "compilation-plan_table",
+        "kind": "plan_measure",
+        "object_type": "compilation_notes",
+        "property_key": "plan_table",
+        "field_path": null,
+        "source_document": "阶段02_环境应急预案编制过程概述_需求文档.md",
+        "source_item": "表1：列\"职务｜姓名｜任务｜进度计划｜经费预算\"，行按实际编制组织设置（如组长、组员、编制员，可增减）。",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      }
+    ],
+    "03": [
+      {
+        "key": "company-name",
+        "kind": "enterprise_fact",
+        "object_type": "company",
+        "property_key": "name",
+        "field_path": "company.name",
+        "source_document": "阶段03_环境应急预案编制重点内容说明_需求文档.md",
+        "source_item": "公司基本情况：企业名称、成立时间、注册地址、法定代表人、经营范围、主要生产规模及原料，与预案企业基本情况一致。",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "company-registered_address",
+        "kind": "enterprise_fact",
+        "object_type": "company",
+        "property_key": "registered_address",
+        "field_path": "company.registered_address",
+        "source_document": "阶段03_环境应急预案编制重点内容说明_需求文档.md",
+        "source_item": "公司基本情况：企业名称、成立时间、注册地址、法定代表人、经营范围、主要生产规模及原料，与预案企业基本情况一致。",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "company-legal_representative",
+        "kind": "enterprise_fact",
+        "object_type": "company",
+        "property_key": "legal_representative",
+        "field_path": "company.legal_representative",
+        "source_document": "阶段03_环境应急预案编制重点内容说明_需求文档.md",
+        "source_item": "公司基本情况：企业名称、成立时间、注册地址、法定代表人、经营范围、主要生产规模及原料，与预案企业基本情况一致。",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "company-established_date",
+        "kind": "enterprise_fact",
+        "object_type": "company",
+        "property_key": "established_date",
+        "field_path": "company.established_date",
+        "source_document": "阶段03_环境应急预案编制重点内容说明_需求文档.md",
+        "source_item": "公司基本情况：企业名称、成立时间、注册地址、法定代表人、经营范围、主要生产规模及原料，与预案企业基本情况一致。",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "company-industry_name",
+        "kind": "enterprise_fact",
+        "object_type": "company",
+        "property_key": "industry_name",
+        "field_path": "company.industry_name",
+        "source_document": "阶段03_环境应急预案编制重点内容说明_需求文档.md",
+        "source_item": "公司基本情况：企业名称、成立时间、注册地址、法定代表人、经营范围、主要生产规模及原料，与预案企业基本情况一致。",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "company-production_scale_statement",
+        "kind": "enterprise_fact",
+        "object_type": "company",
+        "property_key": "production_scale_statement",
+        "field_path": "company.production_scale_statement",
+        "source_document": "阶段03_环境应急预案编制重点内容说明_需求文档.md",
+        "source_item": "公司基本情况：企业名称、成立时间、注册地址、法定代表人、经营范围、主要生产规模及原料，与预案企业基本情况一致。",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "risk-grade",
+        "kind": "derived_value",
+        "object_type": "risk",
+        "property_key": "grade",
+        "field_path": null,
+        "source_document": "阶段03_环境应急预案编制重点内容说明_需求文档.md",
+        "source_item": "环境风险评估：说明是否同时涉及突发大气环境和水环境事件风险；有可用结论时写出企业突发环境事件风险等级及表征",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "site_plans-scenario",
+        "kind": "enterprise_fact",
+        "object_type": "site_plans",
+        "property_key": "scenario",
+        "field_path": "site_plans.scenario",
+        "source_document": "阶段03_环境应急预案编制重点内容说明_需求文档.md",
+        "source_item": "列出本预案实际设置的现场处置方案（如火灾事故、液体物料泄漏、环保处理设施非正常运转等现场处置方案，以本预案实际设置的方案为准）",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "compilation-key_contents_table",
+        "kind": "plan_measure",
+        "object_type": "compilation_notes",
+        "property_key": "key_contents_table",
+        "field_path": null,
+        "source_document": "阶段03_环境应急预案编制重点内容说明_需求文档.md",
+        "source_item": "用一张重点内容表概括本预案各组成部分的编制重点与主要内容。",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      }
+    ],
+    "04": [
+      {
+        "key": "compilation-survey_scope",
+        "kind": "plan_measure",
+        "object_type": "compilation_notes",
+        "property_key": "survey_scope",
+        "field_path": null,
+        "source_document": "阶段04_征求意见及采纳情况说明_需求文档.md",
+        "source_item": "先说明征求意见的范围与方式：向本企业员工、周边单位员工和周边可能受影响的居民征求了意见；具体调查对象类别、人数和方式以企业调查记录为准。",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "compilation-survey_questionnaire_table",
+        "kind": "plan_measure",
+        "object_type": "compilation_notes",
+        "property_key": "survey_questionnaire_table",
+        "field_path": null,
+        "source_document": "阶段04_征求意见及采纳情况说明_需求文档.md",
+        "source_item": "表3采用固定表结构与固定问卷内容：正文输出表题和占位【固定表：编制说明表3】，不要手写表3的Markdown表格。",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "compilation-survey_results_table",
+        "kind": "plan_measure",
+        "object_type": "compilation_notes",
+        "property_key": "survey_results_table",
+        "field_path": null,
+        "source_document": "阶段04_征求意见及采纳情况说明_需求文档.md",
+        "source_item": "表4采用固定表结构与默认数据：正文输出表题和占位【固定表：编制说明表4】，不要手写表4的Markdown表格。",
+        "required": false,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "compilation-opinion_adoption",
+        "kind": "plan_measure",
+        "object_type": "compilation_notes",
+        "property_key": "opinion_adoption",
+        "field_path": null,
+        "source_document": "阶段04_征求意见及采纳情况说明_需求文档.md",
+        "source_item": "采纳情况：逐条归纳各方提出的意见和建议（以调查记录实际意见为准），说明本预案编制中已采纳的情况。",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      }
+    ],
+    "05": [
+      {
+        "key": "compilation-internal_review_organization",
+        "kind": "plan_measure",
+        "object_type": "compilation_notes",
+        "property_key": "internal_review_organization",
+        "field_path": null,
+        "source_document": "阶段05_预案内部审核发现的问题及整改_需求文档.md",
+        "source_item": "先说明内部审核的组织情况：组织主体（企业组织相关人员或编制组自查）、审核对象（《突发环境事件应急预案》《环境风险评估报告》《环境应急资源调查报告》和《编制说明》）和审核方式。",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "compilation-internal_review_table",
+        "kind": "plan_measure",
+        "object_type": "compilation_notes",
+        "property_key": "internal_review_table",
+        "field_path": null,
+        "source_document": "阶段05_预案内部审核发现的问题及整改_需求文档.md",
+        "source_item": "表5逐行列出审核发现的问题、采纳情况和整改内容。",
+        "required": false,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "rectifications-problem",
+        "kind": "enterprise_fact",
+        "object_type": "rectifications",
+        "property_key": "problem",
+        "field_path": "rectifications.problem",
+        "source_document": "阶段05_预案内部审核发现的问题及整改_需求文档.md",
+        "source_item": "表5逐行列出审核发现的问题、采纳情况和整改内容。",
+        "required": false,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "rectifications-measure",
+        "kind": "enterprise_fact",
+        "object_type": "rectifications",
+        "property_key": "measure",
+        "field_path": "rectifications.measure",
+        "source_document": "阶段05_预案内部审核发现的问题及整改_需求文档.md",
+        "source_item": "表5逐行列出审核发现的问题、采纳情况和整改内容。",
+        "required": false,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "rectifications-completion_status",
+        "kind": "enterprise_fact",
+        "object_type": "rectifications",
+        "property_key": "completion_status",
+        "field_path": "rectifications.completion_status",
+        "source_document": "阶段05_预案内部审核发现的问题及整改_需求文档.md",
+        "source_item": "表5逐行列出审核发现的问题、采纳情况和整改内容。",
+        "required": false,
+        "critical": false,
+        "applicable_if": null
+      }
+    ],
+    "06": [
+      {
+        "key": "compilation-drill_organization",
+        "kind": "plan_measure",
+        "object_type": "compilation_notes",
+        "property_key": "drill_organization",
+        "field_path": null,
+        "source_document": "阶段06_演练暴露问题及解决措施_需求文档.md",
+        "source_item": "先说明检验性演练（或桌面推演）的形式、组织情况和目的。",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "compilation-drill_issue_table",
+        "kind": "plan_measure",
+        "object_type": "compilation_notes",
+        "property_key": "drill_issue_table",
+        "field_path": null,
+        "source_document": "阶段06_演练暴露问题及解决措施_需求文档.md",
+        "source_item": "表6逐行列出暴露的问题和对应解决措施",
+        "required": false,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "drills-name",
+        "kind": "enterprise_fact",
+        "object_type": "drills",
+        "property_key": "name",
+        "field_path": "drills.name",
+        "source_document": "阶段06_演练暴露问题及解决措施_需求文档.md",
+        "source_item": "演练时间、地点、参加人员和演练情景以企业演练记录为准",
+        "required": false,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "drills-date",
+        "kind": "enterprise_fact",
+        "object_type": "drills",
+        "property_key": "date",
+        "field_path": "drills.date",
+        "source_document": "阶段06_演练暴露问题及解决措施_需求文档.md",
+        "source_item": "演练时间、地点、参加人员和演练情景以企业演练记录为准",
+        "required": false,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "drills-problem",
+        "kind": "enterprise_fact",
+        "object_type": "drills",
+        "property_key": "problem",
+        "field_path": "drills.problem",
+        "source_document": "阶段06_演练暴露问题及解决措施_需求文档.md",
+        "source_item": "表6逐行列出暴露的问题和对应解决措施",
+        "required": false,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "drills-measure",
+        "kind": "enterprise_fact",
+        "object_type": "drills",
+        "property_key": "measure",
+        "field_path": "drills.measure",
+        "source_document": "阶段06_演练暴露问题及解决措施_需求文档.md",
+        "source_item": "表6逐行列出暴露的问题和对应解决措施",
+        "required": false,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "drills-completion_status",
+        "kind": "enterprise_fact",
+        "object_type": "drills",
+        "property_key": "completion_status",
+        "field_path": "drills.completion_status",
+        "source_document": "阶段06_演练暴露问题及解决措施_需求文档.md",
+        "source_item": "暴露的问题与措施以当前任务的企业演练记录或本次编制检验记录为准",
+        "required": false,
+        "critical": false,
+        "applicable_if": null
+      }
+    ],
+    "07": [
+      {
+        "key": "legal-review_basis",
+        "kind": "legal_general",
+        "object_type": "legal",
+        "property_key": "review_basis",
+        "field_path": null,
+        "source_document": "阶段07_环境应急预案评审情况说明_需求文档.md",
+        "source_item": "评审依据：说明根据《企业事业单位突发环境事件应急预案备案管理办法（试行）》（环发〔2015〕4号）第十条等现行有效规定，企业编制环境应急预案后应组织专家和可能受影响的居民、单位代表对环境应急预案进行评审。",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "compilation-review_organization",
+        "kind": "plan_measure",
+        "object_type": "compilation_notes",
+        "property_key": "review_organization",
+        "field_path": null,
+        "source_document": "阶段07_环境应急预案评审情况说明_需求文档.md",
+        "source_item": "评审组织情况：写明企业组织评审的时间、地点、形式（会议评审或函审）、参加专家人数及周边企业代表、村民代表等，评审对象为《突发环境事件应急预案》《环境风险评估报告》《环境应急资源调查报告》和《编制说明》。",
+        "required": false,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "compilation-review_conclusion",
+        "kind": "plan_measure",
+        "object_type": "compilation_notes",
+        "property_key": "review_conclusion",
+        "field_path": null,
+        "source_document": "阶段07_环境应急预案评审情况说明_需求文档.md",
+        "source_item": "评审结论与整改：写明专家评审意见及评审结论，说明会后根据专家评审意见对报告进行的修改完善和对厂区现场开展的整改完善（有依据时）；评审未通过的，写明按意见修改后重新评审的安排。",
+        "required": false,
+        "critical": false,
+        "applicable_if": null
+      },
+      {
+        "key": "compilation-review_fallback",
+        "kind": "plan_measure",
+        "object_type": "compilation_notes",
+        "property_key": "review_fallback",
+        "field_path": null,
+        "source_document": "阶段07_环境应急预案评审情况说明_需求文档.md",
+        "source_item": "评审尚未开展或资料未记载评审信息时，只说明应组织的评审范围、评审对象、参加人员和评审后的修改要求",
+        "required": true,
+        "critical": false,
+        "applicable_if": null
+      }
+    ]
+  }
+}

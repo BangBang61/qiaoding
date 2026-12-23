@@ -1,0 +1,71 @@
+{
+  "id": "org-chart-v1",
+  "title": "应急组织机构图",
+  "kind": "tree",
+  "layout": "tree",
+  "canvas": {
+    "width": 1600,
+    "height": 1000
+  },
+  "font": {
+    "normal": 38,
+    "small": 30
+  },
+  "box": {
+    "w": 340,
+    "h": 100
+  },
+  "rules": {
+    "max_nodes": 30,
+    "max_children": 12,
+    "max_depth": 4,
+    "max_text_chars": 24
+  },
+  "default_nodes": [
+    {
+      "id": "commander",
+      "text": "应急指挥部",
+      "parent": null
+    },
+    {
+      "id": "chief",
+      "text": "总指挥",
+      "parent": "commander"
+    },
+    {
+      "id": "deputy",
+      "text": "副总指挥",
+      "parent": "commander"
+    },
+    {
+      "id": "rescue",
+      "text": "抢险救援组",
+      "parent": "chief"
+    },
+    {
+      "id": "medical",
+      "text": "医疗救护组",
+      "parent": "chief"
+    },
+    {
+      "id": "monitor",
+      "text": "应急监测组",
+      "parent": "chief"
+    },
+    {
+      "id": "warning",
+      "text": "警戒疏散组",
+      "parent": "chief"
+    },
+    {
+      "id": "logistics",
+      "text": "后勤保障组",
+      "parent": "chief"
+    },
+    {
+      "id": "communication",
+      "text": "通讯联络组",
+      "parent": "chief"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "version": "corrections-v1",
+  "corrections": [
+    {
+      "block_id": "B-T1",
+      "row": "scoring.cap",
+      "cell": "cap",
+      "original": "最高20分",
+      "corrected": "最高30分",
+      "basis": "HJ 941-2018 6.2.1，PDF第6页（正文第3页）",
+      "scope": "standard_text",
+      "status": "verified_official_release"
+    },
+    {
+      "block_id": "B-T1",
+      "row": "header",
+      "cell": "评估指标",
+      "original": "官方原表两列：评估依据／分值",
+      "corrected": "展示五列：评估指标／评估依据／分值／企业情况／企业得分",
+      "basis": "v0.7五列展示约定，新增中性归类列生产工艺过程；官方依据分值及表注保留",
+      "scope": "writing_rule",
+      "status": "verified_official_release"
+    },
+    {
+      "block_id": "B-T2",
+      "row": "header",
+      "cell": "评估依据",
+      "original": "部分来源缺评估依据列",
+      "corrected": "评估指标／评估依据／分值；另附空白企业事实列",
+      "basis": "官方表2，PDF第7页",
+      "scope": "standard_text",
+      "status": "verified_official_release"
+    },
+    {
+      "block_id": "B-T3",
+      "row": "reference",
+      "cell": "standard_ref",
+      "original": "按表2分档",
+      "corrected": "按照表3划分为4个类型",
+      "basis": "HJ 941-2018 6.2.3、7.2.3，PDF第7、10页",
+      "scope": "writing_rule",
+      "status": "verified_official_release"
+    },
+    {
+      "block_id": "B-T6",
+      "row": 4,
+      "cell": "评估依据",
+      "original": "第二组第二行误写截流措施不符合；计划建议事故废水收集措施不符合",
+      "corrected": "有任意一个环境风险单元（包括可能发生液体泄漏或产生液体泄漏物的危险废物贮存场所）的事故排水收集措施不符合上述任意一条要求的",
+      "basis": "官方表6 PDF第9页，保留原文“事故排水”",
+      "scope": "standard_text",
+      "status": "verified_official_release"
+    },
+    {
+      "block_id": "B-T7",
+      "row": 2,
+      "cell": "水环境风险受体",
+      "original": "计划检索关键词岩溶",
+      "corrected": "企业位于溶岩地貌、泄洪区、泥石流多发等地区",
+      "basis": "官方表7 PDF第11页；仅增加岩溶→溶岩地貌检索别名，表文不改",
+      "scope": "standard_text",
+      "status": "verified_official_release"
+    },
+    {
+      "block_id": "B-G1",
+      "row": "formula",
+      "cell": "variables",
+      "original": "官方原式w1…wn/W1…Wn",
+      "corrected": "展示采用q1…qn/Q1…Qn，并存原式及等价记号映射",
+      "basis": "官方6.1 PDF第6页；v0.7编写契约要求q/Q记号",
+      "scope": "writing_rule",
+      "status": "verified_official_release"
+    },
+    {
+      "block_id": "B-G3",
+      "row": "formula",
+      "cell": "content",
+      "original": "完成4—标黄内容 4.3.1.1 的事故水公式写法",
+      "corrected": "按 V总=(V1+V2+V3)max−V4−V5 定稿；V3为当地最大降雨量，V4为装置围堤内净空容量，V5为事故废水管道容量；V2=∑Q消t消",
+      "basis": "内部校核：完成4—标黄内容。GB/T 50483-2019 关于应急事故水池容量的要求只规定按物料泄漏量、消防废水量、降雨量等因素确定，未直接给出该公式写法，故不标注为官方原文。",
+      "scope": "standard_text",
+      "status": "verified_internal_reference"
+    }
+  ]
+}

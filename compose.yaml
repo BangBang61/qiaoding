@@ -1,0 +1,33 @@
+name: emergency-generation-delivery-20261204
+services:
+  api:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATA_DIR: /data
+      # 容器内访问宿主机运行的 WeKnora；.env 里的 localhost 只用于本机直跑。
+      WEKNORA_BASE_URL: ${WEKNORA_DOCKER_BASE_URL:-http://host.docker.internal:8080/api/v1}
+      MAP_TILE_CACHE: /data/map-cache
+      RECEPTOR_SCALE_CACHE_DIR: /data/receptor-scale-cache
+      PDF_OCR_CACHE_DIR: /data/pdf-ocr-cache
+      MSDS_LIBRARY_DIR: /data/reference/msds
+      MSDS_DIR: /data/reference/msds
+      V8_TEMPLATE_DOCX: /templates/v8-template.docx
+      V8_RISK_TEMPLATE_DOCX: /templates/v8-risk-template.docx
+      V8_COMPILATION_NOTES_TEMPLATE_DOCX: /templates/v8-compilation-notes-template.docx
+      V8_RESOURCE_SURVEY_TEMPLATE_DOCX: /templates/v8-resource-survey-template.docx
+      # 建筑提取模型：容器内固定路径，宿主机目录由 MAP_MODEL_HOST_DIR 指定
+      MAP_EXTRACT_MODEL: ${MAP_EXTRACT_MODEL_DOCKER:-/models/dinov3-buildings/model.onnx}
+    ports:
+      - "127.0.0.1:${API_PORT:-8001}:8000"
+    volumes:
+      - plan-data:/data
+      - ${MAP_MODEL_HOST_DIR:-./models}:/models:ro
+      - ./data/external-contacts:/data/external-contacts:ro
+      - ./data/reference/msds:/data/reference/msds:ro
+      - ./templates:/templates:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+volumes:
+  plan-data:

@@ -1,0 +1,24 @@
+{
+  "id": "diagram-tree-v1",
+  "title": "结构关系图",
+  "kind": "tree",
+  "layout": "tree",
+  "canvas": {
+    "width": 1600,
+    "height": 1200
+  },
+  "font": {
+    "normal": 38,
+    "small": 30
+  },
+  "box": {
+    "w": 340,
+    "h": 100
+  },
+  "rules": {
+    "max_nodes": 40,
+    "max_children": 16,
+    "max_depth": 6,
+    "max_text_chars": 30
+  }
+}

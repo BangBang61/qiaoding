@@ -1,0 +1,177 @@
+{
+  "scenario": "synthetic_q_ge1",
+  "q_by_medium": {
+    "air": 30,
+    "water": 2
+  },
+  "entries": {
+    "qa": {
+      "kind": "q_hj941",
+      "medium": "air",
+      "applicability": "applicable",
+      "result": {
+        "status": "computed",
+        "values": {
+          "q": 30,
+          "grade": "Q2"
+        }
+      },
+      "basis": "合成物质甲最大存在量150t，临界量5t，q/Q=30。",
+      "source": "synthetic_fixture",
+      "fact_ids": [
+        "synthetic-q_hj941-air"
+      ]
+    },
+    "ma": {
+      "kind": "m_air",
+      "medium": "air",
+      "applicability": "applicable",
+      "result": {
+        "status": "computed",
+        "values": {
+          "score": 25,
+          "grade": "M2",
+          "process_score": 0,
+          "indicators": [
+            {
+              "name": "厂界泄漏监控预警系统",
+              "score": 25,
+              "basis": "不具备厂界有毒有害气体泄漏监控预警系统"
+            },
+            {
+              "name": "符合环评及批复防护距离",
+              "score": 0,
+              "basis": "符合环评及批复文件防护距离要求"
+            },
+            {
+              "name": "近三年突发大气环境事件",
+              "score": 0,
+              "basis": "未发生突发大气环境事件"
+            }
+          ]
+        }
+      },
+      "basis": "合成企业风险评分：工艺0分；厂界泄漏监控预警25分，防护距离0分，近三年突发事件0分。",
+      "source": "synthetic_fixture",
+      "fact_ids": [
+        "synthetic-m_air-air"
+      ]
+    },
+    "ea": {
+      "kind": "e_air",
+      "medium": "air",
+      "applicability": "applicable",
+      "result": {
+        "status": "computed",
+        "values": {
+          "grade": "E2"
+        }
+      },
+      "basis": "合成受体调查：5公里人口20000人、500米人口800人；不涉及军事禁区等E1其他条件。",
+      "source": "synthetic_fixture",
+      "fact_ids": [
+        "synthetic-e_air-air"
+      ]
+    },
+    "qw": {
+      "kind": "q_hj941",
+      "medium": "water",
+      "applicability": "applicable",
+      "result": {
+        "status": "computed",
+        "values": {
+          "q": 2,
+          "grade": "Q1"
+        }
+      },
+      "basis": "合成物质乙最大存在量20t，临界量10t，q/Q=2。",
+      "source": "synthetic_fixture",
+      "fact_ids": [
+        "synthetic-q_hj941-water"
+      ]
+    },
+    "mw": {
+      "kind": "m_water",
+      "medium": "water",
+      "applicability": "applicable",
+      "result": {
+        "status": "computed",
+        "values": {
+          "score": 6,
+          "grade": "M1",
+          "process_score": 0,
+          "indicators": [
+            {
+              "name": "截流措施",
+              "score": 0,
+              "basis": "已设围堰和挡液坎"
+            },
+            {
+              "name": "事故废水收集措施",
+              "score": 0,
+              "basis": "已设事故应急池"
+            },
+            {
+              "name": "清净废水系统风险防控措施",
+              "score": 0,
+              "basis": "无清净废水外排"
+            },
+            {
+              "name": "雨水排水系统风险防控措施",
+              "score": 0,
+              "basis": "雨水排口切断可靠"
+            },
+            {
+              "name": "生产废水处理系统风险防控措施",
+              "score": 0,
+              "basis": "生产废水处理系统运行正常"
+            },
+            {
+              "name": "废水去向",
+              "score": 6,
+              "basis": "生活污水纳管排入城镇污水处理厂"
+            },
+            {
+              "name": "厂内危险废物环境管理",
+              "score": 0,
+              "basis": "危废暂存间设置围堰、集液沟"
+            },
+            {
+              "name": "近三年突发水环境事件",
+              "score": 0,
+              "basis": "未发生突发水环境事件"
+            }
+          ]
+        }
+      },
+      "basis": "合成企业风险评分：工艺0分，废水排放去向6分，其余防控指标均有调查依据且为0分。",
+      "source": "synthetic_fixture",
+      "fact_ids": [
+        "synthetic-m_water-water"
+      ]
+    },
+    "ew": {
+      "kind": "e_water",
+      "medium": "water",
+      "applicability": "applicable",
+      "result": {
+        "status": "computed",
+        "values": {
+          "grade": "E2"
+        }
+      },
+      "basis": "合成受体调查：下游10公里有水产养殖区；不涉及饮用水源保护区或24小时跨国界等E1条件。",
+      "source": "synthetic_fixture",
+      "fact_ids": [
+        "synthetic-e_water-water"
+      ]
+    }
+  },
+  "conclusion": {
+    "computed": {
+      "grade": "较大",
+      "scope": "enterprise"
+    }
+  },
+  "markdown": "〔章标题〕7 企业突发环境事件风险等级（合成示例）\n7.1 大气环境风险等级\n7.1.1 Q计算\n【标准表：B-G1】\n【标准表：B-G2】\n表X-Y 大气风险物质Q计算表〔表题〕\n| 风险物质 | 最大存在量（t） | 临界量（t） | 比值 |\n| --- | --- | --- | --- |\n| 合成物质甲 | 150 | 5 | 30 |\n按合成调查台账，Q=30，本次为Q2。\n7.1.2 M评分\n表X-Y 企业生产工艺过程评估〔表题〕\n【标准表：B-T1】\n表X-Y 企业大气环境风险防控措施及突发大气环境事件发生情况评估〔表题〕\n【标准表：B-T2】\n表X-Y 企业生产工艺过程与环境风险控制水平类型划分〔表题〕\n【标准表：B-T3】\n按合成企业风险评分台账，工艺得分0分，厂界泄漏监控预警25分、防护距离0分、近三年事件0分，防控得分25分，M=25，本次为M2。\n7.1.3 环境受体敏感程度\n表X-Y 企业周边大气环境风险受体敏感程度类型划分〔表题〕\n【标准表：B-T4】\n合成受体调查记录：5公里范围人口20000人，500米范围人口800人，不涉及军事禁区等其他最高敏感条件，本次为E2。\n7.1.4 大气环境风险等级\n表X-Y 企业突发环境事件风险分级矩阵表〔表题〕\n【标准表：B-T5】\n按Q2-M2-E2，判定为较大-大气（Q2-M2-E2）。\n7.2 水环境风险等级\n7.2.1 Q计算\nQ公式见【标准表引用：B-G1】。\nQ分档见【标准表引用：B-G2】。\n表X-Y 水风险物质Q计算表〔表题〕\n| 风险物质 | 最大存在量（t） | 临界量（t） | 比值 |\n| --- | --- | --- | --- |\n| 合成物质乙 | 20 | 10 | 2 |\n按合成调查台账，Q=2，本次为Q1。\n7.2.2 M评分\n工艺评分依据见【标准表引用：B-T1】。\n表X-Y 企业水环境风险防控措施及突发水环境事件发生情况评估〔表题〕\n【标准表：B-T6】\nM类型判据见【标准表引用：B-T3】。\n按合成企业风险评分台账，工艺得分0分，废水排放去向6分，其余防控指标得分0分，防控得分6分，M=6，本次为M1。\n7.2.3 环境受体敏感程度\n表X-Y 企业周边水环境风险受体敏感程度类型划分〔表题〕\n【标准表：B-T7】\n合成受体调查记录：下游10公里范围有水产养殖区；饮用水源保护区、24小时跨国界等最高敏感条件调查均不涉及，本次为E2。\n7.2.4 水环境风险等级\n矩阵见【标准表引用：B-T5】。\n按Q1-M1-E2，判定为一般-水（Q1-M1-E2）。\n7.3 企业风险等级确定与调整\n7.3.1 等级确定\n矩阵依据见【标准表引用：B-T5】。取大气、水两介质等级较高者，本次企业风险等级为较大。\n7.3.2 等级调整\n合成调查台账确认近三年无适用处罚，等级无需调整。\n7.3.3 等级表征\n本次企业风险等级为较大，表征为较大［较大-大气（Q2-M2-E2）+一般-水（Q1-M1-E2）］。\n"
+}

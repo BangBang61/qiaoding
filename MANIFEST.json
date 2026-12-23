@@ -1,0 +1,2045 @@
+{
+  "package": "backend-generation-delivery-20261223-四类报告交付包",
+  "created": "2026-12-23T13:23:38",
+  "file_count": 406,
+  "excluded": [
+    "data/（仅保留 external-contacts/README.md 与 reference/msds/README.md）",
+    "cache/",
+    "logs/",
+    "services/api/data/",
+    ".env",
+    "__pycache__/、*.pyc、*.log、*.pid"
+  ],
+  "files": [
+    {
+      "path": ".dockerignore",
+      "bytes": 72,
+      "sha256": "9fc31a73cbcff4f9c6e91a32472b66781395673b92798a914eb890cea195b9da"
+    },
+    {
+      "path": ".env.example",
+      "bytes": 13030,
+      "sha256": "928ca5f79b70f4d0570c0dda57a119944c6c2c9129b148368e8f17225fd33827"
+    },
+    {
+      "path": "Dockerfile",
+      "bytes": 1211,
+      "sha256": "77d4a7a498ee68449bba8fd6e323e785a4adb2eb893dbdf6a4a43a8d3da43c32"
+    },
+    {
+      "path": "README.md",
+      "bytes": 33048,
+      "sha256": "fe8695c10c74fd645e509aa0adb4fd0ee049dfcda2cfd012b7baa4f4c08ac3dd"
+    },
+    {
+      "path": "_INCREMENTAL_README.md",
+      "bytes": 3140,
+      "sha256": "a91f677131fff225d27b064500576153c478a9c5279ee8858ac34e8e39adf714"
+    },
+    {
+      "path": "compose.yaml",
+      "bytes": 1456,
+      "sha256": "e53d2db1481d0a4f42bd245e6c661bbcea21a25b8ac473cb3a7c7802797acb25"
+    },
+    {
+      "path": "data/external-contacts/README.md",
+      "bytes": 82,
+      "sha256": "7eb3fc2259e78e5bc7160ca53754a919cd816c669c64e6c7970148d7f564aff6"
+    },
+    {
+      "path": "data/reference/msds/README.md",
+      "bytes": 331,
+      "sha256": "d6238309dfc6889e3654a81fc54fd7b540746ce91d8c7a94c84d97407b044101"
+    },
+    {
+      "path": "docs/CHANGES-20261213-交付包更新.md",
+      "bytes": 1404,
+      "sha256": "5d2be8f4328176eae0f0a3fae0f74ff251528e764586f61e1c1c1c1350b1f94b"
+    },
+    {
+      "path": "docs/CHANGES-20261215-空表清洗交付包.md",
+      "bytes": 3596,
+      "sha256": "e3bf1efb1a114280756ef5e3a8deca1660d78e99d0505aa29301d41c413b78e6"
+    },
+    {
+      "path": "docs/CHANGES-20261222-环境应急资源调查报告交付包.md",
+      "bytes": 8803,
+      "sha256": "e57467abe5a41239c4310ac12003af13eb1d9190d9904979c1abf12b283ffe81"
+    },
+    {
+      "path": "docs/CHANGES-20261223-调查报告写作约束与外部联络抓取交付包.md",
+      "bytes": 8175,
+      "sha256": "061b00578bd96d712a5d27b5f257d35e0589d3b3529854bbe4fa2f4c6bd1c823"
+    },
+    {
+      "path": "docs/CHANGES-20261223b-阶段07附件制度去除知识库照抄.md",
+      "bytes": 4647,
+      "sha256": "d6b8b5e05c4eb18e95d75a875d87c02db56af081a934042f4d93e4cfc21716a5"
+    },
+    {
+      "path": "docs/方案-环境应急资源调查报告生成接入.md",
+      "bytes": 40302,
+      "sha256": "4d2b57452c5ff97ddf6abf09402f4dd74d91c46e44876d64323b2b3e54083988"
+    },
+    {
+      "path": "examples/compilation-notes-request.json",
+      "bytes": 374,
+      "sha256": "9e6366b04630956ed90c2bcdc50d2b2876c2b789d7ada91352885bae7cd1c051"
+    },
+    {
+      "path": "examples/generate-request.json",
+      "bytes": 359,
+      "sha256": "654f2ad4bcce17951cf9f3467e898f1939630451fa0af7afcf1ed8ca89e9a06e"
+    },
+    {
+      "path": "examples/resource-survey-request.json",
+      "bytes": 362,
+      "sha256": "2bfa649837e24c083a1772cd55843606559f420791ca5f262bc8582d5ab5564a"
+    },
+    {
+      "path": "examples/risk-assessment-request.json",
+      "bytes": 327,
+      "sha256": "57738a749af5cf8908628e8905cf74ce83debf7759b6d0461c17b7e635248349"
+    },
+    {
+      "path": "legal-library/README.md",
+      "bytes": 415,
+      "sha256": "9f3fc084ab07fa464d839663eb66f5fc520bc138de0c08ecd6878691d98f5083"
+    },
+    {
+      "path": "legal-library/legal-library-2026-12.md",
+      "bytes": 18743,
+      "sha256": "66a8e2447e0508170749f9de3898f708c7c2a4fc4bc02eea3d13d39c2763f237"
+    },
+    {
+      "path": "legal-library/split-20261209/01-法律.md",
+      "bytes": 1205,
+      "sha256": "3ee28c0fa26b813878bfc3dad193069309c8c4b4f4d03995944a184a44f83df8"
+    },
+    {
+      "path": "legal-library/split-20261209/02-行政法规.md",
+      "bytes": 1177,
+      "sha256": "ca72ee4507730791db1601e75ffff895fab81a8849d04b9a5bb380647cbd4a17"
+    },
+    {
+      "path": "legal-library/split-20261209/03-部门规章.md",
+      "bytes": 1616,
+      "sha256": "a790ce8b21cae189c29c7f455f14f51c8b3d9893e7d4673d12ee7c498050861f"
+    },
+    {
+      "path": "legal-library/split-20261209/04-规范性文件.md",
+      "bytes": 1846,
+      "sha256": "fc158c1fbc1e465061c0458e409d2a0c77562455878c11f5a86d8c60f273116d"
+    },
+    {
+      "path": "legal-library/split-20261209/05-国家标准.md",
+      "bytes": 3995,
+      "sha256": "15c9ff1283225ea126d9375cb0376d27f75f4e755c0e7e65dedecf81d95c2472"
+    },
+    {
+      "path": "legal-library/split-20261209/06-行业标准.md",
+      "bytes": 1103,
+      "sha256": "e1a0ba220457dfa6f962ad08581d017a8a6c2b1bdb2e46a00c03adfcdc36f245"
+    },
+    {
+      "path": "legal-library/split-20261209/07-地方性法规-江苏省.md",
+      "bytes": 1287,
+      "sha256": "ec19bbdd5f9f85c78c0d444b6428be88cf8ac56f97ad10420b196f6da3169cf1"
+    },
+    {
+      "path": "legal-library/split-20261209/08-地方性法规-山东省.md",
+      "bytes": 2017,
+      "sha256": "22139e923a4cecee663d287818b698fc662f6f99123f2569e19fbabecd20f8ff"
+    },
+    {
+      "path": "legal-library/split-20261209/09-地方性法规-新疆维吾尔自治区.md",
+      "bytes": 1034,
+      "sha256": "1c3130da76abb855e26299bb01091fa9b1e0dd9b3d56c50e594ce5c469d9b484"
+    },
+    {
+      "path": "legal-library/split-20261209/10-其他地方标准.md",
+      "bytes": 515,
+      "sha256": "2df7431bd9b3d5a150b481f7d5b6d18f0b457db8f56152ed210543e606804cea"
+    },
+    {
+      "path": "legal-library/split-20261209/11-行业适用提示.md",
+      "bytes": 915,
+      "sha256": "65c3f126a934a293ed566e7bc479eaff3e9ce16aa9381dc3367e610d3a444b15"
+    },
+    {
+      "path": "legal-library/split-20261209/99-已废止-禁止引用-不要上传.md",
+      "bytes": 2984,
+      "sha256": "93b385e0251583d05bfd53102ce4ef9bca0c787c749dc2d39aacc5907a8bd5f1"
+    },
+    {
+      "path": "legal-library/split-20261209/README-上传说明.md",
+      "bytes": 1393,
+      "sha256": "8416fb5ff33485a75ec2bae708278c20c59236ebe03ba094cd4b6bfd3f50515e"
+    },
+    {
+      "path": "mvp_figure_deepseek.py",
+      "bytes": 5870,
+      "sha256": "5ad79136f592732105413fec91721735ef41472631f1b5a6b3f562e31e74e6ee"
+    },
+    {
+      "path": "record_stage_times.py",
+      "bytes": 12344,
+      "sha256": "d9d391e137798906e16f26821e4172f451934645802c461b06fab8289f955b4a"
+    },
+    {
+      "path": "regen_risk_ch7.py",
+      "bytes": 1461,
+      "sha256": "bcce3c7bae8d38453ab57b1a9bc3fdd1e620868c43bf1169612596fc6af001ad"
+    },
+    {
+      "path": "regen_risk_ch7_std.py",
+      "bytes": 1892,
+      "sha256": "18fb8cb973860dfda249f428709d3f4c89c3e8e85f82ab6bb3a2060f8cc07c20"
+    },
+    {
+      "path": "render_all_20261220.py",
+      "bytes": 1592,
+      "sha256": "c8b070e0a8317583140045e5dc40e6090b8650b5b9a2d78d38efad59aea95ebe"
+    },
+    {
+      "path": "render_plan_docx.py",
+      "bytes": 786,
+      "sha256": "77f1539a284a208aa067ab25fdf40c020cc91dbcecad4a5ab418a579ffe14d08"
+    },
+    {
+      "path": "render_risk_docx.py",
+      "bytes": 801,
+      "sha256": "8d965ef2d7d4d5c9c3bd6de868c55922da76a05453add00d3d764f99e6e8870a"
+    },
+    {
+      "path": "render_risk_docx_override.py",
+      "bytes": 792,
+      "sha256": "5d6ba6766ed5b57238f8ef835afaf6ba24d68d2c79584e25c9335ebd476afbf8"
+    },
+    {
+      "path": "requirements-browser.txt",
+      "bytes": 127,
+      "sha256": "2678dcbb6fe960b84fb1caf96835022bdb5629987fdb3a917367b68784320761"
+    },
+    {
+      "path": "requirements.in",
+      "bytes": 499,
+      "sha256": "4d81bcd9a72330d6d34a2d8d0b11bb30312ed8e30b3ffbd2f697190de17cd8e8"
+    },
+    {
+      "path": "requirements.lock",
+      "bytes": 1180,
+      "sha256": "9ba1c6367e67ae53ec8e48cdc0349f9c2b0502095efb53807e8758066f52dcd3"
+    },
+    {
+      "path": "run_extract.py",
+      "bytes": 6182,
+      "sha256": "c48be201d4046c1cc90ac1a1d5a4ec621babd22afec174ce57abaab9b67557c2"
+    },
+    {
+      "path": "run_flow_20261220.py",
+      "bytes": 2774,
+      "sha256": "72eba78fafe6d2df8ec1f616ab405422b7390db1a5583e7aa5ca92bbf8c83e34"
+    },
+    {
+      "path": "run_plan_gen.py",
+      "bytes": 1769,
+      "sha256": "5c00e91a8c7197d90d90a9a57b41576c33ce4b6c37c2bc36d217fc846e65d957"
+    },
+    {
+      "path": "run_risk_gen.py",
+      "bytes": 1688,
+      "sha256": "264a6351016769645b11fac7822722768c842101ea6c8e18a35cedc6e6fcfee7"
+    },
+    {
+      "path": "run_risk_gen_override.py",
+      "bytes": 1954,
+      "sha256": "cf102153a178ca709067accf63b10e436804fac74ea9ddaacf5425900d50d072"
+    },
+    {
+      "path": "scripts/backfill_source_topics.py",
+      "bytes": 9660,
+      "sha256": "01f7ac90570e870b3c472b7b17f97e06f29014f20919e50948c1b5cc86ecd366"
+    },
+    {
+      "path": "scripts/download_extract_model.py",
+      "bytes": 5746,
+      "sha256": "bace1598bd6636e57e650c7f6c9f1bb775f9f4277902e20621c28bdfd7340735"
+    },
+    {
+      "path": "scripts/package_delivery.py",
+      "bytes": 8572,
+      "sha256": "096eff4dd6bf82180dd2cde9d98b25e4fcbe609af23bc67ccd43232020861918"
+    },
+    {
+      "path": "scripts/render_yunsui_relation_map.py",
+      "bytes": 2559,
+      "sha256": "cf76170122ae591fd803951e25c0460f2d1af5be6e9685b15df51cf39d8186d4"
+    },
+    {
+      "path": "scripts/render_yunsui_sensitive_map.py",
+      "bytes": 3216,
+      "sha256": "b9c5a6cf944f82c89f92d60586342e2c9d90820dfbebeb309eeeeccb97dd9997"
+    },
+    {
+      "path": "services/api/app/__init__.py",
+      "bytes": 34,
+      "sha256": "5451f792a688bf9c3cd6878205712855ceab97c82485769abe2c969582ba4675"
+    },
+    {
+      "path": "services/api/app/calculations/__init__.py",
+      "bytes": 83,
+      "sha256": "4d292a53419d4a4569771e903e7aa5016f3f03a766f0eedd2fa664e29ff17582"
+    },
+    {
+      "path": "services/api/app/calculations/assessments.py",
+      "bytes": 15741,
+      "sha256": "dffd2c2b0a095aee1a4eae382a3d674171e59eb2960364dee4285416964d7d96"
+    },
+    {
+      "path": "services/api/app/calculations/engine.py",
+      "bytes": 12174,
+      "sha256": "4b30b41ebdf83ece68572946a737bd4ab1fba2ac0963e371f76eadd57d20f993"
+    },
+    {
+      "path": "services/api/app/calculations/fact_profiles.py",
+      "bytes": 1981,
+      "sha256": "db1b035f8772202f3dcc49d4eaefcba53e8cb1ff40b30aae77d749842cfb467f"
+    },
+    {
+      "path": "services/api/app/calculations/hj941/README.md",
+      "bytes": 3941,
+      "sha256": "9422b62c9a2c24351dc6d9072fc576a1f81150dff0ca0355c53338ddb4fc73d7"
+    },
+    {
+      "path": "services/api/app/calculations/hj941/__init__.py",
+      "bytes": 61,
+      "sha256": "695d9f84afac6ad42535fb0edb532e0043a3bbe5a86db45672104ff877c2ac84"
+    },
+    {
+      "path": "services/api/app/calculations/hj941/appendix_a.json",
+      "bytes": 92677,
+      "sha256": "2167e3db211a5212ebf91097e0f56bd8dcd884f0c252d6b8e71143319a9f0457"
+    },
+    {
+      "path": "services/api/app/calculations/hj941/appendix_a.py",
+      "bytes": 12408,
+      "sha256": "bd246ba5e58e90e48092ba9b60c69a6ec2b27cbf1a31b78f70e0ac724495f794"
+    },
+    {
+      "path": "services/api/app/calculations/hj941/scoring.py",
+      "bytes": 5590,
+      "sha256": "83fb7a113cd0d20caa566056742f04ea02062dad94aeb3edfb48c4e5d360cac3"
+    },
+    {
+      "path": "services/api/app/calculations/hj941/substance_map.json",
+      "bytes": 2188,
+      "sha256": "d7c1e73a922ba950d35071a417aba498ca65111bfb2699db59bf26bd40771376"
+    },
+    {
+      "path": "services/api/app/calculations/hj941_ops.py",
+      "bytes": 16951,
+      "sha256": "097830e056287f2801dd8062cfbc679a85a5416f9b9ab4cc92f6ad0784d11740"
+    },
+    {
+      "path": "services/api/app/calculations/provenance.json",
+      "bytes": 270,
+      "sha256": "e1272c33d82e6689bf3658fc258d32b01a3219aafe678c2a5438ee207e6df414"
+    },
+    {
+      "path": "services/api/app/calculations/risk_grading.py",
+      "bytes": 53007,
+      "sha256": "5ebf9de7b00cab246e77675f6d023b8de7dbae3bcb4221ee43f306cf7f41d639"
+    },
+    {
+      "path": "services/api/app/calculations/risk_inventory.py",
+      "bytes": 7157,
+      "sha256": "135608c104481d5ba7dafee7c67b663146d0e6839e9b91ba9f01d4f16d47b130"
+    },
+    {
+      "path": "services/api/app/calculations/store.py",
+      "bytes": 34172,
+      "sha256": "b376bcb4d949b6b0d6ef55c98360202514ca8db4b3ab58a4eca5d63979a59cab"
+    },
+    {
+      "path": "services/api/app/calculations/validation.py",
+      "bytes": 1153,
+      "sha256": "34649482171f05773f926e27b343e5e96bdf569fd43ce38affb7693366fa9979"
+    },
+    {
+      "path": "services/api/app/calculations/writing_facts.py",
+      "bytes": 8673,
+      "sha256": "5ad35d1ee34ffbe9df1d95dbec8b9df989185db4200bdfd5ed724d98214f314d"
+    },
+    {
+      "path": "services/api/app/company_location.py",
+      "bytes": 24428,
+      "sha256": "abf7384a34aedbc1c66fd2044a0d24c74c257219719a00a78ce7ae582a3c0638"
+    },
+    {
+      "path": "services/api/app/config.py",
+      "bytes": 14913,
+      "sha256": "59adbe6e92cc7627cad83dc0db0da0d43a885bacaa92e72961a5a56f3136e21d"
+    },
+    {
+      "path": "services/api/app/document_types.py",
+      "bytes": 28059,
+      "sha256": "36ba42c2b9601c1f029b8408dd25776b0c9352f5d125437153dee47c89f3d03a"
+    },
+    {
+      "path": "services/api/app/drawings/__init__.py",
+      "bytes": 67,
+      "sha256": "a29d7d7a86f78dc77c1334d0a33a33743cd1f6a80cdafc1b55e030631f1a54fa"
+    },
+    {
+      "path": "services/api/app/drawings/api.py",
+      "bytes": 1915,
+      "sha256": "fbaef1d9db73f60e721fc30e51317c4e5be299b39680c245cb03eb643211a300"
+    },
+    {
+      "path": "services/api/app/drawings/backend.py",
+      "bytes": 5044,
+      "sha256": "6a83cc31ece2294730e7cd537d35cb1d79f2ed5ab422690c974b7926ad6f4201"
+    },
+    {
+      "path": "services/api/app/drawings/oda.py",
+      "bytes": 5018,
+      "sha256": "d8a63887535f75c27fdbc6901a2cfe91b988ee79eccc3b01829074be95438585"
+    },
+    {
+      "path": "services/api/app/drawings/reader.py",
+      "bytes": 11523,
+      "sha256": "56fd43645d222e25da93d27e831202e15c2b94f31006905bddfed85c7ddd808e"
+    },
+    {
+      "path": "services/api/app/drawings/schemas.py",
+      "bytes": 1602,
+      "sha256": "060c046f9823172190138585f2de6b1fb110ca51a899d7381db16d7e7fcbab6d"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/__init__.py",
+      "bytes": 69,
+      "sha256": "d2b12f535e5ad0be690a3eabdb10476ba234e7ca2a355d978325c729dbba35cb"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/aliases-v0.2.json",
+      "bytes": 675,
+      "sha256": "c90724ad4f2e77693ab4c2f0d5c87ccf010d7ec54767e99d3d31ded706082cb2"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/cad_rules.py",
+      "bytes": 9352,
+      "sha256": "c694738dd70e714db217f5d1fcd921fece50118cd4b25640f865547e9ecf1a1a"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/cli.py",
+      "bytes": 3341,
+      "sha256": "3768e81265d2028247a3d1d5d4d398578f2fe901f5e09e7939aedc12f1c77207"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/company_intro.py",
+      "bytes": 7443,
+      "sha256": "68ad565267afef5ed4a13533de76d6956c8430b24787843577caf3f3c6bdd243"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/company_profile.py",
+      "bytes": 24066,
+      "sha256": "f91095087acb82577466b74a19b540d24beb14e6210361a940cc2ad8e0a39c3b"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/coordinates.py",
+      "bytes": 2974,
+      "sha256": "0731ef4b1a2e00791e0ec00aa44612775f203fa91b5a1f5e475fd6f0e0bfd39d"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/coverage.py",
+      "bytes": 2427,
+      "sha256": "be2f3986357c53c6d7658af091b728091242fd1d02f260b6b9fd29e25ba803b1"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/fact_index.py",
+      "bytes": 4762,
+      "sha256": "7e4f35c8484994e6824f3e7611007c396e2198f5b913f62667e651b32eb1d210"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/identity.py",
+      "bytes": 4090,
+      "sha256": "0803479f8a62ad15305ca60c4d883e5cb67d32e618a11dfdcc437d2151a62927"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/knowledge.py",
+      "bytes": 13360,
+      "sha256": "32da0491f12e3d9d47ed9ab88df0d7abe858abc9742b771ca76d34b53f87449d"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/model.py",
+      "bytes": 20262,
+      "sha256": "ff062d0a2cfb62294142f24346c998cec5f0046d7058b390c29e006d6f6bd26d"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/output.py",
+      "bytes": 5345,
+      "sha256": "c713dcf2d29d8b6a6c38d2d577280efe0a62e2ed943b12ce6edbe54764c0dfbb"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/paragraph_assertions.py",
+      "bytes": 4560,
+      "sha256": "be9b7dd378d6c0a67e5db8f71894b3e32495962e4d38cdc7093efe324a7570ac"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/pipeline.py",
+      "bytes": 18618,
+      "sha256": "4d716ab1ee7c4b02e2d3a8518d508f21bde808643262fe6c58c511d158b2604d"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/q_tables.py",
+      "bytes": 6595,
+      "sha256": "5dc5ee070d815ba714e2120c9b510019abf7375e1687c39675884f7ca87134ff"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/quantities.py",
+      "bytes": 13228,
+      "sha256": "b8a68fed157953f9a1239f1d8274c980d32355440907415c2ed5e48176ddcdbe"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/receptor_prebuild.py",
+      "bytes": 4050,
+      "sha256": "d882c63446c883a7bd9a474aefa1bb1a146e464057bf7cbbfc3dffe3abb4e99b"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/regional_profile.py",
+      "bytes": 9921,
+      "sha256": "1061d834ba1cabc37a76cff49091259e6b39b275bc5e7d4c570cd067c755fa15"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/registry.py",
+      "bytes": 18947,
+      "sha256": "da3db799230d8700adc4bd521f8e1064c2958f0b77b059a4d4fa30d87fc6a7ca"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/relation_context.py",
+      "bytes": 2166,
+      "sha256": "dabebcffca23cadda2b423186d26d4a4f33244b747595f9c8cfa9876e398eaa6"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/relation_model.py",
+      "bytes": 9920,
+      "sha256": "a56818244fea571e795faebcc693fc4c5c387099d0cfc93755583374114bf2dd"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/repository.py",
+      "bytes": 14417,
+      "sha256": "50a5b482e9fcded8422e496ff788966435075f51ba8a6897f28e2858172f854f"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/risk_overrides.py",
+      "bytes": 13490,
+      "sha256": "9d97c61c09501879888937fd630d3a2ea496c80ea1b5e41df4e92daca67c3168"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/rules.py",
+      "bytes": 36849,
+      "sha256": "54259a32d11817c15e58dad215eb696a7e8ae4ac763bd55e581f800b3e1b196f"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/schemas.py",
+      "bytes": 7027,
+      "sha256": "a638c46c6d4278b2fa2c21fb3d438cb8ce6b89e743805a7e08fc9186645eb076"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/source_catalog.py",
+      "bytes": 10298,
+      "sha256": "1be3412455eafa993d2c82388c66b486a28cf838ebd4bbabc68c112e8b5e0b33"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/source_materials.py",
+      "bytes": 8189,
+      "sha256": "adffa7aade4b18f8dcebb44a83e3f4f9f2d46fba08d11733a0158178564312d4"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/table_bindings.py",
+      "bytes": 2961,
+      "sha256": "03bd537ea1e302dac59f866fab1147f04d5ccaa3bca7048816ad9efc74be2d1c"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/tables.py",
+      "bytes": 13274,
+      "sha256": "46e3cab8101a34305788d6dfeda5aeb360a34edcd50079505496f2a75d9ca5f9"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/targeted.py",
+      "bytes": 19636,
+      "sha256": "70ac06b6121d13c93ba1b00b32fe6193a9d5faa725fd55e151dd7357aeaef1fe"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/upload.py",
+      "bytes": 41103,
+      "sha256": "8ca71fb36ab2287d18b7703e5439ffce2d0752676664ccd3567c3e5d2c5776b8"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/validation.py",
+      "bytes": 11494,
+      "sha256": "e427b80d742a7c386bd8e59bc4595b93dc5cf4e55dbc8a5b12ade8c90b0058c3"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/web_search.py",
+      "bytes": 5214,
+      "sha256": "66d279e0af4fbf64a7dbd48e2facc7462da562f4342ffc68600b1b222015f13e"
+    },
+    {
+      "path": "services/api/app/enterprise_facts/writing_materials.py",
+      "bytes": 24051,
+      "sha256": "77fae03eb4e014450713c8d0a6e7ebff24c16cf8b6b2ce5f5083c9deba2fc8ff"
+    },
+    {
+      "path": "services/api/app/exports/__init__.py",
+      "bytes": 21,
+      "sha256": "e102efeae1cf17b4ec2f5a1b10da74706cec660612c43f8bd0937004f94e001c"
+    },
+    {
+      "path": "services/api/app/exports/cleanup.py",
+      "bytes": 29811,
+      "sha256": "73c774e82ddee801561d12950be7a588adece9500b8abf9670ed31c1842bfe0c"
+    },
+    {
+      "path": "services/api/app/exports/docx.py",
+      "bytes": 5509,
+      "sha256": "c4a065602935e6c5fb13fc6b1af15151195150ede946768c2d3eb2c1ff7d09bd"
+    },
+    {
+      "path": "services/api/app/exports/internal.py",
+      "bytes": 999,
+      "sha256": "e7c467569beaafc504bba389d98c11201fc7b382f56279fd39a20f59424c7cb2"
+    },
+    {
+      "path": "services/api/app/exports/normalize.py",
+      "bytes": 7891,
+      "sha256": "adc6b84db2be8b8e01aaa40e96f3e181cea1f69eeca77f771dafdf2c091f6c5b"
+    },
+    {
+      "path": "services/api/app/exports/omml.py",
+      "bytes": 21873,
+      "sha256": "2162220f5f563983b4108b89351a163d21e999f1dd60684830625db3a1453356"
+    },
+    {
+      "path": "services/api/app/exports/onsite.py",
+      "bytes": 3778,
+      "sha256": "d9991b9caf600ef51902b7ae368ee2854934280de7566db15c22efd12d53920e"
+    },
+    {
+      "path": "services/api/app/exports/onsite_table.py",
+      "bytes": 5059,
+      "sha256": "2233021953dc6352f7b849edb03c63d0faa38baec01dc07c0eb71dcaf48364ba"
+    },
+    {
+      "path": "services/api/app/exports/table_layout.py",
+      "bytes": 13351,
+      "sha256": "05ff7a5f862e3139fbe353882bac3478b24a5064757496d9100119d2b76a918d"
+    },
+    {
+      "path": "services/api/app/exports/toc.py",
+      "bytes": 6924,
+      "sha256": "7c23a9802b77c7a323726719b72418112605b70b708ec0e0e0104c53e83922fb"
+    },
+    {
+      "path": "services/api/app/exports/update_toc.ps1",
+      "bytes": 764,
+      "sha256": "9491e8ab2806c43058ab17a4515177552c60f8d7bb141ad76ee65139944ea5e7"
+    },
+    {
+      "path": "services/api/app/exports/v8.py",
+      "bytes": 36540,
+      "sha256": "1be80ecabb215e24359fd61f606e6196fd261e5fa46cb04f57d601659fd36dd1"
+    },
+    {
+      "path": "services/api/app/figures/__init__.py",
+      "bytes": 665,
+      "sha256": "2e3602575a2d9212e9251046e5ab9f902dfaf6c4730618decc80429cb14d2f5e"
+    },
+    {
+      "path": "services/api/app/figures/bindings.py",
+      "bytes": 9330,
+      "sha256": "edd5cfe5e84f9d879d5a317c569552679101802b4feada4483673a5071e1be15"
+    },
+    {
+      "path": "services/api/app/figures/contracts.py",
+      "bytes": 10323,
+      "sha256": "a036c3c3aade3432cd2d92a0085d6e1f9fbd7a11ca80e99b9a4739f78e7c38dc"
+    },
+    {
+      "path": "services/api/app/figures/fixed-figures-v1.json",
+      "bytes": 419,
+      "sha256": "e69336afa3b64e94c20a09a819cd9a58fc9102fb5cc3a8b670a76f487e477837"
+    },
+    {
+      "path": "services/api/app/figures/fixed.py",
+      "bytes": 5684,
+      "sha256": "8454f9211972dd93025ad19fb7c8a612b403218dda48a614c8b0f0d97db9fcca"
+    },
+    {
+      "path": "services/api/app/figures/fixed/compilation-notes-procedure.png",
+      "bytes": 109283,
+      "sha256": "6b14dd0c5893ce35342be84952d6e58875cc9eb1bb638f10d6c8e5c36d4d93ab"
+    },
+    {
+      "path": "services/api/app/figures/fonts.py",
+      "bytes": 2045,
+      "sha256": "d98cc5d9ec2da2fbdbb5639cae690c020e652aadfa0ab6e3fa8e6045046465e7"
+    },
+    {
+      "path": "services/api/app/figures/insert.py",
+      "bytes": 11830,
+      "sha256": "165025466ba03810cc5fcedaca7685e47c93d379bfa0901ce2e0d10ce5f92885"
+    },
+    {
+      "path": "services/api/app/figures/mapfig/__init__.py",
+      "bytes": 1020,
+      "sha256": "3b5b653accb58caa55b1e32a55b22b8b0ffb793a438f727df36c5318865757d7"
+    },
+    {
+      "path": "services/api/app/figures/mapfig/boundaries.py",
+      "bytes": 11832,
+      "sha256": "156959ff59daa1c68d8463cd2d77f26723960de04e59d1e1259cdfe652400544"
+    },
+    {
+      "path": "services/api/app/figures/mapfig/extraction.py",
+      "bytes": 30566,
+      "sha256": "9335cda776b5e6f64fdc9d4890ee8f2870318c2430f3ef5d9aeae28be5cfc479"
+    },
+    {
+      "path": "services/api/app/figures/mapfig/map_figure.py",
+      "bytes": 4950,
+      "sha256": "c1fb9bf3c3d871c3fc5df61238b775485a0d98093a6fefac09db909b056cfab1"
+    },
+    {
+      "path": "services/api/app/figures/mapfig/map_render.py",
+      "bytes": 19115,
+      "sha256": "829e2771f3eb6e90a194518d4798304503c00cbb00eae2cd49612261d86cd276"
+    },
+    {
+      "path": "services/api/app/figures/mapfig/map_tiles.py",
+      "bytes": 9399,
+      "sha256": "be23826876aeb951c09fda8a66b4c3e23a21cd9ba438b7bf71fb205647440fdf"
+    },
+    {
+      "path": "services/api/app/figures/mapfig/village_boxes.py",
+      "bytes": 10062,
+      "sha256": "bd0d8fde5e9a6a204d6d09fceba1f3bb2d83ea3f198fcd41f287534b57017717"
+    },
+    {
+      "path": "services/api/app/figures/maps.py",
+      "bytes": 24917,
+      "sha256": "9ab22d51418a4b2397b6993e3259a4e32eda08a4a5a38931ab005278307836eb"
+    },
+    {
+      "path": "services/api/app/figures/paths.py",
+      "bytes": 650,
+      "sha256": "7ace996711b74f1df822c515fdba465526e54171966ffdc0fea3e9c97297e745"
+    },
+    {
+      "path": "services/api/app/figures/planner.py",
+      "bytes": 50501,
+      "sha256": "ade028220f13c2605149cb67468056581ebd64263f448d958c53c154a338beb7"
+    },
+    {
+      "path": "services/api/app/figures/planpoint/__init__.py",
+      "bytes": 339,
+      "sha256": "a6e351fd0b1cd641fbaa1b40b7decf5f287c79af3b73b1994fa62ef904793394"
+    },
+    {
+      "path": "services/api/app/figures/planpoint/config.py",
+      "bytes": 2150,
+      "sha256": "a860b8624f89e43c3f008fa60c5b65d8fce60755019233580d7682825d8c0466"
+    },
+    {
+      "path": "services/api/app/figures/planpoint/discover.py",
+      "bytes": 16615,
+      "sha256": "3211b6f1b3bab572d609b375dedd2142d618093445447ce7e787a69509a6886b"
+    },
+    {
+      "path": "services/api/app/figures/planpoint/drainage_render.py",
+      "bytes": 20604,
+      "sha256": "8a401dcaccf0a4456f93c55518b473defe0def5bc0b7919d49ebb276765ef0d7"
+    },
+    {
+      "path": "services/api/app/figures/planpoint/evacuation_render.py",
+      "bytes": 14583,
+      "sha256": "e4f4febc75ca548cc9a5d9bb1acfa97acebce5716ff1d9c0f2bd12962d40a41c"
+    },
+    {
+      "path": "services/api/app/figures/planpoint/integration.py",
+      "bytes": 10885,
+      "sha256": "e366aaec40b7b73a555b16c98b655aafbca64c3af93a4b52212265f6711a4d81"
+    },
+    {
+      "path": "services/api/app/figures/planpoint/match.py",
+      "bytes": 3527,
+      "sha256": "c916a4836117d490d44991a13498d88d45a17aa9a110ba973a48933e55875148"
+    },
+    {
+      "path": "services/api/app/figures/planpoint/ocr.py",
+      "bytes": 5723,
+      "sha256": "bf56ab3d2f420dd8b62b7356ed070a36872bfc0eb3757b9c94bc4da64b86f0db"
+    },
+    {
+      "path": "services/api/app/figures/planpoint/perceive.py",
+      "bytes": 11646,
+      "sha256": "7cb0c3ec0b804f965fbfb3bbbbe5d53e63d86bc869f5bbe44e39b97f272d32a2"
+    },
+    {
+      "path": "services/api/app/figures/planpoint/place.py",
+      "bytes": 7686,
+      "sha256": "027dada0a1369b333dac62fd0aadbf28ad1bcf056c3d708894b310700cb5e75e"
+    },
+    {
+      "path": "services/api/app/figures/planpoint/render.py",
+      "bytes": 2443,
+      "sha256": "5b25bfcea59e222fde3a3e2b3ae90a2d519e2cc6cac599a5d81b25767966b4c8"
+    },
+    {
+      "path": "services/api/app/figures/planpoint/rescue_render.py",
+      "bytes": 13549,
+      "sha256": "63c3aab181747ff29841aca6cba05194b71e4e9d9ff5f399fc3fc974795e063c"
+    },
+    {
+      "path": "services/api/app/figures/planpoint/rubrics.py",
+      "bytes": 14513,
+      "sha256": "f706547a08229adc94c744e3893caea304cc5e958a6dfd22d0ab6be1f38ffc36"
+    },
+    {
+      "path": "services/api/app/figures/planpoint/verify.py",
+      "bytes": 27828,
+      "sha256": "077186b7450b63408936e9e9c7b3f63d075de9ef2deb02da84fc6a6e9f1538a6"
+    },
+    {
+      "path": "services/api/app/figures/planpoint/vision.py",
+      "bytes": 7158,
+      "sha256": "aaa020f1d94e7c7a8622d139342bcfde45766cf72036288278f2e0e10beb9a17"
+    },
+    {
+      "path": "services/api/app/figures/render.py",
+      "bytes": 21784,
+      "sha256": "6f522061c40b67f61b7d0712c053c0b2ee768238aaceaad7794545aa2ce637e1"
+    },
+    {
+      "path": "services/api/app/figures/service.py",
+      "bytes": 4786,
+      "sha256": "6ae16a91f9a16cb6491e84dbb2908c3974b1cd4df24b02b34e1f7589bb41a67b"
+    },
+    {
+      "path": "services/api/app/figures/source_catalog.py",
+      "bytes": 12438,
+      "sha256": "ef4d3eeb1babba64e570e3077612d68b39e2c685afb9e38b110722aabbaf709e"
+    },
+    {
+      "path": "services/api/app/figures/source_judge.py",
+      "bytes": 16256,
+      "sha256": "c06a8f5f9ce5f410eec19faaaa3911eae4429a0c0d7fdd60adc10b6ebd107b42"
+    },
+    {
+      "path": "services/api/app/figures/source_refs.py",
+      "bytes": 6239,
+      "sha256": "1d1d70ff5140973aa0d6da44a211f853c1cf44c66dfb26731191ed59918d3843"
+    },
+    {
+      "path": "services/api/app/figures/source_scan.py",
+      "bytes": 27370,
+      "sha256": "384ace93ee1df8217d93e8c0a57f2df27e9a0d90b7390ca5a66c850e391bec64"
+    },
+    {
+      "path": "services/api/app/figures/templates.py",
+      "bytes": 3169,
+      "sha256": "0eb09fa62493324097c97381bbdd0431f402ee8dbb1ca7737330168ba52227e8"
+    },
+    {
+      "path": "services/api/app/figures/templates/diagram-tree-v1.json",
+      "bytes": 357,
+      "sha256": "91c09c1d8c757b3849e754b7c7a1c8367afc7a213992b11637304d54b694591d"
+    },
+    {
+      "path": "services/api/app/figures/templates/flow-graph-v1.json",
+      "bytes": 1336,
+      "sha256": "c2c2dced3f250f082a5962915360a90d9a5bdcb3e6e32d8358f0ce99e8f74a44"
+    },
+    {
+      "path": "services/api/app/figures/templates/org-chart-v1.json",
+      "bytes": 1224,
+      "sha256": "dec80708c8d9ff4ec4a106089bca742612bfe17a845c4100a449604f6d4887ca"
+    },
+    {
+      "path": "services/api/app/figures/templates/response-flow-v1.json",
+      "bytes": 3740,
+      "sha256": "72ed7c1da34cb6ed6b78deb4f01f9d27b96f4d1b040c9cafa097df753a4bd0e6"
+    },
+    {
+      "path": "services/api/app/figures/validate.py",
+      "bytes": 17205,
+      "sha256": "d8bef9f12ea595b48ccab3e753572df9eb2138eb6a912894e6912959fb5d734c"
+    },
+    {
+      "path": "services/api/app/fixed-tables-v1.json",
+      "bytes": 21454,
+      "sha256": "f9df9e878982a1de2e9c5077b154662657be92842e972c7ff8b5280933b68f44"
+    },
+    {
+      "path": "services/api/app/fixed_tables.py",
+      "bytes": 5738,
+      "sha256": "e3d778c63c808064ee21772472b9a0ffa7d2133e5fdca94433b1560915d6bee2"
+    },
+    {
+      "path": "services/api/app/generation/__init__.py",
+      "bytes": 449,
+      "sha256": "3efedddffe8dc18718c370dee962ed95cd91806d40128277a103782335f1bd7f"
+    },
+    {
+      "path": "services/api/app/generation/ai_review.py",
+      "bytes": 37404,
+      "sha256": "4508bbd20594f56dfc59af656bae70f0721d3d4875f12d8a57cac80dd6aa3439"
+    },
+    {
+      "path": "services/api/app/generation/api.py",
+      "bytes": 25041,
+      "sha256": "387aac0a3c73adcaaf1cd28a67861576ae696564ccf983023bb95309cd262edc"
+    },
+    {
+      "path": "services/api/app/generation/browser_contacts.py",
+      "bytes": 37262,
+      "sha256": "5fbaed2d353d2fe7f9789948856f3a7f8745c467f36961071d883b2dbf4f57ef"
+    },
+    {
+      "path": "services/api/app/generation/chapter3_contract.py",
+      "bytes": 6060,
+      "sha256": "56bafa52766a650bee57a1a35928a1d079cc4edf4a35073bcab3365701b8b8c2"
+    },
+    {
+      "path": "services/api/app/generation/chapter3_prompt.py",
+      "bytes": 22666,
+      "sha256": "7c2a6eef272da259ff97f1f57f6f4ec98225c14d52f9632703a5017f1014bd91"
+    },
+    {
+      "path": "services/api/app/generation/cli.py",
+      "bytes": 28957,
+      "sha256": "eef4efd17f0dee414f420db8e8471e2ac9aac9092d9293333db861e0b18dc737"
+    },
+    {
+      "path": "services/api/app/generation/compilation_notes_requirements/README.md",
+      "bytes": 5258,
+      "sha256": "02517fc5004c79f1126a2c56c782a474a9a3688f47aab603face919408b4431b"
+    },
+    {
+      "path": "services/api/app/generation/compilation_notes_requirements/catalog-v1.json",
+      "bytes": 24550,
+      "sha256": "460575aec741de6b891ec23fda61003bff7595675f2e9d53afb3d5e1218bd6a4"
+    },
+    {
+      "path": "services/api/app/generation/compilation_notes_requirements/阶段01_企业基本情况与编制缘由_需求文档.md",
+      "bytes": 2027,
+      "sha256": "1b2d7c6f2ae582d0678d56ed58b1b1cdd97b086e027cca51947599817f9fd8aa"
+    },
+    {
+      "path": "services/api/app/generation/compilation_notes_requirements/阶段02_环境应急预案编制过程概述_需求文档.md",
+      "bytes": 3296,
+      "sha256": "57bb603da60f219629ad6f59869efb9cccf1b9c2a45bf49bf477ca8861d10764"
+    },
+    {
+      "path": "services/api/app/generation/compilation_notes_requirements/阶段03_环境应急预案编制重点内容说明_需求文档.md",
+      "bytes": 3585,
+      "sha256": "5a3de81ffd3e4e402fcc41389cd2970831268dc6a9ac69b19561f6179c4ecd01"
+    },
+    {
+      "path": "services/api/app/generation/compilation_notes_requirements/阶段04_征求意见及采纳情况说明_需求文档.md",
+      "bytes": 4455,
+      "sha256": "b88b2d833b39080bb8bd3b6847718edbcb31c59b4b325d1faab230cb18cab8c2"
+    },
+    {
+      "path": "services/api/app/generation/compilation_notes_requirements/阶段05_预案内部审核发现的问题及整改_需求文档.md",
+      "bytes": 2568,
+      "sha256": "fd746dc4550b37ad73ad1e7b488b23a36c0e921645e3dbfb377e1fbdccc892aa"
+    },
+    {
+      "path": "services/api/app/generation/compilation_notes_requirements/阶段06_演练暴露问题及解决措施_需求文档.md",
+      "bytes": 2216,
+      "sha256": "e5b3e03caf77ca868fe87bd02eb8f5bae850130cac99474debe4464e72fb991f"
+    },
+    {
+      "path": "services/api/app/generation/compilation_notes_requirements/阶段07_环境应急预案评审情况说明_需求文档.md",
+      "bytes": 2414,
+      "sha256": "ff5c870b3adbedee39e1881259de189bd0bf5d9ae2c24855de2a86642294a82c"
+    },
+    {
+      "path": "services/api/app/generation/contact_catalog.py",
+      "bytes": 10649,
+      "sha256": "ac99170a9f2e1660e35054256dcc4ed68787c31cff461d643f3cdbff73e4507d"
+    },
+    {
+      "path": "services/api/app/generation/contact_table.py",
+      "bytes": 10307,
+      "sha256": "c56c9ac9c4edafbf8e8bdfba9314bba0b64ac67671cfb82e697232717c0efa37"
+    },
+    {
+      "path": "services/api/app/generation/contracts.py",
+      "bytes": 8228,
+      "sha256": "638d8aaff8f886c68405744ae2219001a3238d13a45b35dba558840559cff057"
+    },
+    {
+      "path": "services/api/app/generation/coordinate_recovery.py",
+      "bytes": 8904,
+      "sha256": "73bc7da52895058a5d30c4498ff2ec2ac67296bb693cc4c2dff68685825c67a3"
+    },
+    {
+      "path": "services/api/app/generation/deepseek_contacts.py",
+      "bytes": 24452,
+      "sha256": "2b4791b2d8d81b74075557c8069acc68b7617e2899e50e023a4a801cfc33bead"
+    },
+    {
+      "path": "services/api/app/generation/demand_checks.py",
+      "bytes": 29840,
+      "sha256": "b7ead9438c8fb4ee91fa8d0c2d46c64a817f9bda888dd0837c25148aa252d330"
+    },
+    {
+      "path": "services/api/app/generation/demand_matching.py",
+      "bytes": 11564,
+      "sha256": "4f870404a2d9f24ec46a3bb7439093abda71b2988751df6d61d044a3bfdfa869"
+    },
+    {
+      "path": "services/api/app/generation/demand_reports.py",
+      "bytes": 4210,
+      "sha256": "e6be520a247bad53ba55758b8530a9297c55b0e71934b3f18b92abfead7466ca"
+    },
+    {
+      "path": "services/api/app/generation/demand_schemas.py",
+      "bytes": 8460,
+      "sha256": "541a4bb45cd8971919c733ac65c9941cbfcb1acbc05c31cf5be7317b7eb869a4"
+    },
+    {
+      "path": "services/api/app/generation/demands.py",
+      "bytes": 14850,
+      "sha256": "23b2fc9789a8849a21915415183bd927479a525948002ec5349ef41e42f4f21a"
+    },
+    {
+      "path": "services/api/app/generation/direction_checks.py",
+      "bytes": 1646,
+      "sha256": "a41704b47720f6343baff85848911e97ad30f5af88e3c3d86ee84e4d55866c52"
+    },
+    {
+      "path": "services/api/app/generation/direction_profiles.py",
+      "bytes": 5051,
+      "sha256": "4aaf00d162201eeeec98e82a8acb6f542d0cd347aa08d24d620aa9cb3c6dfb62"
+    },
+    {
+      "path": "services/api/app/generation/external_contacts.py",
+      "bytes": 37768,
+      "sha256": "ebe50ad31a37629a2610d9411b80fb7d345035e40b4a81ec062d1500970ef281"
+    },
+    {
+      "path": "services/api/app/generation/fengtu_receptors.py",
+      "bytes": 28632,
+      "sha256": "6062f3e219ff5aecd45bb1757256d4d5c3c70e71117aced0e4dbea13e8ccb159"
+    },
+    {
+      "path": "services/api/app/generation/figure_workflow.py",
+      "bytes": 4133,
+      "sha256": "a6e570e90ee0e11af88e7c5c7fea431eed16a8edf074b967b7b905e8cea0c560"
+    },
+    {
+      "path": "services/api/app/generation/historical_cases.py",
+      "bytes": 10940,
+      "sha256": "ee36470cc7690a1455db6942adc96e4b1c181c84a2c198cfaab83d5a0571099d"
+    },
+    {
+      "path": "services/api/app/generation/legal_basis.py",
+      "bytes": 34448,
+      "sha256": "f057b6a2dc499c710ea6733d4cdd0599541b870e2905d8212717607ef3304ea8"
+    },
+    {
+      "path": "services/api/app/generation/legal_catalog.py",
+      "bytes": 8168,
+      "sha256": "3d7e7a01d2f8eae1a1f8f9fe45c6153cf58e7dfb71feb4bcf512f790c8f48faf"
+    },
+    {
+      "path": "services/api/app/generation/legal_regions.py",
+      "bytes": 3957,
+      "sha256": "40cc21f9062a32731114b799a869a64bc992ae9ee2109f6084b10927d7690b79"
+    },
+    {
+      "path": "services/api/app/generation/materials.py",
+      "bytes": 57588,
+      "sha256": "13d7aeb02b5a973bdc0b2c33cce92f33e09867a7cda015aa3c41d17b5040b38d"
+    },
+    {
+      "path": "services/api/app/generation/onsite_artifacts.py",
+      "bytes": 4541,
+      "sha256": "48eb20c89cb15f424a3f03e85d65936903a8ea36f756e3e913037fedcc3113d2"
+    },
+    {
+      "path": "services/api/app/generation/onsite_content.py",
+      "bytes": 9196,
+      "sha256": "f2f41d7e7a594e9d9c929592a0b6d995a014fd2b23c1ef3222befab9c0a606c7"
+    },
+    {
+      "path": "services/api/app/generation/onsite_contract.py",
+      "bytes": 3514,
+      "sha256": "40eeaeda175d883ea8c696ac2640f75ebaefe5f9a1acf25c91cd710f66c00ec1"
+    },
+    {
+      "path": "services/api/app/generation/onsite_prompt.py",
+      "bytes": 2081,
+      "sha256": "0a8f7001c4b5436a0812cd17e2258756b88921362c28607f1e712b5606f4c2f2"
+    },
+    {
+      "path": "services/api/app/generation/onsite_scenarios.py",
+      "bytes": 50484,
+      "sha256": "920ea9659760cc2cceb1d8bc568de3ea7f6be6f88175552de778550cfd49b7be"
+    },
+    {
+      "path": "services/api/app/generation/orchestrator.py",
+      "bytes": 57537,
+      "sha256": "9a57daa1de34630109001e4d5903af4eacf446506e3b17afa069e615d76a9a67"
+    },
+    {
+      "path": "services/api/app/generation/preparation.py",
+      "bytes": 35575,
+      "sha256": "abc32f49758f3a0c7855989e7ade88b179b160f95f8766c401c3fa10f818fe08"
+    },
+    {
+      "path": "services/api/app/generation/presence_checks.py",
+      "bytes": 2137,
+      "sha256": "61224c7dd5958665a1e5e0a458ecf1981d26c84a753cac3593b4d2514624bde7"
+    },
+    {
+      "path": "services/api/app/generation/profiles/__init__.py",
+      "bytes": 944,
+      "sha256": "4ad95fb3067eb4cca915e39866439d15e0d6c0ac5887867354cd9d91051978e7"
+    },
+    {
+      "path": "services/api/app/generation/profiles/base.py",
+      "bytes": 1216,
+      "sha256": "72f34dcc994e9a2cab31774d3791570317d74113f0ba86e58dc880401391c07d"
+    },
+    {
+      "path": "services/api/app/generation/profiles/compilation_notes.py",
+      "bytes": 17442,
+      "sha256": "561896f5f7ea6c861b881893270f1be03a28a941c9ca59fe1e22167845004267"
+    },
+    {
+      "path": "services/api/app/generation/profiles/emergency_plan.py",
+      "bytes": 3869,
+      "sha256": "a8774112b0fc650adda1c0251eb6ab77996fe1c036a4f283366c40baaeb1fb77"
+    },
+    {
+      "path": "services/api/app/generation/profiles/resource_survey.py",
+      "bytes": 61423,
+      "sha256": "aa9d3a04dfdbd75665348b9cb5aad3aeff8f9f4a8531e594a3c4c385f9905fcc"
+    },
+    {
+      "path": "services/api/app/generation/profiles/risk_assessment.py",
+      "bytes": 14669,
+      "sha256": "a0ab8d3914ac233ba411fc67bc5decebbb83adba6a78c079af3c74da6f302c70"
+    },
+    {
+      "path": "services/api/app/generation/quality.py",
+      "bytes": 9738,
+      "sha256": "4629afc1532be5e0c15a413ded0c62648ffa6542116ba9ec2237235f2a2cb0f3"
+    },
+    {
+      "path": "services/api/app/generation/receptor_table.py",
+      "bytes": 34507,
+      "sha256": "ec6df7c2e2ccafd55802d3aec305b8909df179e93e0c9c7043d80feb33170898"
+    },
+    {
+      "path": "services/api/app/generation/references.py",
+      "bytes": 4602,
+      "sha256": "7a49b24a8896ea35166bc393bb460b3d4dfb54f3842640a22a432be08c6702f1"
+    },
+    {
+      "path": "services/api/app/generation/regenerate.py",
+      "bytes": 31055,
+      "sha256": "c45096ff9e53c0e00c7c41ca63334b365e856d93f4597fea87287a6d6033a879"
+    },
+    {
+      "path": "services/api/app/generation/requirements/catalog-v1.json",
+      "bytes": 62708,
+      "sha256": "320d22fdb9d82abfcddfc7dd425bdaa896498106d6e59962cf8c2f2d255c7fe2"
+    },
+    {
+      "path": "services/api/app/generation/requirements/阶段01_第一章总则_需求文档.md",
+      "bytes": 1783,
+      "sha256": "41e1613236b1c24a4f9a7658953428bb5224763f5593901d70f62219e6048765"
+    },
+    {
+      "path": "services/api/app/generation/requirements/阶段02_第二章基本情况_需求文档.md",
+      "bytes": 2310,
+      "sha256": "8c6bf02dfcb749645a60a4641b598a9b1ae8ca27a87543a70c8370c183d9754a"
+    },
+    {
+      "path": "services/api/app/generation/requirements/阶段03_第三章环境风险源与环境风险评价_需求文档.md",
+      "bytes": 3682,
+      "sha256": "25366cab0c9b740cc0a3866845fd4e82d5c1596283e14120dbe6e76548409366"
+    },
+    {
+      "path": "services/api/app/generation/requirements/阶段04_第四章组织指挥体系及职责_需求文档.md",
+      "bytes": 331,
+      "sha256": "e25748ceaf57e50b7ca1aa52af2a9c6640a700d3c129dd9b720246749f7f7409"
+    },
+    {
+      "path": "services/api/app/generation/requirements/阶段05_第五章预防与预警机制_需求文档.md",
+      "bytes": 701,
+      "sha256": "81d34a7fb7876f3f4f8ce4a60e7d3ef95d03bfee16f354d2e607a7c57f988016"
+    },
+    {
+      "path": "services/api/app/generation/requirements/阶段06_第六章应急处置_需求文档.md",
+      "bytes": 3249,
+      "sha256": "c51975e11ea52e2858e7afb8502bff5bf1dd64e61d11c8fa6b9e8206835674a4"
+    },
+    {
+      "path": "services/api/app/generation/requirements/阶段07_第七章后期处置_需求文档.md",
+      "bytes": 307,
+      "sha256": "7c30b28099ad3b78ed1617d6fc14a38972405d24156bca0987f344ead3d196e5"
+    },
+    {
+      "path": "services/api/app/generation/requirements/阶段08_第八章应急保障_需求文档.md",
+      "bytes": 3151,
+      "sha256": "58311bedc3efa1048d8400ab710b47f0c200de6ec06678c7ace34278e3837a91"
+    },
+    {
+      "path": "services/api/app/generation/requirements/阶段09_第九章监督管理_需求文档.md",
+      "bytes": 232,
+      "sha256": "5b9acbbad03535837691f351c3d2df8e4f480e6c16d3e372bfddf85cf4f3efca"
+    },
+    {
+      "path": "services/api/app/generation/requirements/阶段10_第十章附则_需求文档.md",
+      "bytes": 217,
+      "sha256": "ed0255353154b8d9801f5e09ee931279e0bcd1da087427c06af224269bc845d6"
+    },
+    {
+      "path": "services/api/app/generation/requirements/阶段11_第十一章附图_需求文档.md",
+      "bytes": 1231,
+      "sha256": "10bef6c118a67364005c60e2e775cc8ac0f9687e721819b2b84910ce6814cd45"
+    },
+    {
+      "path": "services/api/app/generation/requirements/阶段12_专项应急预案_需求文档.md",
+      "bytes": 3315,
+      "sha256": "331f0741fe76999d0899debb07a4bc95bb8b8350280ba0bce5c2bec32a029be0"
+    },
+    {
+      "path": "services/api/app/generation/requirements/阶段13_现场处置方案_需求文档.md",
+      "bytes": 1574,
+      "sha256": "042b1fdb40a8df332affe00514ba3f7f6275facfacd5bd99b16efbfd449b00ae"
+    },
+    {
+      "path": "services/api/app/generation/resource_survey_requirements/README.md",
+      "bytes": 6916,
+      "sha256": "9f273be39857eb70591777c4824db544bc4ba6b3166ffbc0e0e0593113cfc641"
+    },
+    {
+      "path": "services/api/app/generation/resource_survey_requirements/catalog-v1.json",
+      "bytes": 44169,
+      "sha256": "b9c4c6cf0698cfeae750409cb03097b795b4daace50222bc6efcfee34b6ad898"
+    },
+    {
+      "path": "services/api/app/generation/resource_survey_requirements/阶段01_环境应急资源调查工作的目的_需求文档.md",
+      "bytes": 2716,
+      "sha256": "aac97b67ee7dc770b4bfe9072bd788c68dd6d7bbe38e1a12e4381f8824a7702c"
+    },
+    {
+      "path": "services/api/app/generation/resource_survey_requirements/阶段02_公司环境应急救援工作的开展情况_需求文档.md",
+      "bytes": 2878,
+      "sha256": "5af5f0274e8bb8cec94240bb8745c80d3ec82ab5e318eb2db6d70c2f54dc1354"
+    },
+    {
+      "path": "services/api/app/generation/resource_survey_requirements/阶段03_存在的问题_需求文档.md",
+      "bytes": 2855,
+      "sha256": "0c7178b0015dd7b9647aa6698ecd8519347f27ff19e0c1e8957fa28bad62b054"
+    },
+    {
+      "path": "services/api/app/generation/resource_survey_requirements/阶段04_公司内部救援资源_需求文档.md",
+      "bytes": 7454,
+      "sha256": "417e29c835b6996ba68bbda10119ebce395a8c8bb6a7cb8d72bd04e798ee2ff4"
+    },
+    {
+      "path": "services/api/app/generation/resource_survey_requirements/阶段05_外部救援资源_需求文档.md",
+      "bytes": 4341,
+      "sha256": "da8c66ee4bcd03260c7c76fa5706b2b2338b9e65df250935000ec08abf8d5780"
+    },
+    {
+      "path": "services/api/app/generation/resource_survey_requirements/阶段06_应急资源调查结论_需求文档.md",
+      "bytes": 2902,
+      "sha256": "009de2c2ccc5e96c81f1f8bc152d8d14b55d70165e0d44d2123cdb3c388353a6"
+    },
+    {
+      "path": "services/api/app/generation/resource_survey_requirements/阶段07_应急物资维护更新管理制度_需求文档.md",
+      "bytes": 4156,
+      "sha256": "468582bed0c83bc7a53d01abc0a156d2d6cb0a17543e3e2607398476b2e1b51a"
+    },
+    {
+      "path": "services/api/app/generation/resume.py",
+      "bytes": 13775,
+      "sha256": "4b236a1c5e1a100c5864afda54dbe0de5463905bcc1a6d51cf2f6deb1da08ac0"
+    },
+    {
+      "path": "services/api/app/generation/retrieval.py",
+      "bytes": 34730,
+      "sha256": "f78e45eed285b11380ce89c6275af4dfc941153ee39c6de15b9383cc2977ebea"
+    },
+    {
+      "path": "services/api/app/generation/risk_assessment_requirements/README.md",
+      "bytes": 8633,
+      "sha256": "9efde04e51990b0dd755f72d93e3a2d9ef4df7ead4d7c77432c1f79dd1e953e8"
+    },
+    {
+      "path": "services/api/app/generation/risk_assessment_requirements/catalog-v1.json",
+      "bytes": 202891,
+      "sha256": "80cf32be6926d8226438668523f8cbd15078e49ac1c874fb5796b92fe94f0e57"
+    },
+    {
+      "path": "services/api/app/generation/risk_assessment_requirements/阶段01_第一章前言_需求文档.md",
+      "bytes": 1859,
+      "sha256": "d120ab38ff926a414fee77d8032e12dc404227d7ff2c57196a6be67629e55295"
+    },
+    {
+      "path": "services/api/app/generation/risk_assessment_requirements/阶段02_第二章总则_需求文档.md",
+      "bytes": 1355,
+      "sha256": "308e6989e2429c3793e12c2ee85345fc6c3e51a904ad7041ff9fd97a72b769c0"
+    },
+    {
+      "path": "services/api/app/generation/risk_assessment_requirements/阶段03_第三章资料准备与环境风险识别_需求文档.md",
+      "bytes": 5555,
+      "sha256": "268f2819de5b0c25b044365dc65b858a84da8e1c59ea897411b1917ae45fd9ae"
+    },
+    {
+      "path": "services/api/app/generation/risk_assessment_requirements/阶段04_第四章突发环境事件及其后果分析_需求文档.md",
+      "bytes": 6714,
+      "sha256": "8728ef0ae865867caff6d47713d3a53a8b7915e3b0ec2f388b91a0bb8b66c2f0"
+    },
+    {
+      "path": "services/api/app/generation/risk_assessment_requirements/阶段05_第五章现有环境风险防控和应急措施差距分析_需求文档.md",
+      "bytes": 2873,
+      "sha256": "8c541938340f7da3cf1d6014e57c959739e608bb2c3f0b9cfa1536d96031e64f"
+    },
+    {
+      "path": "services/api/app/generation/risk_assessment_requirements/阶段06_第六章完善环境风险防控和应急措施的实施计划_需求文档.md",
+      "bytes": 2336,
+      "sha256": "c148fcfe7c5114e65cb306083f9c3c0be7ca24cf1e314d56fc8690bfe8023548"
+    },
+    {
+      "path": "services/api/app/generation/risk_assessment_requirements/阶段07_第七章企业突发环境事件风险等级_需求文档.md",
+      "bytes": 14917,
+      "sha256": "dfcf72653c3fcd99c6bd216bf7905da327c794f0474ac5729fa21bc5f659dfe1"
+    },
+    {
+      "path": "services/api/app/generation/risk_contract.py",
+      "bytes": 35058,
+      "sha256": "6e8d1d310a14f600fdd4eebe94b8c933cbc90889715929106a321f64dd3b1393"
+    },
+    {
+      "path": "services/api/app/generation/risk_report_link.py",
+      "bytes": 4173,
+      "sha256": "c0676dc30c95318310e5ca794d3e941ee79240dd621e827f8c35c6ca87680da3"
+    },
+    {
+      "path": "services/api/app/generation/service.py",
+      "bytes": 47855,
+      "sha256": "9779cee4d2d1e29087f69ebfbe6f3a369f2ead5e2480a18202d3033ee1804f7c"
+    },
+    {
+      "path": "services/api/app/generation/shared_artifacts.py",
+      "bytes": 2065,
+      "sha256": "ae7c1a1c278de93fb97b3a6a54fcec4dc150a0fae1fbc668bb386006bfb21e8d"
+    },
+    {
+      "path": "services/api/app/generation/shared_basic_info.py",
+      "bytes": 10573,
+      "sha256": "5610a2599c17c15517a532a0236a9958934fe4fe54a116a39cb7477a5e211831"
+    },
+    {
+      "path": "services/api/app/generation/snapshots.py",
+      "bytes": 2583,
+      "sha256": "76c3f1d7474c1faef6bc7562957438ca6897ae9321606ba1218e983f6e4f31a4"
+    },
+    {
+      "path": "services/api/app/generation/stages.py",
+      "bytes": 1286,
+      "sha256": "32286251f8219052cb722bc56713bfd116a0fd2f2dcd73db4f7fe749b930e0d1"
+    },
+    {
+      "path": "services/api/app/generation/table_carryforward.py",
+      "bytes": 12951,
+      "sha256": "906c148d5d4314f498f922afdc2be2926b51aca89c9178cc13808a8db35faa58"
+    },
+    {
+      "path": "services/api/app/generation/telemetry.py",
+      "bytes": 8285,
+      "sha256": "634219ef43d0b2d9fadcb9005632f20917995b5268172c1a71d09327b37d9fb1"
+    },
+    {
+      "path": "services/api/app/generation/weknora_client.py",
+      "bytes": 15232,
+      "sha256": "0f97f67c9b286a10542da0eb6ea837a5b6d9a9b9eee39f66f77f73f16235392e"
+    },
+    {
+      "path": "services/api/app/main.py",
+      "bytes": 1307,
+      "sha256": "277ecc6aed7ec25aae490c41a5f72c006a4383589f32b5978e2ffe2e3eb076b4"
+    },
+    {
+      "path": "services/api/app/model_config.py",
+      "bytes": 3583,
+      "sha256": "53b65afb1bd052f6f39eff954117c726f79e1bfc47d3d59bb7ad4f74ee1254d6"
+    },
+    {
+      "path": "services/api/app/reference_library/__init__.py",
+      "bytes": 89,
+      "sha256": "37f361c88eb826441861e1c84e54bdcc982b85de551c7cf64f509fbe59b0e752"
+    },
+    {
+      "path": "services/api/app/reference_library/docx_ocr.py",
+      "bytes": 5893,
+      "sha256": "84a77faff8ab9b19ab900ceb45d4451a3b59e43ce45e86902cbcfdbe54df30c8"
+    },
+    {
+      "path": "services/api/app/reference_library/extractor.py",
+      "bytes": 12131,
+      "sha256": "318df0695a7085fa610ac1e3c173c7140292efd781e75c206b178a3ccd592a1d"
+    },
+    {
+      "path": "services/api/app/reference_library/legacy_doc.py",
+      "bytes": 4117,
+      "sha256": "e6a31a21af146f85477a50106542601a7f663ad9f207fb5c700ffa495be17f53"
+    },
+    {
+      "path": "services/api/app/reference_library/ocr_recovery.py",
+      "bytes": 10888,
+      "sha256": "526bf4ba26ee057d534c1c03fa14f17d50518ff290c37dd75df2d38f14423ad4"
+    },
+    {
+      "path": "services/api/app/reference_library/ocr_worker.py",
+      "bytes": 530,
+      "sha256": "cc0b52e663f49be45ac5b87d846e6bcbd58effc7374235e572d11809d79b1198"
+    },
+    {
+      "path": "services/api/app/reference_library/parser.py",
+      "bytes": 17944,
+      "sha256": "c3b827696bcfd1aecb6c1535c47fbc487e7ed54aa2f19f11c2d6b5562f3ee75f"
+    },
+    {
+      "path": "services/api/app/reference_library/pdf.py",
+      "bytes": 13410,
+      "sha256": "c4a1b4fdf6ad2f7de6373a2b1a74670bc9fcf3613ebbd55fe4ec4ca1fa84a1bd"
+    },
+    {
+      "path": "services/api/app/reference_library/schemas.py",
+      "bytes": 6169,
+      "sha256": "353199949db015561331d97ac51580c7f9dc6eda27ad9c28eafedf5641a18c3b"
+    },
+    {
+      "path": "services/api/app/reference_library/unicode_text.py",
+      "bytes": 3185,
+      "sha256": "9c46f5bccb686cb25a18bdb8dff7d87ee65a7729260859e563fda0b76d869782"
+    },
+    {
+      "path": "services/api/app/reuse/__init__.py",
+      "bytes": 1394,
+      "sha256": "0819e39ef1ba5079ee415762743e5116a60dcd262bd574fae09ee912a1b83f6b"
+    },
+    {
+      "path": "services/api/app/reuse/backfill.py",
+      "bytes": 5609,
+      "sha256": "3a82e5a113c9a57728e5a83ad5022741eb1a4f76b20fe1e9329719fdfca74dff"
+    },
+    {
+      "path": "services/api/app/reuse/catalog.py",
+      "bytes": 27720,
+      "sha256": "a6aa90e5ac208814f48a484e2a6bec4bf9c8846e56d213e0cb37cb268f67d9b6"
+    },
+    {
+      "path": "services/api/app/reuse/contracts.py",
+      "bytes": 17346,
+      "sha256": "da21c1901fbc7c4f559a870f2256ba3ac85ae647b45bfd4132ccaa0a89545dd1"
+    },
+    {
+      "path": "services/api/app/reuse/insert.py",
+      "bytes": 17899,
+      "sha256": "d81aabdacc336f96bbe42575394be053515930a73d50a2c3d2918d3d9c6b9aa8"
+    },
+    {
+      "path": "services/api/app/reuse/msds_import.py",
+      "bytes": 12004,
+      "sha256": "d92aaba2ac076778606edfe0be99c321702c5490d53d349e35b9248e0a0170af"
+    },
+    {
+      "path": "services/api/app/reuse/placement.py",
+      "bytes": 37619,
+      "sha256": "a4122c599711d469dbd41b6d7cb7fc53e90ab35a507fcb09f88f76088517b52d"
+    },
+    {
+      "path": "services/api/app/reuse/prompt.py",
+      "bytes": 9405,
+      "sha256": "40a7f8e3f33eccfa07100c5274f99d1dd390dc7e7f4c11d2f54299a095ba88ec"
+    },
+    {
+      "path": "services/api/app/reuse/quality.py",
+      "bytes": 2922,
+      "sha256": "88c2460d28ea27644b2f4e0b9ec969e21545fb518cf6a2c5d12308334c660fbf"
+    },
+    {
+      "path": "services/api/app/reuse/service.py",
+      "bytes": 8365,
+      "sha256": "dd41f4a60202092619226252d8e3b3f6438fb4ad231cf484e54340c5c9667fc2"
+    },
+    {
+      "path": "services/api/app/standard_blocks/README.md",
+      "bytes": 4144,
+      "sha256": "2953f15ca97f702671855929b4a7117978f373df87a5fbf2dc5c8f0d28af24c0"
+    },
+    {
+      "path": "services/api/app/standard_blocks/__init__.py",
+      "bytes": 223,
+      "sha256": "003a636d0ec4fd0499a564df794ed932e7d4f12d307588f23bc77d1f282b9827"
+    },
+    {
+      "path": "services/api/app/standard_blocks/chapter7-manifest.json",
+      "bytes": 2269,
+      "sha256": "28334e9431cb6b1ab0f36bafae4cfadc9457396ac3e0e5146892eb5710122027"
+    },
+    {
+      "path": "services/api/app/standard_blocks/corrections-v1.json",
+      "bytes": 3569,
+      "sha256": "588c9a4efe9efccb4cd560a89430ed9593ea92f69f3f72781594e4f8ed09b4a7"
+    },
+    {
+      "path": "services/api/app/standard_blocks/fill.py",
+      "bytes": 6968,
+      "sha256": "92233279c10d0edc789f0e758f8e660cb8de1e0c320d48fad3b4a52a71f30776"
+    },
+    {
+      "path": "services/api/app/standard_blocks/insert.py",
+      "bytes": 6512,
+      "sha256": "815544dedaa68c315d8be39815f9a4f7a565dd60048031c6545253f0c039ddfd"
+    },
+    {
+      "path": "services/api/app/standard_blocks/parser.py",
+      "bytes": 14576,
+      "sha256": "2092b469b6d79ae0b1ab62a520b0c7389830dd43d4803dfc66a474b06338ff1c"
+    },
+    {
+      "path": "services/api/app/standard_blocks/preview.py",
+      "bytes": 4973,
+      "sha256": "a62788f220370bec7651a08c54b58ff8d2927263b5987629389862dd9b5c6988"
+    },
+    {
+      "path": "services/api/app/standard_blocks/registry.py",
+      "bytes": 14978,
+      "sha256": "57c96dbd24294c7b7531b7aeaaf7f3c646e3224d3e021d84b9e21f5dbbf454dc"
+    },
+    {
+      "path": "services/api/app/standard_blocks/standard-blocks-v1.json",
+      "bytes": 85961,
+      "sha256": "ab246c09c8661d91a21322ea4a20d9902ee2308d1c4cbff1ddf137404e2c03f2"
+    },
+    {
+      "path": "services/api/app/storage.py",
+      "bytes": 1103,
+      "sha256": "72b2bdc681af27b9fbc2ee1759c611c1cc7d2281e1cebd1e615038baca3baf82"
+    },
+    {
+      "path": "services/api/app/table_refs.py",
+      "bytes": 11830,
+      "sha256": "10fdbacea6ad6a6b7ede06e685732accc590749a828a40aa81cc3028e1496c1f"
+    },
+    {
+      "path": "services/api/receptor_scale/__init__.py",
+      "bytes": 525,
+      "sha256": "59d5d575424e33a90092a24d64d48084498321047148d579c8a2add0ffc932a7"
+    },
+    {
+      "path": "services/api/receptor_scale/cache.py",
+      "bytes": 1331,
+      "sha256": "a21ccfdcdc2999b294f08dad1064b23eac1bf3ede447b0a4883316a736dc4cb7"
+    },
+    {
+      "path": "services/api/receptor_scale/cli.py",
+      "bytes": 2726,
+      "sha256": "27b9727e17a2975cd362e5ff515685114df6e10f989be9a4b23268e210f2b9db"
+    },
+    {
+      "path": "services/api/receptor_scale/config.py",
+      "bytes": 3408,
+      "sha256": "fdb773261e78a1adf2d03cf60188dbcfa52df0442d3562b92836fe694f52a470"
+    },
+    {
+      "path": "services/api/receptor_scale/extract.py",
+      "bytes": 12290,
+      "sha256": "7f46d0811629b3c57933e8fa54eefe3f93eaea0437cb347cb916d2096940ce9c"
+    },
+    {
+      "path": "services/api/receptor_scale/models.py",
+      "bytes": 1925,
+      "sha256": "82e47067b2d24dc5e8de6db82f8fe842ccb2ffb89f412460b91f70bf34cb53a8"
+    },
+    {
+      "path": "services/api/receptor_scale/search.py",
+      "bytes": 1600,
+      "sha256": "39b2727a562f79aa78760c58ccba0c0b7b2f1102bc8752d23a6c03456627caa3"
+    },
+    {
+      "path": "services/api/receptor_scale/service.py",
+      "bytes": 3695,
+      "sha256": "accae17734150de733c314b1e3d521fc6be0ea32edb774c29240c31ff64fa24e"
+    },
+    {
+      "path": "services/api/receptor_scale/table.py",
+      "bytes": 6508,
+      "sha256": "71d3e8cf14a29ff86e7ae762ac104effe918c3b394f13ad65ba275bd1909d4d6"
+    },
+    {
+      "path": "services/api/tests/fixtures/standard_blocks/missing_fill.json",
+      "bytes": 4909,
+      "sha256": "6a62682c95e1a2d5f7268aa99efc4cfddb15b485c9c648475634498452e1825c"
+    },
+    {
+      "path": "services/api/tests/fixtures/standard_blocks/q0.json",
+      "bytes": 2321,
+      "sha256": "30e672f632b2784434383fa8c747a85f327822e719be5bfe8260a770ae332588"
+    },
+    {
+      "path": "services/api/tests/fixtures/standard_blocks/q_ge1.json",
+      "bytes": 7821,
+      "sha256": "37352ac69217c51b36ea338208d49af0e25fe91a85a0e646b851aa3bdfc94097"
+    },
+    {
+      "path": "services/api/tests/test_accident_water_figure.py",
+      "bytes": 17596,
+      "sha256": "1dc1fe57c709b7ecd8fe34c20bb100966b4199b3c0f87274b5ca18cf444381c2"
+    },
+    {
+      "path": "services/api/tests/test_address_location.py",
+      "bytes": 2915,
+      "sha256": "d067575efccf8c01a211304a366dcc886fc65ccc382b62c9ff4efec0bc60cdf4"
+    },
+    {
+      "path": "services/api/tests/test_agent_routing.py",
+      "bytes": 3909,
+      "sha256": "bd6e32e3278b2a58569771b02cf0d828aec440bd6597c4b9186481de4eb6b633"
+    },
+    {
+      "path": "services/api/tests/test_build_facts_budget.py",
+      "bytes": 5138,
+      "sha256": "41ecf6ad602d5a62b6f09c32b6efc82f4d25fe8cb0fe826a04d5e4530a50106a"
+    },
+    {
+      "path": "services/api/tests/test_center_coordinate_extraction.py",
+      "bytes": 4641,
+      "sha256": "36d25201fed8851bde1435b6968ee5a8e03b3cf271727d70b0054b499eb717dc"
+    },
+    {
+      "path": "services/api/tests/test_chapter4_contract.py",
+      "bytes": 2106,
+      "sha256": "205d41e57e2daeddc40b2d5f07ea588d60d64fcd2d50ab52775df107b0b3c3a6"
+    },
+    {
+      "path": "services/api/tests/test_chapter_regeneration.py",
+      "bytes": 12137,
+      "sha256": "055f1130ad7c19a698cf4781afcbac5b4d95fb311671b492347a76b7341c509e"
+    },
+    {
+      "path": "services/api/tests/test_company_location.py",
+      "bytes": 8205,
+      "sha256": "067fb7e04c638478a5994555bf79a7e75790f8dff1294bfb09ad146f463ab72a"
+    },
+    {
+      "path": "services/api/tests/test_compilation_notes_export.py",
+      "bytes": 4292,
+      "sha256": "cc1141557525221200dc41d29f23ba3830a00395e3036063f4fb5e7a77565633"
+    },
+    {
+      "path": "services/api/tests/test_compilation_notes_risk_link.py",
+      "bytes": 8906,
+      "sha256": "2538873c94a1f3ed929ccf03cc000895478a14b9e787102ad77de9bc6cf0c4a2"
+    },
+    {
+      "path": "services/api/tests/test_composition_table_extraction.py",
+      "bytes": 6474,
+      "sha256": "d1bd3888702f7e1073bebc1cd10883ae50906789392993da13cc3ef844620dc0"
+    },
+    {
+      "path": "services/api/tests/test_contact_table.py",
+      "bytes": 10111,
+      "sha256": "6ab72e04784c6d9201741e3aa8a4dd5effb40d14513d12ca39051027504e285b"
+    },
+    {
+      "path": "services/api/tests/test_context_budget.py",
+      "bytes": 8504,
+      "sha256": "9ee384235c8c1fb39b4f1df54e97f9711fa4e8f641b93914311d32460a631f42"
+    },
+    {
+      "path": "services/api/tests/test_coordinate_parse.py",
+      "bytes": 4918,
+      "sha256": "088d98d180b5c55770675f957459934f8772f8ec8d77bc4d4ccc36adef9690a0"
+    },
+    {
+      "path": "services/api/tests/test_deepseek_contacts.py",
+      "bytes": 7935,
+      "sha256": "4c3109e2303b728ae8220b4a50578438f149905cfc2afee7737555b51a01ca9f"
+    },
+    {
+      "path": "services/api/tests/test_document_types.py",
+      "bytes": 22121,
+      "sha256": "ff62b57d72a6c18f61d0b063b626e524877f661116a2635ea00aa06f245b7b69"
+    },
+    {
+      "path": "services/api/tests/test_drainage_figure.py",
+      "bytes": 17964,
+      "sha256": "8eef1d7c1cea529f19a8cad74d91566d7dad45d356e44f1d9fb4b2c92e4c02dc"
+    },
+    {
+      "path": "services/api/tests/test_evacuation_figure.py",
+      "bytes": 15990,
+      "sha256": "5f5bfb6b1dbf459bb8a59b6d5cac424d1a76411c3788053fdc1ca6a4c8b205d2"
+    },
+    {
+      "path": "services/api/tests/test_export_cleanup.py",
+      "bytes": 7509,
+      "sha256": "405bd4a93ba82f75d236912e47737f6bf15f488705b1d28c81792c86e0750483"
+    },
+    {
+      "path": "services/api/tests/test_export_normalize.py",
+      "bytes": 4382,
+      "sha256": "7941b727ddaafc526b00db76245a5a6fc9793a78a256e4f8ddc15939012077c1"
+    },
+    {
+      "path": "services/api/tests/test_external_contact_jurisdiction.py",
+      "bytes": 4696,
+      "sha256": "7dd478c4aceaa8065d76f7800facac9d331091262a612098126de8c5a240ad08"
+    },
+    {
+      "path": "services/api/tests/test_figure_source_binding.py",
+      "bytes": 6701,
+      "sha256": "d1d7d53430471d16aa02f9e43c21e21901154524c06013ce3733ef7627a2f9e6"
+    },
+    {
+      "path": "services/api/tests/test_fixed_figures.py",
+      "bytes": 3083,
+      "sha256": "2ff678966c291475e327910418f9a02c20ebf36d7b77404f32274c034d47103e"
+    },
+    {
+      "path": "services/api/tests/test_fixed_tables.py",
+      "bytes": 6901,
+      "sha256": "c7c9d846b645bf4fc9083832f0e417d6ba272492bebc0299d8471e9614108a5c"
+    },
+    {
+      "path": "services/api/tests/test_generation_telemetry.py",
+      "bytes": 11863,
+      "sha256": "796fba568045420acc2122945cb9bd98eaae8dd26db3365e8c1ad5f78848793b"
+    },
+    {
+      "path": "services/api/tests/test_historical_cases.py",
+      "bytes": 5489,
+      "sha256": "e74c72a7f6ec5e3605f3a9493e01d22842d47e3f679591e2f1c99943b7cdbffc"
+    },
+    {
+      "path": "services/api/tests/test_hj941.py",
+      "bytes": 12651,
+      "sha256": "6452e385e4d6f9bff4db0039935fde12c9b5a59d143012b14608a02d6de5e62b"
+    },
+    {
+      "path": "services/api/tests/test_legal_basis.py",
+      "bytes": 30690,
+      "sha256": "c0a783324b8ff8d91c1555fbb47ef582569057887c15df8e109d64ba8d02e4f0"
+    },
+    {
+      "path": "services/api/tests/test_legal_catalog.py",
+      "bytes": 6381,
+      "sha256": "a96436ca79676bbc9175e30c4a97de7f7fde65babc517554872bbf8d182f9915"
+    },
+    {
+      "path": "services/api/tests/test_legal_versions.py",
+      "bytes": 7409,
+      "sha256": "40b30299d646f8af9dc792acdd3f8611f109e8c723f79af74f04a293047a8907"
+    },
+    {
+      "path": "services/api/tests/test_map_extraction.py",
+      "bytes": 20752,
+      "sha256": "3750054a16388a8bd7e0699ea9c12bbcfecfeddb0284e3e74f8bd47eff3144bd"
+    },
+    {
+      "path": "services/api/tests/test_map_figure.py",
+      "bytes": 20063,
+      "sha256": "f074b2a5027d48bf9b0ea7c98487e08d3b162e218b0b99109cfb6707edc23710"
+    },
+    {
+      "path": "services/api/tests/test_model_unit_budget.py",
+      "bytes": 7158,
+      "sha256": "9189c22ce5386681ec71c62766f631e64d23c15b4e9b81281a55b5efbcc8f96e"
+    },
+    {
+      "path": "services/api/tests/test_msds_import.py",
+      "bytes": 9128,
+      "sha256": "9bacf72d2a8b5a68eea651613d7b2a90bdb193296125f4b9a41f148cca0e5fde"
+    },
+    {
+      "path": "services/api/tests/test_omml.py",
+      "bytes": 5148,
+      "sha256": "3634e1847673f84c29ca6d14eedb2a592c0bc65f6804abb262277bce58547a13"
+    },
+    {
+      "path": "services/api/tests/test_onsite_scenarios.py",
+      "bytes": 3744,
+      "sha256": "881ef1e7b452245d011f9dd028a07def0678e1b25ab51e64738925ce0fef334b"
+    },
+    {
+      "path": "services/api/tests/test_onsite_validation_projection.py",
+      "bytes": 2918,
+      "sha256": "706f3d178108853d0c660fad76f673daaeb4a2e7cf8954f622bee1109cf10adb"
+    },
+    {
+      "path": "services/api/tests/test_p0_parallel_and_cache.py",
+      "bytes": 8688,
+      "sha256": "9f613dbbcfb19ae109caec885e3ce0ba12a711e2e90d9b410d2113808dce98b6"
+    },
+    {
+      "path": "services/api/tests/test_parser_unicode.py",
+      "bytes": 5580,
+      "sha256": "6919fe484a9f8dbf5ab505e6b1d878d4cb0a1037b3c1912d7642853279f1ce2e"
+    },
+    {
+      "path": "services/api/tests/test_placeholder_entity_names.py",
+      "bytes": 4397,
+      "sha256": "fe47e58f5fdfb290ca7518fde0e505286ec68d37005c36d885c3ca160be40b3c"
+    },
+    {
+      "path": "services/api/tests/test_planpoint_figure.py",
+      "bytes": 10579,
+      "sha256": "f07d0b9c4b24d86f23b86268a7a4e14f9c407d491ee7c5e7eb51d22597df5364"
+    },
+    {
+      "path": "services/api/tests/test_preparation_budget_isolation.py",
+      "bytes": 5548,
+      "sha256": "bf3cb0ccfb8b39ed9d1e5e3f823b03b811218f7c8385aaccfbd479295f6f2a2e"
+    },
+    {
+      "path": "services/api/tests/test_preparation_contact_parallel.py",
+      "bytes": 3955,
+      "sha256": "ecc14f32b7dec1530c60ac9c2b0e751e3c850bdf357fdf35532219fcf72e555d"
+    },
+    {
+      "path": "services/api/tests/test_q_table_extraction.py",
+      "bytes": 4686,
+      "sha256": "d2dce075576aaa5caa5443584becd26f44b53f7981d4b40d8db944fc89342640"
+    },
+    {
+      "path": "services/api/tests/test_references.py",
+      "bytes": 2126,
+      "sha256": "6fdcd90c41983d434447141e66738cf2429b7117c3b47d4f6c5ee5b7ae9bfe34"
+    },
+    {
+      "path": "services/api/tests/test_regional_profile_location.py",
+      "bytes": 3473,
+      "sha256": "74980d184b9746b097d55db65276a4197dc5655989491d9ca64e93a5deaa0a8d"
+    },
+    {
+      "path": "services/api/tests/test_report_profiles.py",
+      "bytes": 31735,
+      "sha256": "6608972fb93518d56a4aba1d780bf687f5f10ab983f81231e3ac9aa5282b6813"
+    },
+    {
+      "path": "services/api/tests/test_rescue_figure.py",
+      "bytes": 16537,
+      "sha256": "bfa013719ea27355da05671b651993f1568eb58ccf699f79f0be2c017b968a54"
+    },
+    {
+      "path": "services/api/tests/test_resource_survey_export.py",
+      "bytes": 6491,
+      "sha256": "c7ab703a4585b29c2f1a58cb948b7780926e69b493bd92aaed1ab1faeeca6440"
+    },
+    {
+      "path": "services/api/tests/test_retrieval_legal.py",
+      "bytes": 14386,
+      "sha256": "ad94a04f3163dd97449f8e98d19c6ac86d6a4988e124b255b2872638cb79afdc"
+    },
+    {
+      "path": "services/api/tests/test_reuse_structural_rows.py",
+      "bytes": 7380,
+      "sha256": "e7b545d416b05f934198ed44e89a9c97d26c2c9dc4dbec073d09ab9d9bfc994f"
+    },
+    {
+      "path": "services/api/tests/test_reuse_table_quality.py",
+      "bytes": 4280,
+      "sha256": "b83a41c8256e26eaeda62697ef4a21a1233fad2cfadae0fc66fd2eee184f1073"
+    },
+    {
+      "path": "services/api/tests/test_reuse_table_selection.py",
+      "bytes": 1794,
+      "sha256": "260975742afdcdd995d093e9d51590771ce3ef109a6919d9d911c5423386afc5"
+    },
+    {
+      "path": "services/api/tests/test_risk_assessment_generation.py",
+      "bytes": 27817,
+      "sha256": "d1d608e7f5b4a449450210b676d114d67338bd113b2c1ef6459e35a13e49bdf6"
+    },
+    {
+      "path": "services/api/tests/test_risk_chapter4_guard.py",
+      "bytes": 1314,
+      "sha256": "06bcf9e95a74ffd6896a4396237b787fa09d17ee1e0fadabf7ef1c56cc27ffaa"
+    },
+    {
+      "path": "services/api/tests/test_risk_contract.py",
+      "bytes": 20645,
+      "sha256": "ac467430e4f115f849f067cf301bfe86b13f56e6903c4e2885e35a33133b6ba6"
+    },
+    {
+      "path": "services/api/tests/test_risk_grade_fallback.py",
+      "bytes": 19684,
+      "sha256": "0e288481bc42799881bb4376776f8cd3d887205a00da1b8ae0d557b174e72a5f"
+    },
+    {
+      "path": "services/api/tests/test_risk_inventory_derivation.py",
+      "bytes": 6471,
+      "sha256": "06855dd7dfcff87bd61acd40f597ea8e79dc2958127bf8ba7f6c0cef56db0697"
+    },
+    {
+      "path": "services/api/tests/test_risk_p0_integration.py",
+      "bytes": 18167,
+      "sha256": "b450a984ff1bccc1aefe45ddb78aa5719c8c080039e9b527c49ca90024d55b58"
+    },
+    {
+      "path": "services/api/tests/test_risk_receptor_e.py",
+      "bytes": 9452,
+      "sha256": "06ed9b8076085387a3cc9212f58c01f6d639f1a0ac2b5f0fe84fab9ef23b2bf1"
+    },
+    {
+      "path": "services/api/tests/test_risk_reuse_placement.py",
+      "bytes": 2628,
+      "sha256": "e5b75cbbb76980256867e93f1e4dd443a7eb9dc1786b04fec3f20dbd13e70ef9"
+    },
+    {
+      "path": "services/api/tests/test_risk_table_recognition.py",
+      "bytes": 14319,
+      "sha256": "6a46e20b2e1399e6d76ae6d23b5aeeb1ad1ad193a593e6547bac361b9d39bf25"
+    },
+    {
+      "path": "services/api/tests/test_shared_artifacts.py",
+      "bytes": 5760,
+      "sha256": "b28630ef7f7cd9f0b0cd71220a8251d8c660ddfeeb8de951c34e620308833a67"
+    },
+    {
+      "path": "services/api/tests/test_shared_basic_info.py",
+      "bytes": 4449,
+      "sha256": "c6b39d084764b1557d23c6423c34195b9734f2d3277f070a2c5e58ffcfd0b8a8"
+    },
+    {
+      "path": "services/api/tests/test_snapshot_artifact_copy.py",
+      "bytes": 2403,
+      "sha256": "e537f200ea69bba536977165e528ba02d49c40d5f6d1e6aa3952cad151429ea8"
+    },
+    {
+      "path": "services/api/tests/test_source_location_recovery.py",
+      "bytes": 5207,
+      "sha256": "bec3bac726519910d7ac092b4055f4b816ae6ccfa157c681a101a46c0dfa9aaf"
+    },
+    {
+      "path": "services/api/tests/test_source_material_topics.py",
+      "bytes": 9854,
+      "sha256": "e7b59d15aa56d0ea12c515d3040f2b036ffe6a2024675e5d4d51995680bbb52e"
+    },
+    {
+      "path": "services/api/tests/test_standard_contract.py",
+      "bytes": 14741,
+      "sha256": "5e1be5005a4c17e3531c2fd0a6cffd02b547cd97ac60c31fa41d41d3a58048a8"
+    },
+    {
+      "path": "services/api/tests/test_standard_export_integration.py",
+      "bytes": 19789,
+      "sha256": "d0bd518266c572d3bc5a74383cc57a3293185657dc0c1f921076db0ba30c5e14"
+    },
+    {
+      "path": "services/api/tests/test_standard_fixtures.py",
+      "bytes": 9204,
+      "sha256": "96299efdbb12d6c0e46b55c11f5cb9be6d2871df77fb91bd4f4ceb0e5703a13e"
+    },
+    {
+      "path": "services/api/tests/test_standard_parser.py",
+      "bytes": 13899,
+      "sha256": "9bc909292cde3ba41b452db6d35e5c6b301f7dc641c3b7074373c6f685bb3c4d"
+    },
+    {
+      "path": "services/api/tests/test_standard_registry.py",
+      "bytes": 8346,
+      "sha256": "5d155de1d6688e2706fb7a46109bb33cee2c5887f90cde907c5e6c10af705ad4"
+    },
+    {
+      "path": "services/api/tests/test_table_carryforward.py",
+      "bytes": 6860,
+      "sha256": "062f930b96ee7f6e955982be92dc2c84857a38e4a67fdabbdba0f930c81a1182"
+    },
+    {
+      "path": "services/api/tests/test_table_layout.py",
+      "bytes": 8410,
+      "sha256": "41bc65430647e4f1d25f4849900e4aa1a49f951504ffa0e1c291ce09293d761d"
+    },
+    {
+      "path": "services/api/tests/test_table_refs.py",
+      "bytes": 5431,
+      "sha256": "f85e9609420f584e7567ce0b335cf22a9c6bb06512aba52d44f62badbac65c46"
+    },
+    {
+      "path": "services/api/tests/test_toc.py",
+      "bytes": 4329,
+      "sha256": "9e5ac748fe233687c60246a60602a539e249d985ebe7e0e22070469db726a26d"
+    },
+    {
+      "path": "services/api/tests/test_unit_budget_pipeline.py",
+      "bytes": 4317,
+      "sha256": "96c193f7a10184cc7c270a2fffb8aa4083f441479bddf420b8e9e15cf2e88769"
+    },
+    {
+      "path": "services/api/tests/test_v8_core_properties.py",
+      "bytes": 4297,
+      "sha256": "e56e440e5d1fb4089341012a958128adfdbe1d6cb36685270d8b5272aa1b44e7"
+    },
+    {
+      "path": "services/api/tests/test_v8_heading_dedup.py",
+      "bytes": 1373,
+      "sha256": "c9edaa02af545217ed0f8142997887da9673827cce9dbefaf252044c6373ed2c"
+    },
+    {
+      "path": "services/api/tests/test_weknora_client.py",
+      "bytes": 4370,
+      "sha256": "e28ec1e6e5ff50b579edfe08b45903766541b25b93ce2a7312f32affa18be011"
+    },
+    {
+      "path": "services/api/tests/test_weknora_query_guard.py",
+      "bytes": 1415,
+      "sha256": "1b191e66ec0e748cb5a775a743a4e8bd10d33a885b58e8c37b0d3d687e901e86"
+    },
+    {
+      "path": "templates/v8-compilation-notes-template.docx",
+      "bytes": 29619,
+      "sha256": "5615d8b6d15f3635a54bce6965f9513fd95607d58bc3d5c4f199e31543ffa470"
+    },
+    {
+      "path": "templates/v8-resource-survey-template.docx",
+      "bytes": 17305,
+      "sha256": "f8803747860597ab119f49a056fbef9cd36fca0eace0aae890a40e8be7b38385"
+    },
+    {
+      "path": "templates/v8-risk-template.docx",
+      "bytes": 660555,
+      "sha256": "9399084f3eadc0bfb4227585f2848dbce26d60472e9e4605e776fc87e3637c16"
+    },
+    {
+      "path": "templates/v8-template.docx",
+      "bytes": 412323,
+      "sha256": "fed907f092f38d54b76f03980ef5a72156220ad55782bcbb10608f6dbe67ef90"
+    },
+    {
+      "path": "test-results.txt",
+      "bytes": 1197,
+      "sha256": "c36513ec7599a344d15852d981df3864817a96e5fa227f7ed09d12a72e1552ad"
+    },
+    {
+      "path": "交接说明.md",
+      "bytes": 40508,
+      "sha256": "69c75f2a09f1bb862717c3e456146b091d28ba7bcc5b614d63a5a9e43b3a026c"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "rules_version": "0.4",
+  "aliases": {
+    "company.employee_count": [
+      "职工总数",
+      "员工总数"
+    ],
+    "company.emergency_phone": [
+      "企业应急联系电话"
+    ],
+    "materials.annual_usage": [
+      "年使用量",
+      "年耗用量"
+    ],
+    "materials.max_storage": [
+      "最大存储量",
+      "最大在厂量"
+    ],
+    "products.max_storage": [
+      "最大存储量",
+      "最大在厂量"
+    ],
+    "environmental_facilities.capacity": [
+      "调蓄容积"
+    ],
+    "receptors.distance": [
+      "与项目边界最近距离"
+    ],
+    "resources.quantity": [
+      "储备量",
+      "储存数量"
+    ]
+  }
+}
